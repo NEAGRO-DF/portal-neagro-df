@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T08:20-03:00",
+  "atualizado_em": "2026-11-30T12:44-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -190,7 +190,7 @@
       "valor": 6.0646,
       "referencia": "27/11/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json",
-      "extraido_em": "2026-11-27",
+      "extraido_em": "2026-11-30",
       "variacao_pct": 1.08,
       "variacao_desc": "em 20 pregões"
     },
@@ -673,6 +673,99 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61134/o-que-os-numeros-dizem-sobre-a-pecuaria-do-acre.htm"
     },
     {
+      "titulo": "Escoamento do milho deve sustentar fretes em Mato Grosso até 2027, diz Conab",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/escoamento-do-milho-deve-sustentar-fretes-em-mato-grosso-ate-2027-diz-conab/"
+    },
+    {
+      "titulo": "ANP divulga vencedores do Prêmio de Inovação Tecnológica 2026 em 3 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/anp-divulga-vencedores-do-premio-de-inovacao-tecnologica-2026-em-3-de-dezembro/"
+    },
+    {
+      "titulo": "Raça Purunã completa dez anos de reconhecimento oficial e avança no melhoramento genético",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/raca-puruna-completa-dez-anos-de-reconhecimento-oficial-e-avanca-no-melhoramento-genetico/"
+    },
+    {
+      "titulo": "Faep cobra avanço em crédito e seguro rural com chegada de Trabuco à Fazenda",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/faep-cobra-avanco-em-credito-e-seguro-rural-com-chegada-de-trabuco-a-fazenda/"
+    },
+    {
+      "titulo": "Agroindústria recua 6,6% em setembro e registra pior resultado para o mês em 24 anos",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/agronegocio/agroindustria-recua-66-em-setembro-e-registra-pior-resultado-para-o-mes-em-24-anos/"
+    },
+    {
+      "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-11-30",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
+    },
+    {
+      "titulo": "Saca de soja chega a R$ 162 no interior paulista",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/saca-de-soja-chega-a-r--162-no-interior-paulista_521682.html"
+    },
+    {
+      "titulo": "Trigo de qualidade fica escasso e sustenta preços no Sul",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/trigo-de-qualidade-fica-escasso-e-sustenta-precos-no-sul_521679.html"
+    },
+    {
+      "titulo": "Trigo em baixa: consultoria recomenda vendas escalonadas",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/trigo-em-baixa--consultoria-recomenda-vendas-escalonadas_521678.html"
+    },
+    {
+      "titulo": "Milho volta a ganhar preço, mas negócios seguem lentos",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/milho-volta-a-ganhar-preco--mas-negocios-seguem-lentos_521669.html"
+    },
+    {
+      "titulo": "Produtores de soja estão cautelosos na comercialização",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja-cepea--alta-dos-derivados-melhora-margem-de-esmagamento-da-industria_521666.html"
+    },
+    {
+      "titulo": "Chuvas Intensas: aviso do INMET para Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-11-30",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56550",
+      "validade": "2026-11-30"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-11-30",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56543",
+      "validade": "2026-11-30"
+    },
+    {
       "titulo": "Ciclone e frente fria provocam temporais e queda de temperatura ; veja a previsão",
       "veiculo": "Canal Rural",
       "data": "2026-11-30",
@@ -685,14 +778,6 @@
       "data": "2026-11-30",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/alta-da-soja-abre-espaco-para-vender-em-etapas_521659.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-11-30",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56543",
-      "validade": "2026-11-30"
     },
     {
       "titulo": "Chuvas Intensas: aviso do INMET para Noroeste de Minas (perigo potencial)",
@@ -709,34 +794,6 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56527",
       "validade": "2026-11-30"
-    },
-    {
-      "titulo": "Estudo desenvolve câmeras inteligentes para monitorar ecossistemas tropicais secos",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/estudo-desenvolve-cameras-inteligentes-para-monitorar-ecossistemas-tropicais-secos/"
-    },
-    {
-      "titulo": "Alerta! Inmet coloca 11 estados em atenção para chuvas; saiba quais",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/alerta-inmet-coloca-11-estados-em-atencao-para-chuvas-saiba-quais/"
-    },
-    {
-      "titulo": "Recuperar campos degradados exige atenção contínua a espécies originais",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/recuperar-campos-degradados-exige-atencao-continua-a-especies-originais/"
-    },
-    {
-      "titulo": "Produtor rural terá novo imposto em 2027; veja qual é",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/produtor-rural-tera-novo-imposto-em-2027-veja-qual-e/"
     },
     {
       "titulo": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
@@ -774,6 +831,34 @@
       "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml"
     },
     {
+      "titulo": "Estudo desenvolve câmeras inteligentes para monitorar ecossistemas tropicais secos",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/estudo-desenvolve-cameras-inteligentes-para-monitorar-ecossistemas-tropicais-secos/"
+    },
+    {
+      "titulo": "Alerta! Inmet coloca 11 estados em atenção para chuvas; saiba quais",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/alerta-inmet-coloca-11-estados-em-atencao-para-chuvas-saiba-quais/"
+    },
+    {
+      "titulo": "Recuperar campos degradados exige atenção contínua a espécies originais",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/recuperar-campos-degradados-exige-atencao-continua-a-especies-originais/"
+    },
+    {
+      "titulo": "Produtor rural terá novo imposto em 2027; veja qual é",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/produtor-rural-tera-novo-imposto-em-2027-veja-qual-e/"
+    },
+    {
       "titulo": "Goiás destaca municípios produtores de milho verde e amplia dados do setor",
       "veiculo": "Agrolink",
       "data": "2026-11-29",
@@ -786,90 +871,6 @@
       "data": "2026-11-28",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/agro-bate-recorde-de-ocupacao-e-saldo-de-vagas-formais-cai_521657.html"
-    },
-    {
-      "titulo": "Aditivo rende 13,2 sacas a mais de soja por hectare em teste",
-      "veiculo": "Agrolink",
-      "data": "2026-11-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/aditivo-rende-13-2-sacas-a-mais-de-soja-por-hectare-em-teste_521655.html"
-    },
-    {
-      "titulo": "Gigantes do agro ampliam aposta em bioinsumos no Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-11-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/gigantes-do-agro-ampliam-aposta-em-bioinsumos-no-brasil_521654.html"
-    },
-    {
-      "titulo": "Inflação, juros e preço dos fertilizantes no radar no final de novembro",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-11-27",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61138/inflacao-juros-e-preco-dos-fertilizantes-no-radar-no-final-de-novembro.htm"
-    },
-    {
-      "titulo": "Semana termina com mais altas no mercado do boi gordo em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-11-27",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61135/semana-termina-com-mais-altas-no-mercado-do-boi-gordo-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Ordenha Brasil - no ritmo do tempo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-11-27",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61131/ordenha-brasil-no-ritmo-do-tempo.htm"
-    },
-    {
-      "titulo": "Acordo operacionaliza unidade para pesquisa em agricultura espacial",
-      "veiculo": "Embrapa",
-      "data": "2026-11-27",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150642742/acordo-operacionaliza-unidade-para-pesquisa-em-agricultura-espacial"
-    },
-    {
-      "titulo": "Secretária nacional de Aquicultura conhece equipes e estruturas de pesquisa em SE",
-      "veiculo": "Embrapa",
-      "data": "2026-11-27",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150640594/secretaria-nacional-de-aquicultura-conhece-equipes-e-estruturas-de-pesquisa-em-se"
-    },
-    {
-      "titulo": "Embrapa lança curso on-line sobre o uso de dados da cadeia produtiva do trigo",
-      "veiculo": "Embrapa",
-      "data": "2026-11-27",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150638174/embrapa-lanca-curso-on-line-sobre-o-uso-de-dados-da-cadeia-produtiva-do-trigo"
-    },
-    {
-      "titulo": "Oficina ensina técnicas de desidratação para agregar valor a produtos agroflorestais",
-      "veiculo": "Embrapa",
-      "data": "2026-11-27",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150635576/oficina-ensina-tecnicas-de-desidratacao-para-agregar-valor-a-produtos-agroflorestais"
-    },
-    {
-      "titulo": "Embrapa Café fortalece conexões na SIC 2026",
-      "veiculo": "Embrapa",
-      "data": "2026-11-27",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150635050/embrapa-cafe-fortalece-conexoes-na-sic-2026"
-    },
-    {
-      "titulo": "Mapa lança programa nacional de conservação ex situ de recursos genéticos",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-27",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mapa-lanca-programa-nacional-de-conservacao-ex-situ-de-recursos-geneticos/"
-    },
-    {
-      "titulo": "Fundo Amazônia avança em iniciativa de R$ 50,5 milhões para comunidades quilombolas",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-27",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/fundo-amazonia-avanca-em-iniciativa-de-r-505-milhoes-para-comunidades-quilombolas/"
     },
     {
       "titulo": "São Cristóvão e Névis abre mercado para carne suína do Brasil",
@@ -919,6 +920,34 @@
       "data": "2026-09-09",
       "tema": "Suinocultura",
       "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
+    },
+    {
+      "titulo": "Soja: Chicago reabre em alta com suporte da demanda chinesa",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-chicago-reabre-em-alta-com-suporte-da-demanda-chinesa/"
+    },
+    {
+      "titulo": "Green Pool eleva previsão de déficit global de açúcar em 2026/27",
+      "veiculo": "Canal Rural",
+      "data": "2026-11-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/green-pool-eleva-previsao-de-deficit-global-de-acucar-em-2026-27/"
+    },
+    {
+      "titulo": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-11-30",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml"
+    },
+    {
+      "titulo": "Dólar e exportações dão suporte ao preço do milho",
+      "veiculo": "Agrolink",
+      "data": "2026-11-30",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/milho-cepea--oferta-limitada-e-avanco-das-exportacoes-sustentam-cotacoes_521667.html"
     },
     {
       "titulo": "Soja cai a R$ 140 no Paraná com recuo do dólar",
@@ -977,13 +1006,6 @@
       "link": "https://www.agrolink.com.br/noticias/milho-sobe-em-chicago--mas-contratos-futuros-recuam-na-b3_521637.html"
     },
     {
-      "titulo": "Boi gordo: São Paulo registra alta para boi China, vaca e novilha",
-      "veiculo": "Agrolink",
-      "data": "2026-11-27",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/boi-gordo--sao-paulo-registra-alta-para-boi-china--vaca-e-novilha_521631.html"
-    },
-    {
       "titulo": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
       "veiculo": "Agência Brasil",
       "data": "2026-11-27",
@@ -996,6 +1018,13 @@
       "data": "2026-11-27",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/11/27/avioes-comerciais-batem-enquanto-se-preparavam-para-decolar-no-aeroporto-de-washington-nos-eua.ghtml"
+    },
+    {
+      "titulo": "Boi gordo: São Paulo registra alta para boi China, vaca e novilha",
+      "veiculo": "Agrolink",
+      "data": "2026-11-27",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/boi-gordo--sao-paulo-registra-alta-para-boi-china--vaca-e-novilha_521631.html"
     },
     {
       "titulo": "Embrapa e MCTI firmam acordos voltados à inovação agropecuária e à cooperação internacional",
@@ -1031,34 +1060,6 @@
       "data": "2026-11-27",
       "tema": "Internacional",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150602493/embrapa-debate-caminhos-para-a-transicao-sustentavel-do-agro-no-brasil-global-summit"
-    },
-    {
-      "titulo": "Confirmação de Trabuco no ministério da Fazenda faz Ibovespa subir 6% e dólar cair",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-27",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/confirmacao-de-trabuco-no-ministerio-da-fazenda-faz-ibovespa-subir-6-e-dolar-cair/"
-    },
-    {
-      "titulo": "Super El Niño inaugura nova fase do fenômeno, diz pesquisador do Inpe",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-27",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/super-el-nino-inaugura-nova-fase-do-fenomeno-diz-pesquisador-do-inpe/"
-    },
-    {
-      "titulo": "Importação de ureia sobe e alcança maior patamar de 2026",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-11-26",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
-    },
-    {
-      "titulo": "Exportação de gado vivo tem o melhor outubro da história e chega a 1,2 milhão de cabeças no ano",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-11-26",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61115/exportacao-de-gado-vivo-tem-o-melhor-outubro-da-historia-e-chega-a-1-2-milhao-de-cabecas-no-ano.htm"
     }
   ],
   "cartoes": [
@@ -1245,7 +1246,7 @@
           "fonte": "MDIC/Secex, ComexStat, exportações por município",
           "link": "https://comexstat.mdic.gov.br/pt/municipio",
           "endpoint": "https://api-comexstat.mdic.gov.br/cities",
-          "extraido_em": "2026-11-27",
+          "extraido_em": "2026-11-30",
           "automatico": true
         }
       ]
@@ -1291,7 +1292,7 @@
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
           "link2": "https://indicadores.agricultura.gov.br/agrostat/index.htm",
-          "extraido_em": "2026-11-27",
+          "extraido_em": "2026-11-30",
           "automatico": true
         },
         {
@@ -1341,7 +1342,7 @@
           "fonte": "MDIC/Secex, ComexStat",
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
-          "extraido_em": "2026-11-27",
+          "extraido_em": "2026-11-30",
           "automatico": true
         },
         {
@@ -1396,7 +1397,7 @@
           "fonte": "MDIC/Secex, ComexStat, bloco União Europeia",
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
-          "extraido_em": "2026-11-27",
+          "extraido_em": "2026-11-30",
           "automatico": true
         }
       ]
@@ -1490,6 +1491,13 @@
               5.3
             ],
             [
+              "Carcaça suína (classe E)",
+              140.17,
+              "100 KG",
+              "16/11/2026",
+              -9.7
+            ],
+            [
               "Frango inteiro",
               279.62,
               "national currency/100kg",
@@ -1504,7 +1512,7 @@
               -22.9
             ]
           ],
-          "nota": "Sem dados recentes para: Carcaça suína (classe E).",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
