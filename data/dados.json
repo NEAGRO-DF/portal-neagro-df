@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T13:45-03:00",
+  "atualizado_em": "2026-12-02T20:00-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 398.1,
+      "valor": 397.8,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "30/11/2026",
-      "variacao_pct": -0.03,
-      "variacao_desc": "sobre 27/11/2026",
+      "referencia": "02/12/2026",
+      "variacao_pct": -0.08,
+      "variacao_desc": "sobre 30/11/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 165.1,
+      "valor": 166.14,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "30/11/2026",
-      "variacao_pct": -1.03,
-      "variacao_desc": "sobre 27/11/2026",
+      "referencia": "02/12/2026",
+      "variacao_pct": 0.63,
+      "variacao_desc": "sobre 30/11/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 67.97,
+      "valor": 67.67,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "30/11/2026",
-      "variacao_pct": -0.01,
-      "variacao_desc": "sobre 27/11/2026",
+      "referencia": "02/12/2026",
+      "variacao_pct": -0.44,
+      "variacao_desc": "sobre 30/11/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -691,6 +691,169 @@
       "validade": "2026-12-03"
     },
     {
+      "titulo": "Embrapa Agroecossistemas Nordeste apresenta novo foco de atuação a gestores e parceiros institucionais em Brasília",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886036/embrapa-agroecossistemas-nordeste-apresenta-novo-foco-de-atuacao-a-gestores-e-parceiros-institucionais-em-brasilia"
+    },
+    {
+      "titulo": "Embrapa apresenta resultados de pesquisa sobre o manejo da cigarrinha e dos enfezamentos do milho",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150883462/embrapa-apresenta-resultados-de-pesquisa-sobre-o-manejo-da-cigarrinha-e-dos-enfezamentos-do-milho"
+    },
+    {
+      "titulo": "Embrapa instala Conselho da RPPN do Caju e fortalece gestão participativa da biodiversidade em SE",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150882293/embrapa-instala-conselho-da-rppn-do-caju-e-fortalece-gestao-participativa-da-biodiversidade-em-se"
+    },
+    {
+      "titulo": "Resultados da mandiocultura no sul do Maranhão são destaque em rodada técnica da agricultura familiar",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150879856/resultados-da-mandiocultura-no-sul-do-maranhao-sao-destaque-em-rodada-tecnica-da-agricultura-familiar"
+    },
+    {
+      "titulo": "Editais dos Programas Milho e Sorgo Baixo Carbono têm inscrições prorrogadas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150876538/editais-dos-programas-milho-e-sorgo-baixo-carbono-tem-inscricoes-prorrogadas"
+    },
+    {
+      "titulo": "Unidades Satélites de venda do ProVB garantem alimento aos rebanhos em contexto de emergência climática",
+      "veiculo": "Conab",
+      "data": "2026-12-02",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/unidades-satelites-de-venda-do-provb-garantem-alimento-aos-rebanhos-em-contexto-de-emergencia-climatica"
+    },
+    {
+      "titulo": "A Scot Consultoria esteve em Rio Branco-AC para apresentar os resultados do estudo sobre a pecuária de corte no estado",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61153/a-scot-consultoria-esteve-em-rio-branco-ac-para-apresentar-os-resultados-do-estudo-sobre-a-pecuaria-de-corte-no-estado.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61148/mercado-do-boi-gordo-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Em São Paulo, mercado estável para o boi gordo e para as fêmeas",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61146/em-sao-paulo-mercado-estavel-para-o-boi-gordo-e-para-as-femeas.htm"
+    },
+    {
+      "titulo": "Inflação, juros e preço dos fertilizantes no radar no final de novembro",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61138/inflacao-juros-e-preco-dos-fertilizantes-no-radar-no-final-de-novembro.htm"
+    },
+    {
+      "titulo": "Fim da escala 6×1 e queda de energia são maiores desafios da produção de leite em 2027, diz Sistema Faep",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/parana/fim-da-escala-6x1-e-queda-de-energia-sao-maiores-desafios-da-producao-de-leite-em-2027-diz-sistema-faep/"
+    },
+    {
+      "titulo": "Aprosoja Brasil pede adiamento de 90 dias na cobrança da CBS",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/aprosoja-brasil-pede-adiamento-de-90-dias-na-cobranca-da-cbs/"
+    },
+    {
+      "titulo": "Entre oscilações de preços, produtor de soja segue tímido e não negocia; confira o fechamento de mercado",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/entre-oscilacoes-de-precos-produtor-de-soja-segue-timido-e-nao-negocia-confira-o-fechamento-de-mercado/"
+    },
+    {
+      "titulo": "Qualidade da semente além da germinação: presidente da Abrasem destaca importância do vigor e aponta barreiras à expansão do mercado",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/qualidade-da-semente-alem-da-germinacao-presidente-da-abrasem-destaca-importancia-do-vigor-e-aponta-barreiras-a-expansao-do-mercado/"
+    },
+    {
+      "titulo": "Tesouro destaca avanço da participação feminina nos financiamentos do Pronaf",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/tesouro-destaca-avanco-da-participacao-feminina-nos-financiamentos-do-pronaf/"
+    },
+    {
+      "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-02",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
+    },
+    {
+      "titulo": "Pancadas com trovoadas se espalham do Maranhão ao Ceará na quinta (3/12)",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/agrotempo/noticia/pancadas-com-trovoadas-se-espalham-do-maranhao-ao-ceara-na-quinta--3-12-_521839.html"
+    },
+    {
+      "titulo": "Café sobe em Nova York e Londres nesta quarta-feira",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-sobe-em-nova-york-e-londres-nesta-quarta-feira_521831.html"
+    },
+    {
+      "titulo": "Milho verde movimenta produção em Goiás e abastece receitas tradicionais",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/milho-verde-movimenta-producao-em-goias-e-abastece-receitas-tradicionais_521828.html"
+    },
+    {
+      "titulo": "Reposição bovina sobe mais que o boi gordo em Mato Grosso",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/reposicao-bovina-sobe-mais-que-o-boi-gordo-em-mato-grosso_521827.html"
+    },
+    {
+      "titulo": "Consumo saudita de trigo deve chegar a 5,3 milhões de t",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/consumo-saudita-de-trigo-deve-chegar-a-5-3-milhoes-de-t_521825.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-02",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56580",
+      "validade": "2026-12-02"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-02",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56574",
+      "validade": "2026-12-02"
+    },
+    {
       "titulo": "O mercado do boi gordo iniciou a semana estável em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-02",
@@ -710,169 +873,6 @@
       "data": "2026-12-02",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61113/integracao-lavoura-pecuaria-parte-01.htm"
-    },
-    {
-      "titulo": "Máximas devem chegar a 37 °C na Bahia no sábado (5)",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/maximas-devem-chegar-a-37-c-na-bahia-no-sabado-5/"
-    },
-    {
-      "titulo": "Máximas devem chegar a 34 °C em quatro municípios de Mato Grosso",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/maximas-devem-chegar-a-34-c-em-quatro-municipios-de-mato-grosso-2/"
-    },
-    {
-      "titulo": "Chuva pode chegar a 107 mm em 48 horas em Mato Grosso do Sul",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/chuva-pode-chegar-a-107-mm-em-48-horas-em-mato-grosso-do-sul-2/"
-    },
-    {
-      "titulo": "Armadilha contra percevejo-marrom pode reduzir uso de inseticidas na soja; Embrapa aponta economia de R$ 200 por hectare",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/armadilha-contra-percevejo-marrom-pode-reduzir-uso-de-inseticidas-na-soja-embrapa-aponta-economia-de-r-200-por-hectare/"
-    },
-    {
-      "titulo": "A Amazônia não pode esperar o próximo incêndio",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/a-amazonia-nao-pode-esperar-o-proximo-incendio/"
-    },
-    {
-      "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-02",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
-    },
-    {
-      "titulo": "Produtores de São Sebastião da Grama dominam pódio de concurso estadual de café",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/produtores-de-sao-sebastiao-da-grama-dominam-podio-de-concurso-estadual-de-cafe_521804.html"
-    },
-    {
-      "titulo": "Chuvas favorecem soja, mas temporais ameaçam lavouras",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/chuvas-favorecem-soja--mas-temporais-ameacam-lavouras_521800.html"
-    },
-    {
-      "titulo": "Tilápia brasileira enfrenta concorrência do Vietnã",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/tilapia-brasileira-enfrenta-concorrencia-do-vietna_521796.html"
-    },
-    {
-      "titulo": "Soja perde melhor janela de comercialização de novembro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-perde-melhor-janela-de-comercializacao-de-novembro_521795.html"
-    },
-    {
-      "titulo": "Goiás: produção de milho deve crescer 19,7% na safra 2026/27",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/goias--producao-de-milho-deve-crescer-19-7--na-safra-2026-27_521794.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-02",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56580",
-      "validade": "2026-12-02"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-02",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56574",
-      "validade": "2026-12-02"
-    },
-    {
-      "titulo": "4. \"Nem dado, nem herdado\", a terra que ninguém queria",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/146226311/4-nem-dado-nem-herdado-a-terra-que-ninguem-queria"
-    },
-    {
-      "titulo": "Paraná recebe encontro nacional das Ceasas em Foz do Iguaçu",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/parana-recebe-encontro-nacional-das-ceasas-em-foz-do-iguacu/"
-    },
-    {
-      "titulo": "Preço do arroz recua em novembro, mas segue acima do registrado em 2025",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/arroz/preco-do-arroz-recua-em-novembro-mas-segue-acima-do-registrado-em-2025/"
-    },
-    {
-      "titulo": "Possível queda do PIB no 3º trimestre está no radar do mercado",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/possivel-queda-do-pib-no-3o-trimestre-esta-no-radar-do-mercado/"
-    },
-    {
-      "titulo": "Frente fria avança pelo Brasil e coloca três estados em alerta para temporais",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/frente-fria-avanca-pelo-brasil-e-coloca-tres-estados-em-alerta-para-temporais/"
-    },
-    {
-      "titulo": "Máximas devem chegar a 30 °C em dois municípios de Santa Catarina",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/sc/maximas-devem-chegar-a-30-c-em-dois-municipios-de-santa-catarina-3/"
-    },
-    {
-      "titulo": "Agro desacelera e produtor revê investimentos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/agro-desacelera-e-produtor-reve-investimentos_521787.html"
-    },
-    {
-      "titulo": "RS colhe apenas metade do trigo de qualidade que precisa",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/rs-colhe-apenas-metade-do-trigo-de-qualidade-que-precisa_521786.html"
-    },
-    {
-      "titulo": "Algodão ganha valor, mas indústria limita compras",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/algodao-cepea--valorizacao-externa-impulsiona-recuperacao-dos-precos-domesticos_521783.html"
-    },
-    {
-      "titulo": "Milho ganha força com retração dos produtores",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-ganha-forca-com-retracao-dos-produtores_521779.html"
     },
     {
       "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
@@ -938,6 +938,20 @@
       "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
     },
     {
+      "titulo": "Capacitação gratuita da Embrapa em tecnologia pós-colheita amplia atuação internacional",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886121/capacitacao-gratuita-da-embrapa-em-tecnologia-pos-colheita-amplia-atuacao-internacional"
+    },
+    {
+      "titulo": "Tarifas norte-americanas: o Brasil produzirá menos açúcar e mais etanol?",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
+    },
+    {
       "titulo": "Fique Sabendo - Carne: mais exportação, mais disponibilidade interna",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-02",
@@ -957,6 +971,69 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61115/exportacao-de-gado-vivo-tem-o-melhor-outubro-da-historia-e-chega-a-1-2-milhao-de-cabecas-no-ano.htm"
+    },
+    {
+      "titulo": "Dólar fecha estável e mercado aguarda sinais sobre ajuste fiscal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/dolar-fecha-estavel-e-mercado-aguarda-sinais-sobre-ajuste-fiscal/"
+    },
+    {
+      "titulo": "Investigação da Arábia Saudita sobre frango brasileiro não restringe importações, diz governo",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/investigacao-da-arabia-saudita-sobre-frango-brasileiro-nao-restringe-importacoes-diz-governo.ghtml"
+    },
+    {
+      "titulo": "Soja sobe em Chicago nesta quarta-feira",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/soja-sobe-em-chicago-nesta-quarta-feira_521833.html"
+    },
+    {
+      "titulo": "Milho: cotações em Chicago e na B3 nesta quarta-feira",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/milho--cotacoes-em-chicago-e-na-b3-nesta-quarta-feira_521832.html"
+    },
+    {
+      "titulo": "Óleo de soja recua em Chicago com maior oferta à vista",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/oleo-de-soja-recua-em-chicago-com-maior-oferta-a-vista_521819.html"
+    },
+    {
+      "titulo": "ABPA rebate suspeita de dumping na exportação de frango a Arábia Saudita 02/12/2026",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/abpa-rebate-suspeita-de-dumping-na-exportacao-de-frango-a-arabia-saudita-02-12-2026_521817.html"
+    },
+    {
+      "titulo": "Importação de soja pelo Brasil atinge maior patamar em 23 anos",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html"
+    },
+    {
+      "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-israel-testa-novo-sistema-antimissil-com-licoes-da-guerra-contra-o-ira.ghtml"
+    },
+    {
+      "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
     },
     {
       "titulo": "Argentina confirma foco de gripe aviária em aves de subsistência em Buenos Aires",
@@ -987,13 +1064,6 @@
       "link": "https://www.canalrural.com.br/economia/el-nino-pode-reduzir-pib-em-11-aponta-estudo/"
     },
     {
-      "titulo": "Importação de soja pelo Brasil atinge maior patamar em 23 anos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html"
-    },
-    {
       "titulo": "Espera por trigo barato pode custar caro a importadores",
       "veiculo": "Agrolink",
       "data": "2026-12-02",
@@ -1006,76 +1076,6 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/brasil-deve-exportar-3-453-milhoes-de-toneladas-de-algodao_521788.html"
-    },
-    {
-      "titulo": "Dólar favorece alta do café arábica no Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/cafe-cepea--arabica-avanca-com-suporte-do-dolar--robusta-atinge-menor-valor-real-desde-2024_521784.html"
-    },
-    {
-      "titulo": "Exportações de MT à UE crescem 34,8% em seis meses",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-soja-e-carne-bovina-de-mt-a-uniao-europeia-crescem-34-8--em-seis-meses--diz-imea_521781.html"
-    },
-    {
-      "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-israel-testa-novo-sistema-antimissil-com-licoes-da-guerra-contra-o-ira.ghtml"
-    },
-    {
-      "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
-    },
-    {
-      "titulo": "Mercado do café fecha novembro com alta do arábica impulsionada pela valorização do dólar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/cafe/mercado-do-cafe-fecha-novembro-com-alta-do-arabica-impulsionada-pela-valorizacao-do-dolar/"
-    },
-    {
-      "titulo": "El Niño pode agravar ferrugem asiática na soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/el-nino-pode-agravar-ferrugem-asiatica-na-soja_521756.html"
-    },
-    {
-      "titulo": "Carta Grãos e Agricultura - Brasil deve aumentar a importação de trigo em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61144/carta-graos-e-agricultura-brasil-deve-aumentar-a-importacao-de-trigo-em-2027.htm"
-    },
-    {
-      "titulo": "Setor de carnes do Mercosul rebate Macron após fala sobre 'carne dopada' e defende produção brasileira",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/01/carne-dopada-macron-setor.ghtml"
-    },
-    {
-      "titulo": "Demanda chinesa movimenta soja no início de dezembro; confira o fechamento de mercado",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/demanda-chinesa-movimenta-soja-no-inicio-de-dezembro-confira-o-fechamento-de-mercado/"
-    },
-    {
-      "titulo": "Petróleo sobe quase 5% com tensão no Oriente Médio",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-sobe-quase-5-com-tensao-no-oriente-medio/"
     }
   ],
   "cartoes": [
@@ -1519,16 +1519,9 @@
               "national currency/100kg",
               "16/11/2026",
               -13.2
-            ],
-            [
-              "Leite cru ao produtor",
-              45.98,
-              "100KG",
-              "01/10/2026",
-              -22.9
             ]
           ],
-          "nota": "",
+          "nota": "Sem dados recentes para: Leite cru ao produtor.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
