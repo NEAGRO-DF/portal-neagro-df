@@ -1,21 +1,17 @@
 {
-  "atualizado_em": "2026-12-02T09:17-03:00",
+  "atualizado_em": "2026-12-02T13:45-03:00",
   "indicadores": [
     {
       "id": "dolar",
       "nome": "Dólar comercial",
-      "valor": 5.568,
+      "valor": 5.5906,
       "unidade": "R$/US$",
       "casas": 4,
-      "referencia": "01/12/2026",
-      "variacao_pct": 1.37,
+      "referencia": "02/12/2026",
+      "variacao_pct": 2.07,
       "variacao_desc": "em 20 pregões",
       "grupo": "macro",
       "serie": [
-        [
-          "03/11",
-          5.4929
-        ],
         [
           "04/11",
           5.4772
@@ -91,6 +87,10 @@
         [
           "01/12",
           5.568
+        ],
+        [
+          "02/12",
+          5.5906
         ]
       ],
       "fonte": "Banco Central do Brasil, SGS série 10813 (taxa de câmbio livre, dólar, compra)",
@@ -187,11 +187,11 @@
       "fonte": "Banco Central do Brasil, SGS série 21619 (taxa de câmbio livre, euro, venda)",
       "link": "https://www3.bcb.gov.br/sgspub/",
       "automatico": true,
-      "valor": 6.0553,
-      "referencia": "01/12/2026",
+      "valor": 6.0698,
+      "referencia": "02/12/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json",
       "extraido_em": "2026-12-02",
-      "variacao_pct": -1.54,
+      "variacao_pct": -1.38,
       "variacao_desc": "em 20 pregões"
     },
     {
@@ -659,19 +659,36 @@
   },
   "noticias": [
     {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-04",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56579",
+      "validade": "2026-12-04"
+    },
+    {
+      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-03",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56577",
+      "validade": "2026-12-03"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-03",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56576",
+      "validade": "2026-12-03"
+    },
+    {
       "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-03",
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56565",
       "validade": "2026-12-03"
-    },
-    {
-      "titulo": "4. \"Nem dado, nem herdado\", a terra que ninguém queria",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/146226311/4-nem-dado-nem-herdado-a-terra-que-ninguem-queria"
     },
     {
       "titulo": "O mercado do boi gordo iniciou a semana estável em São Paulo",
@@ -693,6 +710,106 @@
       "data": "2026-12-02",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61113/integracao-lavoura-pecuaria-parte-01.htm"
+    },
+    {
+      "titulo": "Máximas devem chegar a 37 °C na Bahia no sábado (5)",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/maximas-devem-chegar-a-37-c-na-bahia-no-sabado-5/"
+    },
+    {
+      "titulo": "Máximas devem chegar a 34 °C em quatro municípios de Mato Grosso",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/maximas-devem-chegar-a-34-c-em-quatro-municipios-de-mato-grosso-2/"
+    },
+    {
+      "titulo": "Chuva pode chegar a 107 mm em 48 horas em Mato Grosso do Sul",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/chuva-pode-chegar-a-107-mm-em-48-horas-em-mato-grosso-do-sul-2/"
+    },
+    {
+      "titulo": "Armadilha contra percevejo-marrom pode reduzir uso de inseticidas na soja; Embrapa aponta economia de R$ 200 por hectare",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/armadilha-contra-percevejo-marrom-pode-reduzir-uso-de-inseticidas-na-soja-embrapa-aponta-economia-de-r-200-por-hectare/"
+    },
+    {
+      "titulo": "A Amazônia não pode esperar o próximo incêndio",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/a-amazonia-nao-pode-esperar-o-proximo-incendio/"
+    },
+    {
+      "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-02",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
+    },
+    {
+      "titulo": "Produtores de São Sebastião da Grama dominam pódio de concurso estadual de café",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/produtores-de-sao-sebastiao-da-grama-dominam-podio-de-concurso-estadual-de-cafe_521804.html"
+    },
+    {
+      "titulo": "Chuvas favorecem soja, mas temporais ameaçam lavouras",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/chuvas-favorecem-soja--mas-temporais-ameacam-lavouras_521800.html"
+    },
+    {
+      "titulo": "Tilápia brasileira enfrenta concorrência do Vietnã",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/tilapia-brasileira-enfrenta-concorrencia-do-vietna_521796.html"
+    },
+    {
+      "titulo": "Soja perde melhor janela de comercialização de novembro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja-perde-melhor-janela-de-comercializacao-de-novembro_521795.html"
+    },
+    {
+      "titulo": "Goiás: produção de milho deve crescer 19,7% na safra 2026/27",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/goias--producao-de-milho-deve-crescer-19-7--na-safra-2026-27_521794.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-02",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56580",
+      "validade": "2026-12-02"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-02",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56574",
+      "validade": "2026-12-02"
+    },
+    {
+      "titulo": "4. \"Nem dado, nem herdado\", a terra que ninguém queria",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/146226311/4-nem-dado-nem-herdado-a-terra-que-ninguem-queria"
     },
     {
       "titulo": "Paraná recebe encontro nacional das Ceasas em Foz do Iguaçu",
@@ -730,13 +847,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/sc/maximas-devem-chegar-a-30-c-em-dois-municipios-de-santa-catarina-3/"
     },
     {
-      "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-02",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
-    },
-    {
       "titulo": "Agro desacelera e produtor revê investimentos",
       "veiculo": "Agrolink",
       "data": "2026-12-02",
@@ -763,114 +873,6 @@
       "data": "2026-12-02",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/milho-ganha-forca-com-retracao-dos-produtores_521779.html"
-    },
-    {
-      "titulo": "Soja cai a R$ 167 nos portos e produtores seguram vendas",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-cai-a-r--167-nos-portos-e-produtores-seguram-vendas_521778.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-02",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56574",
-      "validade": "2026-12-02"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-02",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56573",
-      "validade": "2026-12-02"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-02",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56563",
-      "validade": "2026-12-02"
-    },
-    {
-      "titulo": "Campanha da OIV destaca a evolução da vitivinicultura brasileira a partir de videira centenária da Serra",
-      "veiculo": "Embrapa",
-      "data": "2026-12-01",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150820027/campanha-da-oiv-destaca-a-evolucao-da-vitivinicultura-brasileira-a-partir-de-videira-centenaria-da-serra"
-    },
-    {
-      "titulo": "Embrapa Agroenergia e Petrobras mapeiam novas frentes em bioenergia e transição energética durante roadshow no Cenpes",
-      "veiculo": "Embrapa",
-      "data": "2026-12-01",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150818936/embrapa-agroenergia-e-petrobras-mapeiam-novas-frentes-em-bioenergia-e-transicao-energetica-durante-roadshow-no-cenpes"
-    },
-    {
-      "titulo": "Mudanças climáticas exigem adaptação e zoneamento de riscos na piscicultura brasileira",
-      "veiculo": "Embrapa",
-      "data": "2026-12-01",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150814983/mudancas-climaticas-exigem-adaptacao-e-zoneamento-de-riscos-na-piscicultura-brasileira"
-    },
-    {
-      "titulo": "EMMA Agro discutirá modelagem matemática e uso de dados para apoiar produtores rurais",
-      "veiculo": "Embrapa",
-      "data": "2026-12-01",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150814716/emma-agro-discutira-modelagem-matematica-e-uso-de-dados-para-apoiar-produtores-rurais"
-    },
-    {
-      "titulo": "AVISO DE PAUTA – Conab e MDS firmam acordo para desenvolver projetos contra a fome e a pobreza",
-      "veiculo": "Conab",
-      "data": "2026-12-01",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-conab-e-mds-firmam-acordo-para-desenvolver-projetos-contra-a-fome-e-a-pobreza"
-    },
-    {
-      "titulo": "Diagnóstico elaborado pela Conab destaca papel estratégico das Ceasas para fortalecer as políticas de abastecimento alimentar no país",
-      "veiculo": "Conab",
-      "data": "2026-12-01",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/diagnostico-elaborado-pela-conab-destaca-papel-estrategico-das-ceasas-para-fortalecer-as-politicas-de-abastecimento-alimentar-no-pais"
-    },
-    {
-      "titulo": "Manejo comunitário supera média histórica e garante primeiros pagamentos do PSA Pirarucu no Amazonas com apoio do Floresta+",
-      "veiculo": "Conab",
-      "data": "2026-12-01",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/manejo-comunitario-supera-media-historica-e-garante-primeiros-pagamentos-do-psa-pirarucu-no-amazonas-com-apoio-do-floresta"
-    },
-    {
-      "titulo": "Em São Paulo, mercado estável para o boi gordo e para as fêmeas",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-01",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61146/em-sao-paulo-mercado-estavel-para-o-boi-gordo-e-para-as-femeas.htm"
-    },
-    {
-      "titulo": "Inflação, juros e preço dos fertilizantes no radar no final de novembro",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-01",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61138/inflacao-juros-e-preco-dos-fertilizantes-no-radar-no-final-de-novembro.htm"
-    },
-    {
-      "titulo": "Boi gordo: preços da arroba caem em função de escalas mais confortáveis",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-precos-da-arroba-caem-em-funcao-de-escalas-mais-confortaveis/"
-    },
-    {
-      "titulo": "Amazônia registra pior novembro em queimadas dos últimos 22 anos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/amazonia-registra-pior-novembro-em-queimadas-dos-ultimos-22-anos/"
     },
     {
       "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
@@ -943,11 +945,53 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61147/fique-sabendo-carne-mais-exportacao-mais-disponibilidade-interna.htm"
     },
     {
-      "titulo": "Mercado do café fecha novembro com alta do arábica impulsionada pela valorização do dólar",
+      "titulo": "Importação de ureia sobe e alcança maior patamar de 2026",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
+    },
+    {
+      "titulo": "Exportação de gado vivo tem o melhor outubro da história e chega a 1,2 milhão de cabeças no ano",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61115/exportacao-de-gado-vivo-tem-o-melhor-outubro-da-historia-e-chega-a-1-2-milhao-de-cabecas-no-ano.htm"
+    },
+    {
+      "titulo": "Argentina confirma foco de gripe aviária em aves de subsistência em Buenos Aires",
       "veiculo": "Canal Rural",
       "data": "2026-12-02",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/cafe/mercado-do-cafe-fecha-novembro-com-alta-do-arabica-impulsionada-pela-valorizacao-do-dolar/"
+      "link": "https://www.canalrural.com.br/aves-e-suinos/argentina-confirma-foco-de-gripe-aviaria-em-aves-de-subsistencia-em-buenos-aires/"
+    },
+    {
+      "titulo": "ABIEC recebe prêmio internacional com projeto Brazilian Beef",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/pecuaria/abiec-recebe-premio-internacional-com-projeto-brazilian-beef/"
+    },
+    {
+      "titulo": "Guerra no Mar Negro eleva custos e ameaça comércio global de grãos e fertilizantes",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/internacional/guerra-no-mar-negro-eleva-custos-e-ameaca-comercio-global-de-graos-e-fertilizantes/"
+    },
+    {
+      "titulo": "El Niño pode reduzir PIB em 1,1%, aponta estudo",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/el-nino-pode-reduzir-pib-em-11-aponta-estudo/"
+    },
+    {
+      "titulo": "Importação de soja pelo Brasil atinge maior patamar em 23 anos",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html"
     },
     {
       "titulo": "Espera por trigo barato pode custar caro a importadores",
@@ -978,11 +1022,11 @@
       "link": "https://www.agrolink.com.br/noticias/exportacoes-de-soja-e-carne-bovina-de-mt-a-uniao-europeia-crescem-34-8--em-seis-meses--diz-imea_521781.html"
     },
     {
-      "titulo": "El Niño pode agravar ferrugem asiática na soja",
-      "veiculo": "Agrolink",
+      "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
+      "veiculo": "g1 Mundo",
       "data": "2026-12-02",
       "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/el-nino-pode-agravar-ferrugem-asiatica-na-soja_521756.html"
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-israel-testa-novo-sistema-antimissil-com-licoes-da-guerra-contra-o-ira.ghtml"
     },
     {
       "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
@@ -990,6 +1034,20 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
+    },
+    {
+      "titulo": "Mercado do café fecha novembro com alta do arábica impulsionada pela valorização do dólar",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/cafe/mercado-do-cafe-fecha-novembro-com-alta-do-arabica-impulsionada-pela-valorizacao-do-dolar/"
+    },
+    {
+      "titulo": "El Niño pode agravar ferrugem asiática na soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/el-nino-pode-agravar-ferrugem-asiatica-na-soja_521756.html"
     },
     {
       "titulo": "Carta Grãos e Agricultura - Brasil deve aumentar a importação de trigo em 2027",
@@ -1018,62 +1076,6 @@
       "data": "2026-12-01",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/economia/petroleo-sobe-quase-5-com-tensao-no-oriente-medio/"
-    },
-    {
-      "titulo": "Soja avança em Chicago e na B3",
-      "veiculo": "Agrolink",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-avanca-em-chicago-e-na-b3_521777.html"
-    },
-    {
-      "titulo": "Milho sobe até 1,25% em Chicago",
-      "veiculo": "Agrolink",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/milho-sobe-ate-1-25--em-chicago_521776.html"
-    },
-    {
-      "titulo": "Exportações de carne bovina de Goiás chegam a US$ 1,7 bilhão",
-      "veiculo": "Agrolink",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-carne-bovina-de-goias-chegam-a-us--1-7-bilhao_521773.html"
-    },
-    {
-      "titulo": "Fixação biológica de nitrogênio é importante durante o ciclo da soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/fixacao-biologica-de-nitrogenio-e-importante-durante-o-ciclo-da-soja_521766.html"
-    },
-    {
-      "titulo": "Câmbio favorece soja, mas pressiona custos do milho",
-      "veiculo": "Agrolink",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/cambio-favorece-soja--mas-pressiona-custos-do-milho_521754.html"
-    },
-    {
-      "titulo": "CNA participa de seminário da OMC sobre medidas sanitárias e fitossanitárias",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/cna-participa-de-seminario-da-omc-sobre-medidas-sanitarias-e-fitossanitarias/"
-    },
-    {
-      "titulo": "Pesquisador do IAC recebe prêmio internacional por contribuições ao setor sucroenergético",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/cana/pesquisador-do-iac-recebe-premio-internacional-por-contribuicoes-ao-setor-sucroenergetico/"
-    },
-    {
-      "titulo": "Fundos ampliam posição comprada em soja e reforçam venda em milho na CBOT",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/fundos-ampliam-posicao-comprada-em-soja-e-reforcam-venda-em-milho-na-cbot/"
     }
   ],
   "cartoes": [
