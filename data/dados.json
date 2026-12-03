@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-03T13:47-03:00",
+  "atualizado_em": "2026-12-03T19:54-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 397.8,
+      "valor": 397.7,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "02/12/2026",
-      "variacao_pct": -0.08,
-      "variacao_desc": "sobre 30/11/2026",
+      "referencia": "03/12/2026",
+      "variacao_pct": -0.03,
+      "variacao_desc": "sobre 02/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 166.14,
+      "valor": 165.91,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "02/12/2026",
-      "variacao_pct": 0.63,
-      "variacao_desc": "sobre 30/11/2026",
+      "referencia": "03/12/2026",
+      "variacao_pct": -0.14,
+      "variacao_desc": "sobre 02/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 67.67,
+      "valor": 67.28,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "02/12/2026",
-      "variacao_pct": -0.44,
-      "variacao_desc": "sobre 30/11/2026",
+      "referencia": "03/12/2026",
+      "variacao_pct": -0.58,
+      "variacao_desc": "sobre 02/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -691,6 +691,41 @@
       "validade": "2026-12-04"
     },
     {
+      "titulo": "Conab apresentou na Indonésia a experiência do PAA com compras da agricultura familiar para a alimentação escolar",
+      "veiculo": "Conab",
+      "data": "2026-12-03",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-apresentou-na-indonesia-a-experiencia-do-paa-com-compras-da-agricultura-familiar-para-a-alimentacao-escolar"
+    },
+    {
+      "titulo": "Conab e MDS formalizam parceria para desenvolver soluções contra a fome e a pobreza",
+      "veiculo": "Conab",
+      "data": "2026-12-03",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-e-mds-formalizam-parceria-para-desenvolver-solucoes-contra-a-fome-e-a-pobreza"
+    },
+    {
+      "titulo": "A Scot Consultoria esteve no Dairy Club da MSD Saúde Animal",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-03",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61158/a-scot-consultoria-esteve-no-dairy-club-da-msd-saude-animal.htm"
+    },
+    {
+      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição em Mato Grosso",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-03",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61157/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-em-mato-grosso.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: sobe a cotação da novilha em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-03",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61155/mercado-do-boi-gordo-sobe-a-cotacao-da-novilha-em-sao-paulo.htm"
+    },
+    {
       "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-03",
@@ -705,88 +740,74 @@
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61150/carta-insumos-falta-de-vacinas-contra-clostridioses-persiste.htm"
     },
     {
-      "titulo": "Paraná entrega primeira certificação de granja de reprodutores suínos sob nova regra federal",
+      "titulo": "Prejuízos em municípios gaúchos atingidos por tempestades chegam a quase R$ 440 milhões",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/parana-entrega-primeira-certificacao-de-granja-de-reprodutores-suinos-sob-nova-regra-federal/"
+      "link": "https://www.canalrural.com.br/nacional/rio-grande-do-sul/prejuizos-em-municipios-gauchos-atingidos-por-tempestades-chegam-a-quase-r-440-milhoes/"
     },
     {
-      "titulo": "Abate de fêmeas cai 16% e muda perspectiva para a pecuária em 2027",
+      "titulo": "Soja: produtores aguardam melhores preços e negócios seguem pontuais no Brasil",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/abate-de-femeas-cai-16-e-muda-perspectiva-para-a-pecuaria-em-2027/"
+      "link": "https://www.canalrural.com.br/diversos/soja-produtores-aguardam-melhores-precos-e-negocios-seguem-pontuais-no-brasil/"
     },
     {
-      "titulo": "Produção industrial recua 0,2% em outubro e acumula alta de 0,1% em 2026",
+      "titulo": "CropLife Brasil projeta agricultura mais produtiva, eficiente e resiliente até 2036",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026-2/"
+      "link": "https://www.canalrural.com.br/agricultura/croplife-brasil-projeta-agricultura-mais-produtiva-eficiente-e-resiliente-ate-2036/"
     },
     {
-      "titulo": "ABPA prepara defesa contra investigação antidumping da Arábia Saudita sobre frango brasileiro",
+      "titulo": "Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/abpa-prepara-defesa-contra-investigacao-antidumping-da-arabia-saudita-sobre-frango-brasileiro/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-70-da-area-no-rio-grande-do-sul-mas-falta-de-chuva-preocupa-no-estado/"
     },
     {
-      "titulo": "Produção industrial recua 0,2% em outubro e acumula alta de 0,1% em 2026",
+      "titulo": "Tráfego de máquina agrícola em acostamento de rodovia é aprovado na Câmara",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026/"
+      "link": "https://www.canalrural.com.br/politica/trafego-de-maquina-agricola-em-acostamento-de-rodovia-e-aprovado-na-camara/"
     },
     {
-      "titulo": "Feijão sobe em todas as categorias com oferta restrita no mercado brasileiro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/feijao-sobe-em-todas-as-categorias-com-oferta-restrita-no-mercado-brasileiro/"
-    },
-    {
-      "titulo": "Preços dos suíno vivo voltam a cair após três meses de recuperação, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/precos-dos-suino-vivo-voltam-a-cair-apos-tres-meses-de-recuperacao-aponta-cepea/"
-    },
-    {
-      "titulo": "Escala 5×2 exige mudanças na rotina das propriedades leiteiras em 2027",
+      "titulo": "Lagarta-elasmo pode elevar os custos da lavoura de milho",
       "veiculo": "Agrolink",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/escala-5-2-exige-mudancas-na-rotina-das-propriedades-leiteiras-em-2027_521871.html"
+      "link": "https://www.agrolink.com.br/noticias/lagarta-elasmo-pode-elevar-os-custos-da-lavoura-de-milho_521908.html"
     },
     {
-      "titulo": "Soja absorve o triplo de zinco com EDTA em teste",
+      "titulo": "Qual o momento certo de monitorar pulgões no trigo?",
       "veiculo": "Agrolink",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-absorve-o-triplo-de-zinco-com-edta-em-teste_521870.html"
+      "link": "https://www.agrolink.com.br/noticias/qual-o-momento-certo-de-monitorar-pulgoes-no-trigo-_521907.html"
     },
     {
-      "titulo": "PIB do Brasil cai 0,4% e agropecuária cresce",
+      "titulo": "Solo encharcado favorece a ocorrência de Pythium no milho",
       "veiculo": "Agrolink",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/pib-do-brasil-cai-0-4--e-agropecuaria-cresce_521868.html"
+      "link": "https://www.agrolink.com.br/noticias/solo-encharcado-favorece-a-ocorrencia-de-pythium-no-milho_521906.html"
     },
     {
-      "titulo": "Produtor de leite precisa entregar mais litros para comprar milho no Paraná",
+      "titulo": "Tripes no algodão: quais sinais indicam a infestação?",
       "veiculo": "Agrolink",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/produtor-de-leite-precisa-entregar-mais-litros-para-comprar-milho-no-parana_521866.html"
+      "link": "https://www.agrolink.com.br/noticias/tripes-no-algodao--quais-sinais-indicam-a-infestacao-_521904.html"
     },
     {
-      "titulo": "Como preparar o solo para o feijão sem provocar compactação",
+      "titulo": "Café arábica sobe até 2,83% em Nova York nesta quinta-feira",
       "veiculo": "Agrolink",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/como-preparar-o-solo-para-o-feijao-sem-provocar-compactacao_521865.html"
+      "link": "https://www.agrolink.com.br/noticias/cafe-arabica-sobe-ate-2-83--em-nova-york-nesta-quinta-feira_521899.html"
     },
     {
       "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
@@ -826,53 +847,39 @@
       "validade": "2026-12-03"
     },
     {
-      "titulo": "Painel reúne dados sobre mortandade de abelhas no Rio Grande do Sul",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150910223/painel-reune-dados-sobre-mortandade-de-abelhas-no-rio-grande-do-sul"
-    },
-    {
-      "titulo": "Uso de bioinsumos para fortalecer transição agroecológica da agricultura familiar é debatido",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150909403/uso-de-bioinsumos-para-fortalecer-transicao-agroecologica-da-agricultura-familiar-e-debatido"
-    },
-    {
-      "titulo": "Equipe da Embrapa recebe o Prêmio Samuel Benchimol pelo projeto “Camarão Ribeirinho Sustentável”",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150908091/equipe-da-embrapa-recebe-o-premio-samuel-benchimol-pelo-projeto-camarao-ribeirinho-sustentavel"
-    },
-    {
-      "titulo": "Estudantes mostram pesquisas e aproximam equipes da Unidade",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150907150/estudantes-mostram-pesquisas-e-aproximam-equipes-da-unidade"
-    },
-    {
-      "titulo": "Brigadistas relatam avanço do fogo e problemas respiratórios em Alter do Chão",
+      "titulo": "Paraná entrega primeira certificação de granja de reprodutores suínos sob nova regra federal",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/brigadistas-relatam-avanco-do-fogo-e-problemas-respiratorios-em-alter-do-chao-3/"
+      "link": "https://www.canalrural.com.br/aves-e-suinos/parana-entrega-primeira-certificacao-de-granja-de-reprodutores-suinos-sob-nova-regra-federal/"
     },
     {
-      "titulo": "Brigadistas relatam avanço do fogo e problemas respiratórios em Alter do Chão",
+      "titulo": "Abate de fêmeas cai 16% e muda perspectiva para a pecuária em 2027",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/brigadistas-relatam-avanco-do-fogo-e-problemas-respiratorios-em-alter-do-chao-2/"
+      "link": "https://www.canalrural.com.br/pecuaria/abate-de-femeas-cai-16-e-muda-perspectiva-para-a-pecuaria-em-2027/"
     },
     {
-      "titulo": "Boi gordo registra maior preço médio mensal em 32 anos, aponta Cepea",
+      "titulo": "Produção industrial recua 0,2% em outubro e acumula alta de 0,1% em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-maior-preco-medio-mensal-em-32-anos-aponta-cepea/"
+      "link": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026-2/"
+    },
+    {
+      "titulo": "ABPA prepara defesa contra investigação antidumping da Arábia Saudita sobre frango brasileiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/abpa-prepara-defesa-contra-investigacao-antidumping-da-arabia-saudita-sobre-frango-brasileiro/"
+    },
+    {
+      "titulo": "Preços dos suíno vivo voltam a cair após três meses de recuperação, aponta Cepea",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/precos-dos-suino-vivo-voltam-a-cair-apos-tres-meses-de-recuperacao-aponta-cepea/"
     },
     {
       "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
@@ -938,11 +945,32 @@
       "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
     },
     {
+      "titulo": "PARAÍBA - Municípios paraibanos são palco de intercâmbio internacional sobre abastecimento, agricultura familiar e segurança alimentar",
+      "veiculo": "Conab",
+      "data": "2026-12-03",
+      "tema": "Internacional",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/paraiba-municipios-paraibanos-sao-palco-de-intercambio-internacional-sobre-abastecimento-agricultura-familiar-e-seguranca-alimentar"
+    },
+    {
       "titulo": "México limita importação de frango sem tarifa e excedente pode pagar até 75%; país é um dos principais mercados para o Brasil",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-03",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml"
+    },
+    {
+      "titulo": "Milho recua na B3 e em Chicago",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/milho-recua-na-b3-e-em-chicago_521900.html"
+    },
+    {
+      "titulo": "Racha no Mercosul: Brasil e Paraguai defendem negociar em bloco; Argentina e Uruguai, flexibilidade para acordos individuais",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-03",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/03/racha-no-mercosul-brasil-e-paraguai-defendem-negociar-em-bloco-argentina-e-uruguai-flexibilidade-para-acordos-individuais.ghtml"
     },
     {
       "titulo": "Falta de trigo para moagem abre espaço ao importado",
@@ -959,13 +987,6 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     },
     {
-      "titulo": "Fique Sabendo - Carne: mais exportação, mais disponibilidade interna",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61147/fique-sabendo-carne-mais-exportacao-mais-disponibilidade-interna.htm"
-    },
-    {
       "titulo": "Importação de ureia sobe e alcança maior patamar de 2026",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-02",
@@ -978,6 +999,27 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/investigacao-da-arabia-saudita-sobre-frango-brasileiro-nao-restringe-importacoes-diz-governo.ghtml"
+    },
+    {
+      "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-israel-testa-novo-sistema-antimissil-com-licoes-da-guerra-contra-o-ira.ghtml"
+    },
+    {
+      "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
+    },
+    {
+      "titulo": "Fique Sabendo - Carne: mais exportação, mais disponibilidade interna",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61147/fique-sabendo-carne-mais-exportacao-mais-disponibilidade-interna.htm"
     },
     {
       "titulo": "Soja sobe em Chicago nesta quarta-feira",
@@ -999,20 +1041,6 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/oleo-de-soja-recua-em-chicago-com-maior-oferta-a-vista_521819.html"
-    },
-    {
-      "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/video-israel-testa-novo-sistema-antimissil-com-licoes-da-guerra-contra-o-ira.ghtml"
-    },
-    {
-      "titulo": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
     },
     {
       "titulo": "Capacitação gratuita da Embrapa em tecnologia pós-colheita amplia atuação internacional",
@@ -1055,27 +1083,6 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/importacao-de-soja-pelo-brasil-atinge-maior-patamar-em-23-anos_521798.html"
-    },
-    {
-      "titulo": "Argentina confirma foco de gripe aviária em aves de subsistência em Buenos Aires",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/argentina-confirma-foco-de-gripe-aviaria-em-aves-de-subsistencia-em-buenos-aires/"
-    },
-    {
-      "titulo": "ABIEC recebe prêmio internacional com projeto Brazilian Beef",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/pecuaria/abiec-recebe-premio-internacional-com-projeto-brazilian-beef/"
-    },
-    {
-      "titulo": "Guerra no Mar Negro eleva custos e ameaça comércio global de grãos e fertilizantes",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/internacional/guerra-no-mar-negro-eleva-custos-e-ameaca-comercio-global-de-graos-e-fertilizantes/"
     }
   ],
   "cartoes": [
