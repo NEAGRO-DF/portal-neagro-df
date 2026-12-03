@@ -1,21 +1,17 @@
 {
-  "atualizado_em": "2026-12-03T09:28-03:00",
+  "atualizado_em": "2026-12-03T13:47-03:00",
   "indicadores": [
     {
       "id": "dolar",
       "nome": "Dólar comercial",
-      "valor": 5.5906,
+      "valor": 5.6059,
       "unidade": "R$/US$",
       "casas": 4,
-      "referencia": "02/12/2026",
-      "variacao_pct": 2.07,
+      "referencia": "03/12/2026",
+      "variacao_pct": 2.64,
       "variacao_desc": "em 20 pregões",
       "grupo": "macro",
       "serie": [
-        [
-          "04/11",
-          5.4772
-        ],
         [
           "05/11",
           5.4615
@@ -91,6 +87,10 @@
         [
           "02/12",
           5.5906
+        ],
+        [
+          "03/12",
+          5.6059
         ]
       ],
       "fonte": "Banco Central do Brasil, SGS série 10813 (taxa de câmbio livre, dólar, compra)",
@@ -187,11 +187,11 @@
       "fonte": "Banco Central do Brasil, SGS série 21619 (taxa de câmbio livre, euro, venda)",
       "link": "https://www3.bcb.gov.br/sgspub/",
       "automatico": true,
-      "valor": 6.0698,
-      "referencia": "02/12/2026",
+      "valor": 6.0696,
+      "referencia": "03/12/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json",
       "extraido_em": "2026-12-03",
-      "variacao_pct": -1.38,
+      "variacao_pct": -1.02,
       "variacao_desc": "em 20 pregões"
     },
     {
@@ -661,10 +661,169 @@
     {
       "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
+      "data": "2026-12-05",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56588",
+      "validade": "2026-12-05"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-04",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56587",
+      "validade": "2026-12-04"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-04",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56586",
+      "validade": "2026-12-04"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
       "data": "2026-12-04",
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56579",
       "validade": "2026-12-04"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-03",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
+      "titulo": "Carta Insumos - Falta de vacinas contra clostridioses persiste",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-03",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61150/carta-insumos-falta-de-vacinas-contra-clostridioses-persiste.htm"
+    },
+    {
+      "titulo": "Paraná entrega primeira certificação de granja de reprodutores suínos sob nova regra federal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/parana-entrega-primeira-certificacao-de-granja-de-reprodutores-suinos-sob-nova-regra-federal/"
+    },
+    {
+      "titulo": "Abate de fêmeas cai 16% e muda perspectiva para a pecuária em 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/abate-de-femeas-cai-16-e-muda-perspectiva-para-a-pecuaria-em-2027/"
+    },
+    {
+      "titulo": "Produção industrial recua 0,2% em outubro e acumula alta de 0,1% em 2026",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026-2/"
+    },
+    {
+      "titulo": "ABPA prepara defesa contra investigação antidumping da Arábia Saudita sobre frango brasileiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/abpa-prepara-defesa-contra-investigacao-antidumping-da-arabia-saudita-sobre-frango-brasileiro/"
+    },
+    {
+      "titulo": "Produção industrial recua 0,2% em outubro e acumula alta de 0,1% em 2026",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/producao-industrial-recua-02-em-outubro-e-acumula-alta-de-01-em-2026/"
+    },
+    {
+      "titulo": "Feijão sobe em todas as categorias com oferta restrita no mercado brasileiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/feijao-sobe-em-todas-as-categorias-com-oferta-restrita-no-mercado-brasileiro/"
+    },
+    {
+      "titulo": "Preços dos suíno vivo voltam a cair após três meses de recuperação, aponta Cepea",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/precos-dos-suino-vivo-voltam-a-cair-apos-tres-meses-de-recuperacao-aponta-cepea/"
+    },
+    {
+      "titulo": "Escala 5×2 exige mudanças na rotina das propriedades leiteiras em 2027",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/escala-5-2-exige-mudancas-na-rotina-das-propriedades-leiteiras-em-2027_521871.html"
+    },
+    {
+      "titulo": "Soja absorve o triplo de zinco com EDTA em teste",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja-absorve-o-triplo-de-zinco-com-edta-em-teste_521870.html"
+    },
+    {
+      "titulo": "PIB do Brasil cai 0,4% e agropecuária cresce",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/pib-do-brasil-cai-0-4--e-agropecuaria-cresce_521868.html"
+    },
+    {
+      "titulo": "Produtor de leite precisa entregar mais litros para comprar milho no Paraná",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/produtor-de-leite-precisa-entregar-mais-litros-para-comprar-milho-no-parana_521866.html"
+    },
+    {
+      "titulo": "Como preparar o solo para o feijão sem provocar compactação",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/como-preparar-o-solo-para-o-feijao-sem-provocar-compactacao_521865.html"
+    },
+    {
+      "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-03",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/precos-do-suino-vivo-e-da-carcaca-caem-em-novembro_521859.html"
+    },
+    {
+      "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-03",
+      "tema": "Economia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel"
+    },
+    {
+      "titulo": "Novo aplicativo da Caixa permite consultar saldos esquecidos",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-03",
+      "tema": "Economia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/novo-aplicativo-da-caixa-permite-consultar-saldos-esquecidos"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-03",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56583",
+      "validade": "2026-12-03"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-03",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56582",
+      "validade": "2026-12-03"
     },
     {
       "titulo": "Painel reúne dados sobre mortandade de abelhas no Rio Grande do Sul",
@@ -695,20 +854,6 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150907150/estudantes-mostram-pesquisas-e-aproximam-equipes-da-unidade"
     },
     {
-      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "Carta Insumos - Falta de vacinas contra clostridioses persiste",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61150/carta-insumos-falta-de-vacinas-contra-clostridioses-persiste.htm"
-    },
-    {
       "titulo": "Brigadistas relatam avanço do fogo e problemas respiratórios em Alter do Chão",
       "veiculo": "Canal Rural",
       "data": "2026-12-03",
@@ -728,151 +873,6 @@
       "data": "2026-12-03",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-registra-maior-preco-medio-mensal-em-32-anos-aponta-cepea/"
-    },
-    {
-      "titulo": "Brigadistas relatam avanço do fogo e problemas respiratórios em Alter do Chão",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/brigadistas-relatam-avanco-do-fogo-e-problemas-respiratorios-em-alter-do-chao/"
-    },
-    {
-      "titulo": "Frio fora de época: massa de ar polar derruba temperaturas no Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/frio-fora-de-epoca-massa-de-ar-polar-derruba-temperaturas-no-brasil/"
-    },
-    {
-      "titulo": "Paraná conclui plantio de milho e preços sobem",
-      "veiculo": "Agrolink",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/parana-conclui-plantio-de-milho-e-precos-sobem_521847.html"
-    },
-    {
-      "titulo": "Soja sobe no Paraná e segue a R$ 167 em dois portos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-sobe-no-parana-e-segue-a-r--167-em-dois-portos_521846.html"
-    },
-    {
-      "titulo": "Teste na soja registra 6 vezes mais boro pela face inferior",
-      "veiculo": "Agrolink",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/teste-na-soja-registra-6-vezes-mais-boro-pela-face-inferior_521837.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-03",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56583",
-      "validade": "2026-12-03"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-03",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56582",
-      "validade": "2026-12-03"
-    },
-    {
-      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-03",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56577",
-      "validade": "2026-12-03"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-03",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56576",
-      "validade": "2026-12-03"
-    },
-    {
-      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-03",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56565",
-      "validade": "2026-12-03"
-    },
-    {
-      "titulo": "Embrapa Agroecossistemas Nordeste apresenta novo foco de atuação a gestores e parceiros institucionais em Brasília",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886036/embrapa-agroecossistemas-nordeste-apresenta-novo-foco-de-atuacao-a-gestores-e-parceiros-institucionais-em-brasilia"
-    },
-    {
-      "titulo": "Unidades Satélites de venda do ProVB garantem alimento aos rebanhos em contexto de emergência climática",
-      "veiculo": "Conab",
-      "data": "2026-12-02",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/unidades-satelites-de-venda-do-provb-garantem-alimento-aos-rebanhos-em-contexto-de-emergencia-climatica"
-    },
-    {
-      "titulo": "A Scot Consultoria esteve em Rio Branco-AC para apresentar os resultados do estudo sobre a pecuária de corte no estado",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-02",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61153/a-scot-consultoria-esteve-em-rio-branco-ac-para-apresentar-os-resultados-do-estudo-sobre-a-pecuaria-de-corte-no-estado.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-02",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61148/mercado-do-boi-gordo-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Em São Paulo, mercado estável para o boi gordo e para as fêmeas",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-02",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61146/em-sao-paulo-mercado-estavel-para-o-boi-gordo-e-para-as-femeas.htm"
-    },
-    {
-      "titulo": "Arábia Saudita abre investigação contra frango do Brasil; país é o segundo maior comprador do produto nacional",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-02",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/02/arabia-saudita-abre-investigacao-contra-frango-do-brasil.ghtml"
-    },
-    {
-      "titulo": "Pancadas com trovoadas se espalham do Maranhão ao Ceará na quinta (3/12)",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/agrotempo/noticia/pancadas-com-trovoadas-se-espalham-do-maranhao-ao-ceara-na-quinta--3-12-_521839.html"
-    },
-    {
-      "titulo": "Café sobe em Nova York e Londres nesta quarta-feira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-sobe-em-nova-york-e-londres-nesta-quarta-feira_521831.html"
-    },
-    {
-      "titulo": "Embrapa apresenta resultados de pesquisa sobre o manejo da cigarrinha e dos enfezamentos do milho",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150883462/embrapa-apresenta-resultados-de-pesquisa-sobre-o-manejo-da-cigarrinha-e-dos-enfezamentos-do-milho"
-    },
-    {
-      "titulo": "Embrapa instala Conselho da RPPN do Caju e fortalece gestão participativa da biodiversidade em SE",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150882293/embrapa-instala-conselho-da-rppn-do-caju-e-fortalece-gestao-participativa-da-biodiversidade-em-se"
     },
     {
       "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
@@ -952,13 +952,6 @@
       "link": "https://www.agrolink.com.br/noticias/falta-de-trigo-para-moagem-abre-espaco-ao-importado_521848.html"
     },
     {
-      "titulo": "Capacitação gratuita da Embrapa em tecnologia pós-colheita amplia atuação internacional",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886121/capacitacao-gratuita-da-embrapa-em-tecnologia-pos-colheita-amplia-atuacao-internacional"
-    },
-    {
       "titulo": "Tarifas norte-americanas: o Brasil produzirá menos açúcar e mais etanol?",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-02",
@@ -978,13 +971,6 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
-    },
-    {
-      "titulo": "IA lidera criação e eliminação de empregos até 2032, diz Fórum Econômico Mundial",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ia-lidera-criacao-e-eliminacao-de-empregos-ate-2032-diz-forum-economico-mundial/"
     },
     {
       "titulo": "Investigação da Arábia Saudita sobre frango brasileiro não restringe importações, diz governo",
@@ -1015,13 +1001,6 @@
       "link": "https://www.agrolink.com.br/noticias/oleo-de-soja-recua-em-chicago-com-maior-oferta-a-vista_521819.html"
     },
     {
-      "titulo": "ABPA rebate suspeita de dumping na exportação de frango a Arábia Saudita 02/12/2026",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/abpa-rebate-suspeita-de-dumping-na-exportacao-de-frango-a-arabia-saudita-02-12-2026_521817.html"
-    },
-    {
       "titulo": "VÍDEO: Israel testa novo sistema antimíssil 'do futuro', superior ao Domo de Ferro e com 'lições da guerra' contra o Irã",
       "veiculo": "g1 Mundo",
       "data": "2026-12-02",
@@ -1034,6 +1013,27 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/02/acordo-com-ue-avanca-mas-tensoes-entre-lula-e-milei-desafiam-mercosul.ghtml"
+    },
+    {
+      "titulo": "Capacitação gratuita da Embrapa em tecnologia pós-colheita amplia atuação internacional",
+      "veiculo": "Embrapa",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886121/capacitacao-gratuita-da-embrapa-em-tecnologia-pos-colheita-amplia-atuacao-internacional"
+    },
+    {
+      "titulo": "IA lidera criação e eliminação de empregos até 2032, diz Fórum Econômico Mundial",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/ia-lidera-criacao-e-eliminacao-de-empregos-ate-2032-diz-forum-economico-mundial/"
+    },
+    {
+      "titulo": "ABPA rebate suspeita de dumping na exportação de frango a Arábia Saudita 02/12/2026",
+      "veiculo": "Agrolink",
+      "data": "2026-12-02",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/abpa-rebate-suspeita-de-dumping-na-exportacao-de-frango-a-arabia-saudita-02-12-2026_521817.html"
     },
     {
       "titulo": "Exportação de gado vivo tem o melhor outubro da história e chega a 1,2 milhão de cabeças no ano",
@@ -1519,9 +1519,16 @@
               "national currency/100kg",
               "23/11/2026",
               4.0
+            ],
+            [
+              "Leite cru ao produtor",
+              46.06,
+              "100KG",
+              "01/10/2026",
+              -22.8
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
