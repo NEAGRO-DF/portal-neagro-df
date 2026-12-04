@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T08:08-03:00",
+  "atualizado_em": "2026-12-04T12:43-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -659,12 +659,78 @@
   },
   "noticias": [
     {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-06",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56602",
+      "validade": "2026-12-06"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-05",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56596",
+      "validade": "2026-12-05"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-05",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56595",
+      "validade": "2026-12-05"
+    },
+    {
       "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-05",
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56588",
       "validade": "2026-12-05"
+    },
+    {
+      "titulo": "A Scot Consultoria participou da FScience Academy",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-04",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61159/a-scot-consultoria-participou-da-fscience-academy.htm"
+    },
+    {
+      "titulo": "Pedro Lupion deixa Câmara e assume Agricultura no Paraná",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/parana/pedro-lupion-deixa-camara-e-assume-agricultura-no-parana/"
+    },
+    {
+      "titulo": "Embrapa atualiza publicação sobre eficácia de fungicidas no controle de doenças da soja",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/embrapa-atualiza-publicacao-sobre-eficacia-de-fungicidas-no-controle-de-doencas-da-soja/"
+    },
+    {
+      "titulo": "Produtor de leite pode ganhar renda extra com vegetação nativa",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/produtor-de-leite-pode-ganhar-renda-extra-com-vegetacao-nativa/"
+    },
+    {
+      "titulo": "Arroba do boi gordo perde força no mercado futuro e negócios desaceleram",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/"
+    },
+    {
+      "titulo": "Lula precisa encarar a realidade econômica do país",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/lula-precisa-encarar-a-realidade-economica-do-pais/"
     },
     {
       "titulo": "Chuvas atrasam colheita de cana e puxam alta nos preços do etanol e do açúcar no mercado paulista, aponta USP",
@@ -679,6 +745,64 @@
       "data": "2026-12-04",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml"
+    },
+    {
+      "titulo": "Falta de chuva ameaça lavouras de milho em áreas do RS",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html"
+    },
+    {
+      "titulo": "Marcos Matos assume presidência executiva do Cecafé",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/marcos-matos-assume-presidencia-executiva-do-cecafe_521936.html"
+    },
+    {
+      "titulo": "Safra de trigo regista qualidade variável no RS",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/safra-de-trigo-regista-qualidade-variavel-no-rs_521933.html"
+    },
+    {
+      "titulo": "Mercado de frango enfrenta pressão sobre as cotações",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/mercado-de-frango-enfrenta-pressao-sobre-as-cotacoes_521931.html"
+    },
+    {
+      "titulo": "Mercado de ovos começa dezembro com preços estáveis",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/mercado-de-ovos-comeca-dezembro-com-precos-estaveis_521930.html"
+    },
+    {
+      "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-04",
+      "tema": "Economia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-04",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56592",
+      "validade": "2026-12-04"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-04",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56591",
+      "validade": "2026-12-04"
     },
     {
       "titulo": "Trigo tipo 1 tem cotação de até R$ 1.700 por tonelada no PR",
@@ -709,13 +833,6 @@
       "link": "https://www.agrolink.com.br/noticias/algodao--mais-plantas-nem-sempre-significam-maior-producao_521913.html"
     },
     {
-      "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-04",
-      "tema": "Economia",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro"
-    },
-    {
       "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-04",
@@ -740,41 +857,6 @@
       "validade": "2026-12-04"
     },
     {
-      "titulo": "Jornada Técnica discute diversificação dos sistemas agroflorestais em Tomé-Açu",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150940276/jornada-tecnica-discute-diversificacao-dos-sistemas-agroflorestais-em-tome-acu"
-    },
-    {
-      "titulo": "Estudo aponta importância do reflorestamento para conservação da Caatinga e mitigação climática",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150938072/estudo-aponta-importancia-do-reflorestamento-para-conservacao-da-caatinga-e-mitigacao-climatica"
-    },
-    {
-      "titulo": "Embrapa e Suframa assinam parceria para interiorizar investimentos de PD&I",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150937810/embrapa-e-suframa-assinam-parceria--para-interiorizar-investimentos-de-pdi"
-    },
-    {
-      "titulo": "Embrapa e Suframa assinam parceria para interiorizar investimentos de PD&I",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150937450/embrapa-e-suframa-assinam-parceria--para-interiorizar-investimentos-de-pdi"
-    },
-    {
-      "titulo": "Embrapa e Suframa assinam parceria para interiorizar investimentos de PD&I",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150934343/embrapa-e-suframa-assinam-parceria--para-interiorizar-investimentos-de-pdi"
-    },
-    {
       "titulo": "Conab apresentou na Indonésia a experiência do PAA com compras da agricultura familiar para a alimentação escolar",
       "veiculo": "Conab",
       "data": "2026-12-03",
@@ -794,83 +876,6 @@
       "data": "2026-12-03",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61158/a-scot-consultoria-esteve-no-dairy-club-da-msd-saude-animal.htm"
-    },
-    {
-      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição em Mato Grosso",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61157/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-em-mato-grosso.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: sobe a cotação da novilha em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61155/mercado-do-boi-gordo-sobe-a-cotacao-da-novilha-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "Carta Insumos - Falta de vacinas contra clostridioses persiste",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-03",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61150/carta-insumos-falta-de-vacinas-contra-clostridioses-persiste.htm"
-    },
-    {
-      "titulo": "Preços do boi gordo continuam em alta por conta do encurtamento das escalas de abate",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/precos-do-boi-gordo-continuam-em-alta-por-conta-do-encurtamento-das-escalas-de-abate/"
-    },
-    {
-      "titulo": "Prejuízos em municípios gaúchos atingidos por tempestades chegam a quase R$ 440 milhões",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/nacional/rio-grande-do-sul/prejuizos-em-municipios-gauchos-atingidos-por-tempestades-chegam-a-quase-r-440-milhoes/"
-    },
-    {
-      "titulo": "Soja: produtores aguardam melhores preços e negócios seguem pontuais no Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/soja-produtores-aguardam-melhores-precos-e-negocios-seguem-pontuais-no-brasil/"
-    },
-    {
-      "titulo": "CropLife Brasil projeta agricultura mais produtiva, eficiente e resiliente até 2036",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/croplife-brasil-projeta-agricultura-mais-produtiva-eficiente-e-resiliente-ate-2036/"
-    },
-    {
-      "titulo": "Plantio de soja ultrapassa 70% da área no Rio Grande do Sul, mas falta de chuva preocupa no estado",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/plantio-de-soja-ultrapassa-70-da-area-no-rio-grande-do-sul-mas-falta-de-chuva-preocupa-no-estado/"
-    },
-    {
-      "titulo": "Lagarta-elasmo pode elevar os custos da lavoura de milho",
-      "veiculo": "Agrolink",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/lagarta-elasmo-pode-elevar-os-custos-da-lavoura-de-milho_521908.html"
-    },
-    {
-      "titulo": "Entenda novo programa de incentivo à indústria química sustentável",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-03",
-      "tema": "Economia",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-novo-programa-de-incentivo-industria-quimica-sustentavel"
     },
     {
       "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
@@ -957,6 +962,34 @@
       "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
     },
     {
+      "titulo": "El Niño deve se prolongar até março e ganhar força nos próximos meses",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-deve-se-prolongar-ate-marco-e-ganhar-forca-nos-proximos-meses/"
+    },
+    {
+      "titulo": "Dúvidas sobre segunda etapa do ajuste fiscal pressionam dólar e juros",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-04",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/duvidas-sobre-segunda-etapa-do-ajuste-fiscal-pressionam-dolar-e-juros/"
+    },
+    {
+      "titulo": "Soja perde força em Chicago com queda do farelo e realização de lucros",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-com-queda-do-farelo-e-realizacao-de-lucros_521940.html"
+    },
+    {
+      "titulo": "Dólar forte pressiona trigo e soja em Chicago",
+      "veiculo": "Agrolink",
+      "data": "2026-12-04",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+    },
+    {
       "titulo": "Soja pode bater recorde no Brasil sob El Niño intenso",
       "veiculo": "Agrolink",
       "data": "2026-12-04",
@@ -971,11 +1004,11 @@
       "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
     },
     {
-      "titulo": "Embrapa discute manejo sustentável e fortalecimento de redes de pesquisa no Dia Mundial do Solo",
-      "veiculo": "Embrapa",
-      "data": "2026-12-03",
+      "titulo": "Milei pede apoio do Mercosul em disputa com Reino Unido: 'Petróleo das Malvinas é dos argentinos'",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-04",
       "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150940311/embrapa-discute-manejo-sustentavel-e-fortalecimento-de-redes-de-pesquisa-no-dia-mundial-do-solo"
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/petroleo-e-patrimonio-de-todos-os-argentinos-diz-milei-sobre-disputa-com-reino-unido.ghtml"
     },
     {
       "titulo": "PARAÍBA - Municípios paraibanos são palco de intercâmbio internacional sobre abastecimento, agricultura familiar e segurança alimentar",
@@ -1011,6 +1044,13 @@
       "data": "2026-12-03",
       "tema": "Internacional",
       "link": "https://g1.globo.com/politica/noticia/2026/12/03/racha-no-mercosul-brasil-e-paraguai-defendem-negociar-em-bloco-argentina-e-uruguai-flexibilidade-para-acordos-individuais.ghtml"
+    },
+    {
+      "titulo": "Embrapa discute manejo sustentável e fortalecimento de redes de pesquisa no Dia Mundial do Solo",
+      "veiculo": "Embrapa",
+      "data": "2026-12-03",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150940311/embrapa-discute-manejo-sustentavel-e-fortalecimento-de-redes-de-pesquisa-no-dia-mundial-do-solo"
     },
     {
       "titulo": "Falta de trigo para moagem abre espaço ao importado",
@@ -1060,41 +1100,6 @@
       "data": "2026-12-02",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61147/fique-sabendo-carne-mais-exportacao-mais-disponibilidade-interna.htm"
-    },
-    {
-      "titulo": "Soja sobe em Chicago nesta quarta-feira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-sobe-em-chicago-nesta-quarta-feira_521833.html"
-    },
-    {
-      "titulo": "Milho: cotações em Chicago e na B3 nesta quarta-feira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/milho--cotacoes-em-chicago-e-na-b3-nesta-quarta-feira_521832.html"
-    },
-    {
-      "titulo": "Óleo de soja recua em Chicago com maior oferta à vista",
-      "veiculo": "Agrolink",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/oleo-de-soja-recua-em-chicago-com-maior-oferta-a-vista_521819.html"
-    },
-    {
-      "titulo": "Capacitação gratuita da Embrapa em tecnologia pós-colheita amplia atuação internacional",
-      "veiculo": "Embrapa",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150886121/capacitacao-gratuita-da-embrapa-em-tecnologia-pos-colheita-amplia-atuacao-internacional"
-    },
-    {
-      "titulo": "IA lidera criação e eliminação de empregos até 2032, diz Fórum Econômico Mundial",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-02",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ia-lidera-criacao-e-eliminacao-de-empregos-ate-2032-diz-forum-economico-mundial/"
     }
   ],
   "cartoes": [
@@ -1501,7 +1506,7 @@
           "fonte": "USDA/FAS, Production, Supply and Distribution (PSD Online)",
           "link": "https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads",
           "endpoint": "https://apps.fas.usda.gov/psdonline/downloads/psd_{oilseeds,grains_pulses,livestock}_csv.zip",
-          "extraido_em": "2026-12-03",
+          "extraido_em": "2026-12-04",
           "automatico": true
         },
         {
