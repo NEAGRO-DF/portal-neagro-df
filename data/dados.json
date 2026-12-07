@@ -1,21 +1,17 @@
 {
-  "atualizado_em": "2026-12-07T12:46-03:00",
+  "atualizado_em": "2026-12-07T19:18-03:00",
   "indicadores": [
     {
       "id": "dolar",
       "nome": "Dólar comercial",
-      "valor": 5.6928,
+      "valor": 5.67,
       "unidade": "R$/US$",
       "casas": 4,
-      "referencia": "04/12/2026",
-      "variacao_pct": 3.49,
+      "referencia": "07/12/2026",
+      "variacao_pct": 2.83,
       "variacao_desc": "em 20 pregões",
       "grupo": "macro",
       "serie": [
-        [
-          "06/11",
-          5.5007
-        ],
         [
           "09/11",
           5.514
@@ -91,6 +87,10 @@
         [
           "04/12",
           5.6928
+        ],
+        [
+          "07/12",
+          5.67
         ]
       ],
       "fonte": "Banco Central do Brasil, SGS série 10813 (taxa de câmbio livre, dólar, compra)",
@@ -187,11 +187,11 @@
       "fonte": "Banco Central do Brasil, SGS série 21619 (taxa de câmbio livre, euro, venda)",
       "link": "https://www3.bcb.gov.br/sgspub/",
       "automatico": true,
-      "valor": 6.1728,
-      "referencia": "04/12/2026",
+      "valor": 6.1617,
+      "referencia": "07/12/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json",
       "extraido_em": "2026-12-07",
-      "variacao_pct": 0.67,
+      "variacao_pct": -0.2,
       "variacao_desc": "em 20 pregões"
     },
     {
@@ -216,9 +216,9 @@
       "valor": 397.5,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "04/12/2026",
-      "variacao_pct": -0.05,
-      "variacao_desc": "sobre 03/12/2026",
+      "referencia": "07/12/2026",
+      "variacao_pct": 0.0,
+      "variacao_desc": "sobre 04/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 165.44,
+      "valor": 164.97,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "04/12/2026",
+      "referencia": "07/12/2026",
       "variacao_pct": -0.28,
-      "variacao_desc": "sobre 03/12/2026",
+      "variacao_desc": "sobre 04/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 67.23,
+      "valor": 67.09,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "04/12/2026",
-      "variacao_pct": -0.07,
-      "variacao_desc": "sobre 03/12/2026",
+      "referencia": "07/12/2026",
+      "variacao_pct": -0.21,
+      "variacao_desc": "sobre 04/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -675,11 +675,160 @@
       "validade": "2026-12-08"
     },
     {
+      "titulo": "XI Encontro Nacional da Cultura do Sorgo debate intensificação sustentável de sistemas produtivos",
+      "veiculo": "Embrapa",
+      "data": "2026-12-07",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151096031/xi-encontro-nacional-da-cultura-do-sorgo-debate-intensificacao-sustentavel-de-sistemas-produtivos"
+    },
+    {
+      "titulo": "Novo curso on-line da Embrapa ensina a plantar água",
+      "veiculo": "Embrapa",
+      "data": "2026-12-07",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151095529/novo-curso-on-line-da-embrapa-ensina-a-plantar-agua"
+    },
+    {
+      "titulo": "Estudo da Embrapa projeta futuros possíveis para a cadeia da cana-de-açúcar até 2050",
+      "veiculo": "Embrapa",
+      "data": "2026-12-07",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151092013/estudo-da-embrapa-projeta-futuros-possiveis-para-a-cadeia-da-cana-de-acucar-ate-2050"
+    },
+    {
+      "titulo": "Pesquisadora participa de workshop sobre cannabis e Uma Só Saúde",
+      "veiculo": "Embrapa",
+      "data": "2026-12-07",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151089949/pesquisadora-participa-de-workshop-sobre-cannabis-e-uma-so-saude"
+    },
+    {
+      "titulo": "IV Ciranda Agroecológica leva 499 estudantes a vivências de ciência, arte e educação",
+      "veiculo": "Embrapa",
+      "data": "2026-12-07",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151089802/iv-ciranda-agroecologica-leva-499-estudantes-a-vivencias-de-ciencia-arte-e-educacao"
+    },
+    {
+      "titulo": "A Scot Consultoria participou do treinamento do time da Casale",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61166/a-scot-consultoria-participou-do-treinamento-do-time-da-casale.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: a semana começa com cotação estável em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61164/mercado-do-boi-gordo-a-semana-comeca-com-cotacao-estavel-em-sao-paulo.htm"
+    },
+    {
       "titulo": "Mercado do boi gordo: cotações em alta na região Sul de Goiás",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-07",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61161/mercado-do-boi-gordo-cotacoes-em-alta-na-regiao-sul-de-goias.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61165/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
+      "titulo": "Juros futuros fecham em leve baixa após detalhamento do pacote fiscal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/juros-futuros-fecham-em-leve-baixa-apos-detalhamento-do-pacote-fiscal/"
+    },
+    {
+      "titulo": "Queimadas no Marajó atingem plantios, água potável e venda de açaí",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/queimadas-no-marajo-atingem-plantios-agua-potavel-e-venda-de-acai/"
+    },
+    {
+      "titulo": "Produtores não devem pagar por descontrole de gastos do governo, diz Sistema Faep",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/produtores-nao-devem-pagar-por-descontrole-de-gastos-do-governo-diz-sistema-faep/"
+    },
+    {
+      "titulo": "Parceria amplia acesso de produtores à plataforma Meu Imóvel Rural",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/parceria-amplia-acesso-de-produtores-a-plataforma-meu-imovel-rural/"
+    },
+    {
+      "titulo": "Moretti diz que pacote fiscal busca centro da meta e permite avanço maior",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/moretti-diz-que-pacote-fiscal-busca-centro-da-meta-e-permite-avanco-maior/"
+    },
+    {
+      "titulo": "Café fecha em queda nas bolsas de Nova York e Londres",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-fecha-em-queda-nas-bolsas-de-nova-york-e-londres_522035.html"
+    },
+    {
+      "titulo": "Mercado do boi começa a semana estável",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/mercado-do-boi-comeca-a-semana-estavel_522030.html"
+    },
+    {
+      "titulo": "Nodulação da soja: como avaliar as raízes e identificar nódulos ativos",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/nodulacao-da-soja--como-avaliar-as-raizes-e-identificar-nodulos-ativos_522024.html"
+    },
+    {
+      "titulo": "Cultivar de café errada pode elevar custos e reduzir a produção",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cultivar-de-cafe-errada-pode-elevar-custos-e-reduzir-a-producao_522017.html"
+    },
+    {
+      "titulo": "Como identificar e acompanhar lagartas em lavouras de arroz irrigado",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/como-identificar-e-acompanhar-lagartas-em-lavouras-de-arroz-irrigado_522016.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-07",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56623",
+      "validade": "2026-12-07"
+    },
+    {
+      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-07",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56622",
+      "validade": "2026-12-07"
     },
     {
       "titulo": "A Scot Consultoria esteve no Dairy Club da MSD Saúde Animal",
@@ -722,156 +871,6 @@
       "data": "2026-12-07",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/consultoria-reduz-soja-e-milho-de-verao_521997.html"
-    },
-    {
-      "titulo": "Pontos de carbono podem ajudar a soja a enfrentar a seca",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/pontos-de-carbono-podem-ajudar-a-soja-a-enfrentar-a-seca_521994.html"
-    },
-    {
-      "titulo": "Milho perde valor após alta registrada em novembro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-cepea--demanda-enfraquecida-pressiona-valores-neste-inicio-de-dezembro_521990.html"
-    },
-    {
-      "titulo": "Preços da soja recuam na reta final da semeadura",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-cepea--dolar-cai-e-pressiona-cotacoes--semeadura-avanca-no-brasil_521989.html"
-    },
-    {
-      "titulo": "Moinhos alugam silos para garantir trigo no RS",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/moinhos-alugam-silos-para-garantir-trigo-no-rs_521984.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-07",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56623",
-      "validade": "2026-12-07"
-    },
-    {
-      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-07",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56622",
-      "validade": "2026-12-07"
-    },
-    {
-      "titulo": "Semana começa chuva forte, granizo e ventos acima de 70 km/h; veja a previsão",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/semana-comeca-chuva-forte-granizo-e-ventos-acima-de-70-km-h-veja-a-previsao/"
-    },
-    {
-      "titulo": "Milho sobe no Paraná e chega a R$ 65,45 por saca",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-sobe-no-parana-e-chega-a-r--65-45-por-saca_521982.html"
-    },
-    {
-      "titulo": "Milho sob pressão leva consultoria a indicar venda em etapas",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-sob-pressao-leva-consultoria-a-indicar-venda-em-etapas_521981.html"
-    },
-    {
-      "titulo": "O que avaliar antes de vender a soja da safra 2026/27",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/o-que-avaliar-antes-de-vender-a-soja-da-safra-2026-27_521979.html"
-    },
-    {
-      "titulo": "Biotecnologia pode pesar 50% no preço da semente de soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/biotecnologia-pode-pesar-50--no-preco-da-semente-de-soja_521970.html"
-    },
-    {
-      "titulo": "Dívida ganha peso em 14 de 24 empresas do agro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/divida-ganha-peso-em-14-de-24-empresas-do-agro_521969.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-07",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56614",
-      "validade": "2026-12-07"
-    },
-    {
-      "titulo": "Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-06",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml"
-    },
-    {
-      "titulo": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-06",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml"
-    },
-    {
-      "titulo": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-06",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml"
-    },
-    {
-      "titulo": "Arroba do boi experimenta altas comedidas à espera de pico de demanda interna",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-06",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/"
-    },
-    {
-      "titulo": "IA pode ajudar o agronegócio a reduzir custos com fretes em 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-06",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/ia-pode-ajudar-o-agronegocio-a-reduzir-custos-com-fretes-em-2027/"
-    },
-    {
-      "titulo": "Corteva Agriscience abre inscrições para programa de estágio 2027; veja como se candidatar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-06",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/vagas-de-emprego/corteva-abre-inscricoes-para-programa-de-estagio-2027-veja-como-se-candidatar/"
-    },
-    {
-      "titulo": "USP pesquisa linhagem de feijão resistente a verme das raízes",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-06",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/feijao/usp-pesquisa-linhagem-de-feijao-resistente-a-verme-das-raizes/"
-    },
-    {
-      "titulo": "'Bombons' nos galhos? Conheça a técnica milenar usada para clonar pés de lichia; VÍDEO",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-05",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/05/bombons-nos-galhos-conheca-a-tecnica-milenar-usada-para-clonar-pes-de-lichia-video.ghtml"
     },
     {
       "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
@@ -972,6 +971,69 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
     },
     {
+      "titulo": "Quedas do dólar e de Chicago pressionam preços da soja no início da semana; confira os números",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/quedas-do-dolar-e-de-chicago-pressionam-precos-da-soja-no-inicio-da-semana-confira-os-numeros/"
+    },
+    {
+      "titulo": "Dólar fecha em queda após mercado digerir pacote fiscal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/dolar-fecha-em-queda-apos-mercado-digerir-pacote-fiscal/"
+    },
+    {
+      "titulo": "Brasil exporta mais frango em 11 meses do que em todo 2025; veja os maiores compradores",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/07/frango-brasileiro-bate-recorde-de-exportacao.ghtml"
+    },
+    {
+      "titulo": "Milho cai em Chicago e na B3",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/milho-cai-em-chicago-e-na-b3_522034.html"
+    },
+    {
+      "titulo": "Soja cai em Chicago nesta segunda-feira",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/soja-cai-em-chicago-nesta-segunda-feira_522033.html"
+    },
+    {
+      "titulo": "Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/lei-antecipa-r--6-49-bilhoes-para-exportadores-afetados-por-tarifas-dos-eua_522027.html"
+    },
+    {
+      "titulo": "Soja: por que o vigor das sementes é importante antes da semeadura?",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/soja--por-que-o-vigor-das-sementes-e-importante-antes-da-semeadura-_522015.html"
+    },
+    {
+      "titulo": "Dólar sustenta preços da soja no Brasil",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/dolar-sustenta-precos-da-soja-no-brasil_522013.html"
+    },
+    {
+      "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml"
+    },
+    {
       "titulo": "Soja opera em baixa em Chicago, mas demanda chinesa e dólar fraco limitam perdas",
       "veiculo": "Canal Rural",
       "data": "2026-12-07",
@@ -1033,69 +1095,6 @@
       "data": "2026-12-07",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/altair-silva-debate-aumento-na-exportacao-de-frango-e-derivados-com-comitiva-chinesa_521978.html"
-    },
-    {
-      "titulo": "Última Superquarta do ano ocorre em meio a incertezas sobre o ajuste fiscal no Brasil e aperto monetários nos EUA",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ultima-superquarta-do-ano-ocorre-em-meio-a-incertezas-sobre-o-ajuste-fiscal-no-brasil-e-aperto-monetarios-nos-eua/"
-    },
-    {
-      "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-06",
-      "tema": "Internacional",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes"
-    },
-    {
-      "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-06",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"
-    },
-    {
-      "titulo": "Veterano de guerra, conselheiro afastado: quem é Michael Waltz, novo porta-voz da Casa Branca",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-06",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/veterano-de-guerra-conselheiro-afastado-quem-e-michael-waltz-novo-porta-voz-da-casa-branca.ghtml"
-    },
-    {
-      "titulo": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-05",
-      "tema": "Internacional",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes"
-    },
-    {
-      "titulo": "Trump anuncia Michael Waltz como novo porta-voz da Casa Branca a partir de janeiro de 2027",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-05",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-anuncia-michael-waltz-como-novo-porta-voz-da-casa-branca-a-partir-de-janeiro-de-2027.ghtml"
-    },
-    {
-      "titulo": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml"
-    },
-    {
-      "titulo": "Soja cai em Chicago e contratos da B3 recuam",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-cai-em-chicago-e-contratos-da-b3-recuam_521963.html"
-    },
-    {
-      "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu"
     }
   ],
   "cartoes": [
