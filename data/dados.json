@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T19:04-03:00",
+  "atualizado_em": "2026-12-07T08:19-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -96,7 +96,7 @@
       "fonte": "Banco Central do Brasil, SGS série 10813 (taxa de câmbio livre, dólar, compra)",
       "link": "https://www3.bcb.gov.br/sgspub/",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.10813/dados/ultimos/20?formato=json",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -110,7 +110,7 @@
       "fonte": "Banco Central do Brasil, SGS série 432 (meta Selic definida pelo Copom)",
       "link": "https://www.bcb.gov.br/controleinflacao/taxaselic",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -175,7 +175,7 @@
       "fonte": "IBGE via Banco Central do Brasil, SGS série 13522 (IPCA acumulado em 12 meses)",
       "link": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9256-indice-nacional-de-precos-ao-consumidor-amplo.html",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/12?formato=json",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -190,7 +190,7 @@
       "valor": 6.1728,
       "referencia": "04/12/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.21619/dados/ultimos/20?formato=json",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "variacao_pct": 0.67,
       "variacao_desc": "em 20 pregões"
     },
@@ -206,7 +206,7 @@
       "valor": 6.26,
       "referencia": "nov/2026",
       "endpoint": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.189/dados/ultimos/13?formato=json",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "variacao_pct": null,
       "variacao_desc": "no mês: 1,24%"
     },
@@ -223,7 +223,7 @@
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
       "endpoint": "https://www.cepea.org.br/br/widgetproduto.js.php?fonte=arial&tamanho=10&largura=400px&corfundo=dbd6b2&cortexto=333333&corlinha=ede7bf&id_indicador%5B%5D=2&id_indicador%5B%5D=92&id_indicador%5B%5D=77",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -239,7 +239,7 @@
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
       "endpoint": "https://www.cepea.org.br/br/widgetproduto.js.php?fonte=arial&tamanho=10&largura=400px&corfundo=dbd6b2&cortexto=333333&corlinha=ede7bf&id_indicador%5B%5D=2&id_indicador%5B%5D=92&id_indicador%5B%5D=77",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -255,7 +255,7 @@
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
       "endpoint": "https://www.cepea.org.br/br/widgetproduto.js.php?fonte=arial&tamanho=10&largura=400px&corfundo=dbd6b2&cortexto=333333&corlinha=ede7bf&id_indicador%5B%5D=2&id_indicador%5B%5D=92&id_indicador%5B%5D=77",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     },
     {
@@ -271,7 +271,7 @@
       "fonte": "FAO, Food Price Index (2014-2016 = 100)",
       "link": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
       "endpoint": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "automatico": true
     }
   ],
@@ -304,7 +304,7 @@
       "fonte": "IBGE, Contas Nacionais Trimestrais, tabela 5932",
       "link": "https://sidra.ibge.gov.br/tabela/5932",
       "endpoint": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6561,6564/p/last%201/c11255/90707,90687,90691,90696",
-      "extraido_em": "2026-12-04"
+      "extraido_em": "2026-12-07"
     },
     "pib_agro_cepea": {
       "titulo": "PIB do agronegócio (Cepea/Esalq e CNA)",
@@ -339,7 +339,7 @@
       ],
       "fonte": "FAO, Food Price Index, subíndices (2014-2016 = 100)",
       "link": "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
-      "extraido_em": "2026-12-04",
+      "extraido_em": "2026-12-07",
       "endpoint": "https://www.fao.org/media/docs/worldfoodsituationlibraries/wfs-library/food_price_indices_data.csv"
     }
   },
@@ -401,7 +401,7 @@
       "fonte": "IBGE, Produção Agrícola Municipal (PAM), tabela 5457",
       "link": "https://sidra.ibge.gov.br/tabela/5457",
       "endpoint": "https://apisidra.ibge.gov.br/values/t/5457/n3/53/v/215/p/last%201/c782/allxt",
-      "extraido_em": "2026-12-04"
+      "extraido_em": "2026-12-07"
     },
     "ppm": {
       "titulo": "Efetivo dos rebanhos do Distrito Federal, 2025",
@@ -439,7 +439,7 @@
       "fonte": "IBGE, Pesquisa da Pecuária Municipal (PPM), tabela 3939",
       "link": "https://sidra.ibge.gov.br/tabela/3939",
       "endpoint": "https://apisidra.ibge.gov.br/values/t/3939/n3/53/v/all/p/last%201/c79/allxt",
-      "extraido_em": "2026-12-04"
+      "extraido_em": "2026-12-07"
     }
   },
   "ride": {
@@ -655,40 +655,136 @@
     "fonte": "IBGE, Produção Agrícola Municipal (PAM), tabela 5457, valor total da produção",
     "link": "https://sidra.ibge.gov.br/tabela/5457",
     "endpoint": "https://apisidra.ibge.gov.br/values/t/5457/n6/5300108,5200100,5200175,5200258,5200308,5200605,5200803,5203203,5204003,5205307,5205497,5205513,5205802,5206206,5207907,5208004,5208608,5212501,5213053,5214606,5215231,5215603,5217302,5217609,5219753,5220009,5220686,5221858,5222203,5222302,3104502,3109303,3109451,3170404/v/215/p/last%201/c782/0",
-    "extraido_em": "2026-12-04"
+    "extraido_em": "2026-12-07"
   },
   "noticias": [
     {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano (perigo potencial)",
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
+      "data": "2026-12-08",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56617",
+      "validade": "2026-12-08"
+    },
+    {
+      "titulo": "Mercado do boi gordo: cotações em alta na região Sul de Goiás",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61161/mercado-do-boi-gordo-cotacoes-em-alta-na-regiao-sul-de-goias.htm"
+    },
+    {
+      "titulo": "A Scot Consultoria esteve no Dairy Club da MSD Saúde Animal",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61158/a-scot-consultoria-esteve-no-dairy-club-da-msd-saude-animal.htm"
+    },
+    {
+      "titulo": "Semana começa chuva forte, granizo e ventos acima de 70 km/h; veja a previsão",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/semana-comeca-chuva-forte-granizo-e-ventos-acima-de-70-km-h-veja-a-previsao/"
+    },
+    {
+      "titulo": "Milho sobe no Paraná e chega a R$ 65,45 por saca",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/milho-sobe-no-parana-e-chega-a-r--65-45-por-saca_521982.html"
+    },
+    {
+      "titulo": "Milho sob pressão leva consultoria a indicar venda em etapas",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/milho-sob-pressao-leva-consultoria-a-indicar-venda-em-etapas_521981.html"
+    },
+    {
+      "titulo": "O que avaliar antes de vender a soja da safra 2026/27",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/o-que-avaliar-antes-de-vender-a-soja-da-safra-2026-27_521979.html"
+    },
+    {
+      "titulo": "Biotecnologia pode pesar 50% no preço da semente de soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/biotecnologia-pode-pesar-50--no-preco-da-semente-de-soja_521970.html"
+    },
+    {
+      "titulo": "Dívida ganha peso em 14 de 24 empresas do agro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/divida-ganha-peso-em-14-de-24-empresas-do-agro_521969.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-07",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56614",
+      "validade": "2026-12-07"
+    },
+    {
+      "titulo": "Arroba do boi experimenta altas comedidas à espera de pico de demanda interna",
+      "veiculo": "Canal Rural",
       "data": "2026-12-06",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56602",
-      "validade": "2026-12-06"
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/boi/arroba-do-boi-experimenta-altas-comedidas-a-espera-de-pico-de-demanda-interna/"
     },
     {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-05",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56596",
-      "validade": "2026-12-05"
+      "titulo": "IA pode ajudar o agronegócio a reduzir custos com fretes em 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-06",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/ia-pode-ajudar-o-agronegocio-a-reduzir-custos-com-fretes-em-2027/"
     },
     {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-05",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56595",
-      "validade": "2026-12-05"
+      "titulo": "Corteva Agriscience abre inscrições para programa de estágio 2027; veja como se candidatar",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-06",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/vagas-de-emprego/corteva-abre-inscricoes-para-programa-de-estagio-2027-veja-como-se-candidatar/"
     },
     {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
+      "titulo": "USP pesquisa linhagem de feijão resistente a verme das raízes",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-06",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/feijao/usp-pesquisa-linhagem-de-feijao-resistente-a-verme-das-raizes/"
+    },
+    {
+      "titulo": "Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-06",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml"
+    },
+    {
+      "titulo": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-06",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml"
+    },
+    {
+      "titulo": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-06",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml"
+    },
+    {
+      "titulo": "'Bombons' nos galhos? Conheça a técnica milenar usada para clonar pés de lichia; VÍDEO",
+      "veiculo": "g1 Agronegócios",
       "data": "2026-12-05",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56588",
-      "validade": "2026-12-05"
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/05/bombons-nos-galhos-conheca-a-tecnica-milenar-usada-para-clonar-pes-de-lichia-video.ghtml"
     },
     {
       "titulo": "Comunicado",
@@ -726,6 +822,20 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/150978657/campanha-coleta-volume-de-sangue-suficiente-para-salvar-332-vidas"
     },
     {
+      "titulo": "SÃO PAULO - Teodoro Sampaio recebe unidade do ProVB para atender pequenos criadores da região",
+      "veiculo": "Conab",
+      "data": "2026-12-04",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/sao-paulo-teodoro-sampaio-recebe-unidade-do-provb-para-atender-pequenos-criadores-da-regiao"
+    },
+    {
+      "titulo": "PARÁ - Oficina em assentamento produz bioinsumos para a transição agroecológica no cultivo de arroz",
+      "veiculo": "Conab",
+      "data": "2026-12-04",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/para-oficina-em-assentamento-produz-bioinsumos-para-a-transicao-agroecologica-no-cultivo-de-arroz"
+    },
+    {
       "titulo": "A Scot Consultoria participou da FScience Academy",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-04",
@@ -740,53 +850,11 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61157/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-em-mato-grosso.htm"
     },
     {
-      "titulo": "Mercado do boi gordo: sobe a cotação da novilha em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-04",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61155/mercado-do-boi-gordo-sobe-a-cotacao-da-novilha-em-sao-paulo.htm"
-    },
-    {
       "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-04",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "Chuvas abaixo da média ameaçam lavouras de soja em Mato Grosso e no Matopiba, aponta EarthDaily",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/chuvas-abaixo-da-media-ameacam-lavouras-de-soja-em-mato-grosso-e-no-matopiba-aponta-earthdaily/"
-    },
-    {
-      "titulo": "Pedro Lupion deixa Câmara e assume Agricultura no Paraná",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/parana/pedro-lupion-deixa-camara-e-assume-agricultura-no-parana/"
-    },
-    {
-      "titulo": "Embrapa atualiza publicação sobre eficácia de fungicidas no controle de doenças da soja",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/embrapa-atualiza-publicacao-sobre-eficacia-de-fungicidas-no-controle-de-doencas-da-soja/"
-    },
-    {
-      "titulo": "Produtor de leite pode ganhar renda extra com vegetação nativa",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/produtor-de-leite-pode-ganhar-renda-extra-com-vegetacao-nativa/"
-    },
-    {
-      "titulo": "Arroba do boi gordo perde força no mercado futuro e negócios desaceleram",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-perde-forca-no-mercado-futuro-e-negocios-desaceleram/"
     },
     {
       "titulo": "Chuvas atrasam colheita de cana e puxam alta nos preços do etanol e do açúcar no mercado paulista, aponta USP",
@@ -796,83 +864,11 @@
       "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/chuvas-atrasam-colheita-de-cana-e-puxam-alta-nos-precos-do-etanol-e-do-acucar-no-mercado-paulista-aponta-usp.ghtml"
     },
     {
-      "titulo": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
-      "veiculo": "g1 Agronegócios",
+      "titulo": "Mercado do boi gordo: sobe a cotação da novilha em São Paulo",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-04",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml"
-    },
-    {
-      "titulo": "Algodão sobe em Nova York",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/algodao-sobe-em-nova-york_521965.html"
-    },
-    {
-      "titulo": "Café cai nas bolsas de Nova York e Londres",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-cai-nas-bolsas-de-nova-york-e-londres_521964.html"
-    },
-    {
-      "titulo": "Controle tardio de invasoras pode elevar custos na soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/controle-tardio-de-invasoras-pode-elevar-custos-na-soja_521960.html"
-    },
-    {
-      "titulo": "Soja apresenta bom potencial produtivo, mas custos e insegurança jurídica preocupam em Nova Mutum",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-apresenta-bom-potencial-produtivo--mas-custos-e-inseguranca-juridica-preocupam-em-nova-mutum_521959.html"
-    },
-    {
-      "titulo": "Preço do trigo perde força no Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/preco-do-trigo-perde-forca-no-brasil_521957.html"
-    },
-    {
-      "titulo": "Cibercrime provoca perdas de até R$ 57,8 bilhões no PIB brasileiro",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-04",
-      "tema": "Economia",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-04",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56592",
-      "validade": "2026-12-04"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-04",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56591",
-      "validade": "2026-12-04"
-    },
-    {
-      "titulo": "Lula precisa encarar a realidade econômica do país",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/lula-precisa-encarar-a-realidade-economica-do-pais/"
-    },
-    {
-      "titulo": "Falta de chuva ameaça lavouras de milho em áreas do RS",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/falta-de-chuva-ameaca-lavouras-de-milho-em-areas-do-rs_521938.html"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61155/mercado-do-boi-gordo-sobe-a-cotacao-da-novilha-em-sao-paulo.htm"
     },
     {
       "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
@@ -959,32 +955,67 @@
       "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
     },
     {
-      "titulo": "‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se desenvolver’, aponta pesquisador",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
+      "titulo": "Tarifas norte-americanas: o Brasil produzirá menos açúcar e mais etanol?",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/el-nino-favorece-ferrugem-na-soja-que-precisa-de-ate-10-h-de-molhamento-para-se-desenvolver-aponta-pesquisador/"
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     },
     {
-      "titulo": "Etanol brasileiro obtém reconhecimento internacional para abastecer navios",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
+      "titulo": "Importação de ureia sobe e alcança maior patamar de 2026",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-07",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/etanol-brasileiro-obtem-reconhecimento-internacional-para-abastecer-navios/"
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
     },
     {
-      "titulo": "Mercosul: cada um por si?",
+      "titulo": "Última Superquarta do ano ocorre em meio a incertezas sobre o ajuste fiscal no Brasil e aperto monetários nos EUA",
       "veiculo": "Canal Rural",
-      "data": "2026-12-04",
+      "data": "2026-12-07",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/mercosul-cada-um-por-si/"
+      "link": "https://www.canalrural.com.br/economia/ultima-superquarta-do-ano-ocorre-em-meio-a-incertezas-sobre-o-ajuste-fiscal-no-brasil-e-aperto-monetarios-nos-eua/"
     },
     {
-      "titulo": "Lula bate na mesa e ameaça rever regras do Mercosul diante de acordos individuais",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-04",
+      "titulo": "Dólar acima de R$ 5,70 sustenta preço da soja no RS",
+      "veiculo": "Agrolink",
+      "data": "2026-12-07",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/lula-bate-na-mesa-e-ameaca-rever-regras-do-mercosul-diante-de-acordos-individuais/"
+      "link": "https://www.agrolink.com.br/noticias/dolar-acima-de-r--5-70-sustenta-preco-da-soja-no-rs_521980.html"
+    },
+    {
+      "titulo": "Produtores de Rondônia defendem ferrovia para aumentar exportações",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-06",
+      "tema": "Internacional",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/produtores-de-ro-apostam-que-ferrovia-vai-impulsionar-exportacoes"
+    },
+    {
+      "titulo": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-06",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml"
+    },
+    {
+      "titulo": "Veterano de guerra, conselheiro afastado: quem é Michael Waltz, novo porta-voz da Casa Branca",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-06",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/veterano-de-guerra-conselheiro-afastado-quem-e-michael-waltz-novo-porta-voz-da-casa-branca.ghtml"
+    },
+    {
+      "titulo": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-05",
+      "tema": "Internacional",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes"
+    },
+    {
+      "titulo": "Trump anuncia Michael Waltz como novo porta-voz da Casa Branca a partir de janeiro de 2027",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-05",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/05/trump-anuncia-michael-waltz-como-novo-porta-voz-da-casa-branca-a-partir-de-janeiro-de-2027.ghtml"
     },
     {
       "titulo": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
@@ -1022,13 +1053,6 @@
       "link": "https://www.agrolink.com.br/noticias/milho-recupera-preco-em-chicago--mas-media-de-novembro-recua-6-9-_521941.html"
     },
     {
-      "titulo": "Soja perde força em Chicago com queda do farelo e realização de lucros",
-      "veiculo": "Agrolink",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-com-queda-do-farelo-e-realizacao-de-lucros_521940.html"
-    },
-    {
       "titulo": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
       "veiculo": "Agência Brasil",
       "data": "2026-12-04",
@@ -1043,60 +1067,32 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml"
     },
     {
-      "titulo": "Milei pede apoio do Mercosul em disputa com Reino Unido: 'Petróleo das Malvinas é dos argentinos'",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/petroleo-e-patrimonio-de-todos-os-argentinos-diz-milei-sobre-disputa-com-reino-unido.ghtml"
-    },
-    {
-      "titulo": "El Niño deve se prolongar até março e ganhar força nos próximos meses",
+      "titulo": "‘El Niño favorece ferrugem na soja, que precisa de até 10 h de molhamento para se desenvolver’, aponta pesquisador",
       "veiculo": "Canal Rural",
       "data": "2026-12-04",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-deve-se-prolongar-ate-marco-e-ganhar-forca-nos-proximos-meses/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/el-nino-favorece-ferrugem-na-soja-que-precisa-de-ate-10-h-de-molhamento-para-se-desenvolver-aponta-pesquisador/"
     },
     {
-      "titulo": "Dúvidas sobre segunda etapa do ajuste fiscal pressionam dólar e juros",
+      "titulo": "Etanol brasileiro obtém reconhecimento internacional para abastecer navios",
       "veiculo": "Canal Rural",
       "data": "2026-12-04",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/duvidas-sobre-segunda-etapa-do-ajuste-fiscal-pressionam-dolar-e-juros/"
+      "link": "https://www.canalrural.com.br/agricultura/etanol-brasileiro-obtem-reconhecimento-internacional-para-abastecer-navios/"
     },
     {
-      "titulo": "Dólar forte pressiona trigo e soja em Chicago",
-      "veiculo": "Agrolink",
+      "titulo": "Mercosul: cada um por si?",
+      "veiculo": "Canal Rural",
       "data": "2026-12-04",
       "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/dolar-forte-pressiona-trigo-e-soja-em-chicago_521923.html"
+      "link": "https://www.canalrural.com.br/opiniao-noticias/mercosul-cada-um-por-si/"
     },
     {
-      "titulo": "Soja pode bater recorde no Brasil sob El Niño intenso",
-      "veiculo": "Agrolink",
+      "titulo": "Lula bate na mesa e ameaça rever regras do Mercosul diante de acordos individuais",
+      "veiculo": "Canal Rural",
       "data": "2026-12-04",
       "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-pode-bater-recorde-no-brasil-sob-el-nino-intenso_521898.html"
-    },
-    {
-      "titulo": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-04",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml"
-    },
-    {
-      "titulo": "PARAÍBA - Municípios paraibanos são palco de intercâmbio internacional sobre abastecimento, agricultura familiar e segurança alimentar",
-      "veiculo": "Conab",
-      "data": "2026-12-03",
-      "tema": "Internacional",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/paraiba-municipios-paraibanos-sao-palco-de-intercambio-internacional-sobre-abastecimento-agricultura-familiar-e-seguranca-alimentar"
-    },
-    {
-      "titulo": "México limita importação de frango sem tarifa e excedente pode pagar até 75%; país é um dos principais mercados para o Brasil",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-03",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/03/mexico-limita-importacao-de-frango-sem-tarifa-e-excedente-pode-pagar-ate-75percent-pais-e-um-dos-principais-mercados-para-o-brasil.ghtml"
+      "link": "https://www.canalrural.com.br/diversos/lula-bate-na-mesa-e-ameaca-rever-regras-do-mercosul-diante-de-acordos-individuais/"
     }
   ],
   "cartoes": [
@@ -1175,7 +1171,7 @@
           "fonte": "IBGE, PIB dos Municípios, tabela 5938",
           "link": "https://sidra.ibge.gov.br/tabela/5938",
           "endpoint": "https://apisidra.ibge.gov.br/values/t/5938/n6/5300108,5200100,5200175,5200258,5200308,5200605,5200803,5203203,5204003,5205307,5205497,5205513,5205802,5206206,5207907,5208004,5208608,5212501,5213053,5214606,5215231,5215603,5217302,5217609,5219753,5220009,5220686,5221858,5222203,5222302,3104502,3109303,3109451,3170404/v/37/p/last%201",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1218,7 +1214,7 @@
           "fonte": "IBGE, PIB dos Municípios, tabela 5938",
           "link": "https://sidra.ibge.gov.br/tabela/5938",
           "endpoint": "https://apisidra.ibge.gov.br/values/t/5938/n1/all/n3/53/n6/5300108,5200100,5200175,5200258,5200308,5200605,5200803,5203203,5204003,5205307,5205497,5205513,5205802,5206206,5207907,5208004,5208608,5212501,5213053,5214606,5215231,5215603,5217302,5217609,5219753,5220009,5220686,5221858,5222203,5222302,3104502,3109303,3109451,3170404/v/513,517,6575,525/p/last%206",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1283,7 +1279,7 @@
           "fonte": "MDIC/Secex, ComexStat, exportações por município",
           "link": "https://comexstat.mdic.gov.br/pt/municipio",
           "endpoint": "https://api-comexstat.mdic.gov.br/cities",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         }
       ]
@@ -1329,7 +1325,7 @@
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
           "link2": "https://indicadores.agricultura.gov.br/agrostat/index.htm",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1379,7 +1375,7 @@
           "fonte": "MDIC/Secex, ComexStat",
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1434,7 +1430,7 @@
           "fonte": "MDIC/Secex, ComexStat, bloco União Europeia",
           "link": "https://comexstat.mdic.gov.br/pt/geral",
           "endpoint": "https://api-comexstat.mdic.gov.br/general",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         }
       ]
@@ -1503,7 +1499,7 @@
           "fonte": "USDA/FAS, Production, Supply and Distribution (PSD Online)",
           "link": "https://apps.fas.usda.gov/psdonline/app/index.html#/app/downloads",
           "endpoint": "https://apps.fas.usda.gov/psdonline/downloads/psd_{oilseeds,grains_pulses,livestock}_csv.zip",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1522,10 +1518,10 @@
           "linhas": [
             [
               "Carcaça bovina (classe R3)",
-              602.35,
+              531.38,
               "€/100Kg",
               "23/11/2026",
-              -1.3
+              -15.0
             ],
             [
               "Carcaça suína (classe E)",
@@ -1536,10 +1532,10 @@
             ],
             [
               "Frango inteiro",
-              282.89,
+              598.55,
               "national currency/100kg",
               "23/11/2026",
-              -54.7
+              143.2
             ],
             [
               "Leite cru ao produtor",
@@ -1553,7 +1549,7 @@
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
-          "extraido_em": "2026-12-04",
+          "extraido_em": "2026-12-07",
           "automatico": true
         },
         {
@@ -1583,7 +1579,7 @@
           "fonte": "USDA, Comissão Europeia, OCDE/FAO e MAPA",
           "link": "https://www.ers.usda.gov/topics/farm-economy/agricultural-baseline-projections",
           "endpoint": "links para os relatórios oficiais (publicação anual)",
-          "extraido_em": "2026-12-04"
+          "extraido_em": "2026-12-07"
         }
       ]
     }
