@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T08:07-03:00",
+  "atualizado_em": "2026-12-08T12:41-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -663,8 +663,130 @@
       "veiculo": "INMET",
       "data": "2026-12-09",
       "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56636",
+      "validade": "2026-12-09"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-09",
+      "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56628",
       "validade": "2026-12-09"
+    },
+    {
+      "titulo": "Estudo da Scot Consultoria revela o perfil de grandes propriedades leiteiras do Brasil",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-08",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61169/estudo-da-scot-consultoria-revela-o-perfil-de-grandes-propriedades-leiteiras-do-brasil.htm"
+    },
+    {
+      "titulo": "Scot Consultoria lança estudo que analisa a cria de dentro da porteira",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-08",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61170/scot-consultoria-lanca-estudo-que-analisa-a-cria-de-dentro-da-porteira.htm"
+    },
+    {
+      "titulo": "Benchmarking Confina Brasil 2026 revela avanço na gestão e na eficiência dos confinamentos",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-08",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61168/benchmarking-confina-brasil-2026-revela-avanco-na-gestao-e-na-eficiencia-dos-confinamentos.htm"
+    },
+    {
+      "titulo": "Mapa entrega 18 máquinas agrícolas a municípios de Santa Catarina",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/mapa-entrega-18-maquinas-agricolas-a-municipios-de-santa-catarina/"
+    },
+    {
+      "titulo": "Tornado é identificado meses depois em área de mata fechada no Paraná",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/pr/tornado-e-identificado-meses-depois-em-area-de-mata-fechada-no-parana/"
+    },
+    {
+      "titulo": "‘Ninguém ganha quando o produtor quebra’, afirma presidente da Aprosoja MT sobre endividamento rural",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/ninguem-ganha-quando-o-produtor-quebra-afirma-presidente-da-aprosoja-mt-sobre-endividamento-rural/"
+    },
+    {
+      "titulo": "BNDES e parceiros destinam R$ 2,9 milhões para restaurar terra indígena Xavante em Mato Grosso",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/bndes-e-parceiros-destinam-r-29-milhoes-para-restaurar-terra-indigena-xavante-em-mato-grosso/"
+    },
+    {
+      "titulo": "Gigante da celulose aposta em inteligência artificial para atender colaboradores",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/gigante-da-celulose-aposta-em-inteligencia-artificial-para-atender-colaboradores/"
+    },
+    {
+      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-08",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml"
+    },
+    {
+      "titulo": "Veja quem mais compra produtos do agro gaúcho",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/veja-quem-mais-compra-produtos-do-agro-gaucho_522051.html"
+    },
+    {
+      "titulo": "Estudos medem efeito da água e da dieta em vacas leiteiras",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/estudos-medem-efeito-da-agua-e-da-dieta-em-vacas-leiteiras_522048.html"
+    },
+    {
+      "titulo": "Aurora Coop compra complexo de pescados no MS",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/com-aprovacao-do-cade--aurora-coop-adquire-complexo-de-pescados-no-ms_522042.html"
+    },
+    {
+      "titulo": "Ferrugem pode tirar até 60% da produção de soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/ferrugem-pode-tirar-ate-60--da-producao-de-soja_522039.html"
+    },
+    {
+      "titulo": "Trigo a R$ 1.400 por tonelada fica sem comprador no RS",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/trigo-a-r--1-400-por-tonelada-fica-sem-comprador-no-rs_522038.html"
+    },
+    {
+      "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-08",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56634",
+      "validade": "2026-12-08"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-08",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56632",
+      "validade": "2026-12-08"
     },
     {
       "titulo": "Embrapa valida protocolo para produção on-farm de bioinsumos na bananicultura",
@@ -737,20 +859,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38-c-em-cinco-municipios-ate-segunda-feira-14/"
     },
     {
-      "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-08",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml"
-    },
-    {
-      "titulo": "Trigo a R$ 1.400 por tonelada fica sem comprador no RS",
-      "veiculo": "Agrolink",
-      "data": "2026-12-08",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/trigo-a-r--1-400-por-tonelada-fica-sem-comprador-no-rs_522038.html"
-    },
-    {
       "titulo": "Compradores esperam milho mais barato e adiam negócios",
       "veiculo": "Agrolink",
       "data": "2026-12-08",
@@ -763,112 +871,6 @@
       "data": "2026-12-08",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/soja-cai-a-r--165-em-rio-grande-e-r--150-em-ponta-grossa_522036.html"
-    },
-    {
-      "titulo": "Açúcar sobe 3,6% e farelo de soja avança 3,2%",
-      "veiculo": "Agrolink",
-      "data": "2026-12-08",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/acucar-sobe-3-6--e-farelo-de-soja-avanca-3-2-_522029.html"
-    },
-    {
-      "titulo": "Cooperativa de 26 mil produtores vai do agro à energia",
-      "veiculo": "Agrolink",
-      "data": "2026-12-08",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cooperativa-de-26-mil-produtores-vai-do-agro-a-energia_522026.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-08",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56617",
-      "validade": "2026-12-08"
-    },
-    {
-      "titulo": "A Scot Consultoria participou do treinamento do time da Casale",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-07",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61166/a-scot-consultoria-participou-do-treinamento-do-time-da-casale.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: a semana começa com cotação estável em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-07",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61164/mercado-do-boi-gordo-a-semana-comeca-com-cotacao-estavel-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: cotações em alta na região Sul de Goiás",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-07",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61161/mercado-do-boi-gordo-cotacoes-em-alta-na-regiao-sul-de-goias.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-07",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61165/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-07",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "XI Encontro Nacional da Cultura do Sorgo debate intensificação sustentável de sistemas produtivos",
-      "veiculo": "Embrapa",
-      "data": "2026-12-07",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151096031/xi-encontro-nacional-da-cultura-do-sorgo-debate-intensificacao-sustentavel-de-sistemas-produtivos"
-    },
-    {
-      "titulo": "Novo curso on-line da Embrapa ensina a plantar água",
-      "veiculo": "Embrapa",
-      "data": "2026-12-07",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151095529/novo-curso-on-line-da-embrapa-ensina-a-plantar-agua"
-    },
-    {
-      "titulo": "Estudo da Embrapa projeta futuros possíveis para a cadeia da cana-de-açúcar até 2050",
-      "veiculo": "Embrapa",
-      "data": "2026-12-07",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151092013/estudo-da-embrapa-projeta-futuros-possiveis-para-a-cadeia-da-cana-de-acucar-ate-2050"
-    },
-    {
-      "titulo": "Pesquisadora participa de workshop sobre cannabis e Uma Só Saúde",
-      "veiculo": "Embrapa",
-      "data": "2026-12-07",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151089949/pesquisadora-participa-de-workshop-sobre-cannabis-e-uma-so-saude"
-    },
-    {
-      "titulo": "IV Ciranda Agroecológica leva 499 estudantes a vivências de ciência, arte e educação",
-      "veiculo": "Embrapa",
-      "data": "2026-12-07",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151089802/iv-ciranda-agroecologica-leva-499-estudantes-a-vivencias-de-ciencia-arte-e-educacao"
-    },
-    {
-      "titulo": "Juros futuros fecham em leve baixa após detalhamento do pacote fiscal",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/juros-futuros-fecham-em-leve-baixa-apos-detalhamento-do-pacote-fiscal/"
-    },
-    {
-      "titulo": "Queimadas no Marajó atingem plantios, água potável e venda de açaí",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/queimadas-no-marajo-atingem-plantios-agua-potavel-e-venda-de-acai/"
     },
     {
       "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
@@ -962,11 +964,32 @@
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61167/carta-graos-e-agricultura-arroz-menor-oferta-e-em-el-ni-o-em-sustentam-precos.htm"
     },
     {
+      "titulo": "Decisão da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-08",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml"
+    },
+    {
       "titulo": "ENTREVISTA: UE adota 'tratamento discriminatório' contra o Brasil e usa pauta ambiental como protecionismo, diz secretário",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-08",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/entrevista-ue-adota-tratamento-discriminatorio-contra-o-brasil-e-usa-pauta-ambiental-como-protecionismo-diz-secretario.ghtml"
+    },
+    {
+      "titulo": "Trigo argentino ganha espaço e pressiona preços no Brasil",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/trigo-cepea--avanco-das-importacoes-pressiona-cotacao-no-br_522045.html"
+    },
+    {
+      "titulo": "Soja, milho e trigo sobem em Chicago após quedas",
+      "veiculo": "Agrolink",
+      "data": "2026-12-08",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/soja--milho-e-trigo-sobem-em-chicago-apos-quedas_522041.html"
     },
     {
       "titulo": "Receita com exportação de algodão sobe 6,3% em novembro",
@@ -1018,6 +1041,13 @@
       "link": "https://www.agrolink.com.br/noticias/soja-cai-em-chicago-nesta-segunda-feira_522033.html"
     },
     {
+      "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-07",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml"
+    },
+    {
       "titulo": "Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
       "veiculo": "Agrolink",
       "data": "2026-12-07",
@@ -1030,13 +1060,6 @@
       "data": "2026-12-07",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/soja--por-que-o-vigor-das-sementes-e-importante-antes-da-semeadura-_522015.html"
-    },
-    {
-      "titulo": "Trump vai usar R$ 2 bilhões de acordo com TikTok para construir Arco do Triunfo nos EUA",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-07",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/07/governo-trump-vai-usar-milhoes-de-acordo-com-tiktok-para-construir-arco-do-triunfo.ghtml"
     },
     {
       "titulo": "Quedas do dólar e de Chicago pressionam preços da soja no início da semana; confira os números",
@@ -1072,27 +1095,6 @@
       "data": "2026-12-07",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/aves-e-suinos/exportacoes-de-carne-de-frango-superam-em-novembro-volume-de-todo-o-ano-de-2025/"
-    },
-    {
-      "titulo": "Mercado de bioinsumos avança em 2026 e exportações crescem 31%",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/mercado-de-bioinsumos-avanca-em-2026-e-exportacoes-crescem-31/"
-    },
-    {
-      "titulo": "Preço da soja recua no Brasil pressionado pela queda do dólar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/soja/preco-da-soja-recua-no-brasil-pressionado-pela-queda-do-dolar/"
-    },
-    {
-      "titulo": "Exportações de carne bovina crescem 26,6% com retomada das vendas à China",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-07",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/pecuaria/exportacoes-de-carne-bovina-crescem-266-com-retomada-das-vendas-a-china/"
     }
   ],
   "cartoes": [
