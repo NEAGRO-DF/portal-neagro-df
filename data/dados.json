@@ -1,21 +1,17 @@
 {
-  "atualizado_em": "2026-12-09T13:19-03:00",
+  "atualizado_em": "2026-12-09T17:10-03:00",
   "indicadores": [
     {
       "id": "dolar",
       "nome": "Dólar comercial",
-      "valor": 5.772,
+      "valor": 5.6847,
       "unidade": "R$/US$",
       "casas": 4,
-      "referencia": "08/12/2026",
-      "variacao_pct": 3.38,
+      "referencia": "09/12/2026",
+      "variacao_pct": 2.24,
       "variacao_desc": "em 20 pregões",
       "grupo": "macro",
       "serie": [
-        [
-          "10/11",
-          5.5834
-        ],
         [
           "11/11",
           5.56
@@ -91,6 +87,10 @@
         [
           "08/12",
           5.772
+        ],
+        [
+          "09/12",
+          5.6847
         ]
       ],
       "fonte": "Banco Central do Brasil, SGS série 10813 (taxa de câmbio livre, dólar, compra)",
@@ -667,6 +667,13 @@
       "validade": "2026-12-12"
     },
     {
+      "titulo": "Embrapa Caprinos e Ovinos promove leilão eletrônico de bens patrimoniais",
+      "veiculo": "Embrapa",
+      "data": "2026-12-09",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151207330/embrapa-caprinos-e-ovinos-promove-leilao-eletronico-de-bens-patrimoniais"
+    },
+    {
       "titulo": "Rede Ater Leite chega ao Ceará com parceria entre Embrapa e Ematerce",
       "veiculo": "Embrapa",
       "data": "2026-12-09",
@@ -695,11 +702,32 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151198555/embrapa-apresenta-protocolos-para-diagnostico-e-monitoramento-de-pastagens-em-livro"
     },
     {
-      "titulo": "Cultivares da Embrapa lideram lavouras de arroz no país",
-      "veiculo": "Embrapa",
+      "titulo": "Mercado do boi gordo firme em São Paulo",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-09",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151198177/cultivares-da-embrapa-lideram-lavouras-de-arroz-no-pais"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61175/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Em São Paulo, mercado do boi gordo esteve estável",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-09",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61171/em-sao-paulo-mercado-do-boi-gordo-esteve-estavel.htm"
+    },
+    {
+      "titulo": "Estudo da Scot Consultoria revela o perfil de grandes propriedades leiteiras do Brasil",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-09",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61169/estudo-da-scot-consultoria-revela-o-perfil-de-grandes-propriedades-leiteiras-do-brasil.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-09",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
       "titulo": "Inflação, juros e preço dos fertilizantes no radar no final de novembro",
@@ -709,46 +737,46 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61138/inflacao-juros-e-preco-dos-fertilizantes-no-radar-no-final-de-novembro.htm"
     },
     {
+      "titulo": "Crédito rural da agricultura empresarial soma R$ 182,2 bilhões até novembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/credito-rural-da-agricultura-empresarial-soma-r-1822-bilhoes-ate-novembro/"
+    },
+    {
+      "titulo": "Frete rodoviário fica estável em novembro, aponta IFR",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/frete-rodoviario-fica-estavel-em-novembro-aponta-ifr/"
+    },
+    {
+      "titulo": "Projeto amplia gratuidade judicial para produtores rurais na CAPADR",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/projeto-amplia-gratuidade-judicial-para-produtores-rurais-na-capadr/"
+    },
+    {
+      "titulo": "Estudo identifica altas concentrações de mercúrio no sangue de onças-pintadas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/estudo-identifica-altas-concentracoes-de-mercurio-no-sangue-de-oncas-pintadas/"
+    },
+    {
+      "titulo": "Projeto sobre venda de alimentos da agricultura familiar avança na Câmara",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/projeto-sobre-venda-de-alimentos-da-agricultura-familiar-avanca-na-camara/"
+    },
+    {
       "titulo": "ABPA projeta alta na produção de frango, suíno e ovos em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/aves-e-suinos/abpa-projeta-alta-na-producao-de-frango-suino-e-ovos-em-2026/"
-    },
-    {
-      "titulo": "A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/a-propria-fazenda-como-garantia-custeio-da-soja-em-mt-chega-a-r-56-bilhoes-e-credito-fica-mais-caro/"
-    },
-    {
-      "titulo": "Braga fecha acordo para fixar alíquota de referência da CBS em 10,5%",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/braga-fecha-acordo-para-fixar-aliquota-de-referencia-da-cbs-em-105/"
-    },
-    {
-      "titulo": "Milho: produtor de MT precisará de 83 sacas por hectare para cobrir custos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/agronegocio/milho-produtor-de-mt-precisara-de-83-sacas-por-hectare-para-cobrir-custos/"
-    },
-    {
-      "titulo": "Sem chuva? Calor e irregularidade das precipitações ameaçam parte do Brasil; meteorologista detalha previsão",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/sem-chuva-calor-e-irregularidade-das-precipitacoes-ameacam-parte-do-brasil-meteorologista-detalha-previsao/"
-    },
-    {
-      "titulo": "Cosan vende 10% da Rumo à COFCO por R$ 3,42 bilhões",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/cosan-vende-10-da-rumo-a-cofco-por-r-342-bilhoes/"
     },
     {
       "titulo": "Vaca com leite vazando: entenda o que acontece",
@@ -758,39 +786,39 @@
       "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/09/vaca-com-leite-vazando-entenda-o-que-acontece.ghtml"
     },
     {
-      "titulo": "Fertilizante mais barato pode comprometer a rentabilidade",
+      "titulo": "Mercado do boi gordo manteve firmeza em São Paulo",
       "veiculo": "Agrolink",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/fertilizante-mais-barato-pode-comprometer-a-rentabilidade_522107.html"
+      "link": "https://www.agrolink.com.br/noticias/mercado-do-boi-gordo-manteve-firmeza-em-sao-paulo_522133.html"
     },
     {
-      "titulo": "A geada levou o trigo, mas o seguro salvou a próxima safra",
+      "titulo": "Semeadura da soja 2026/27 supera média histórica no Brasil",
       "veiculo": "Agrolink",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/a-geada-levou-o-trigo--mas-o-seguro-salvou-a-proxima-safra_522103.html"
+      "link": "https://www.agrolink.com.br/noticias/semeadura-da-soja-2026-27-supera-media-historica-no-brasil_522131.html"
     },
     {
-      "titulo": "Clima no verão pode afetar o enchimento dos grãos de café",
+      "titulo": "Soja responde por 55% da área tratada com defensivos",
       "veiculo": "Agrolink",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-cepea--setor-segue-atento-ao-clima-e-ao-enchimento-de-graos_522101.html"
+      "link": "https://www.agrolink.com.br/noticias/soja-responde-por-55--da-area-tratada-com-defensivos_522123.html"
     },
     {
-      "titulo": "Algodão chega ao maior valor dos últimos três anos",
+      "titulo": "Quebra na safra de inverno gera perdas de R$ 65,5 milhões no PR",
       "veiculo": "Agrolink",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/algodao-cepea--com-vendedor-firme--precos-sobem-neste-comeco-de-mes_522100.html"
+      "link": "https://www.agrolink.com.br/noticias/quebra-na-safra-de-inverno-gera-perdas-de-r--65-5-milhoes-no-pr_522119.html"
     },
     {
-      "titulo": "Compradores recuam e limitam negócios com milho",
+      "titulo": "Custos pressionam margens da soja em dezembro",
       "veiculo": "Agrolink",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/compradores-recuam-e-limitam-negocios-com-milho_522095.html"
+      "link": "https://www.agrolink.com.br/noticias/frete-e-arrendamento-pressionam-margens-da-soja-em-dezembro_522109.html"
     },
     {
       "titulo": "Onda de Calor: aviso do INMET para Leste Goiano e Noroeste de Minas (grande perigo)",
@@ -817,61 +845,32 @@
       "validade": "2026-12-09"
     },
     {
-      "titulo": "Ciclone coloca duas regiões do Brasil em alerta para temporais; veja a previsão",
+      "titulo": "Cultivares da Embrapa lideram lavouras de arroz no país",
+      "veiculo": "Embrapa",
+      "data": "2026-12-09",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151198177/cultivares-da-embrapa-lideram-lavouras-de-arroz-no-pais"
+    },
+    {
+      "titulo": "A própria fazenda como garantia: custeio da soja em MT chega a R$ 56 bilhões e crédito fica mais caro",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ciclone-coloca-duas-regioes-do-brasil-em-alerta-para-temporais-veja-a-previsao/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/a-propria-fazenda-como-garantia-custeio-da-soja-em-mt-chega-a-r-56-bilhoes-e-credito-fica-mais-caro/"
     },
     {
-      "titulo": "Onda de calor deve levar máximas de até 38 °C a cinco municípios da Bahia",
+      "titulo": "Braga fecha acordo para fixar alíquota de referência da CBS em 10,5%",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/onda-de-calor-deve-levar-maximas-de-ate-38-c-a-cinco-municipios-da-bahia/"
+      "link": "https://www.canalrural.com.br/economia/braga-fecha-acordo-para-fixar-aliquota-de-referencia-da-cbs-em-105/"
     },
     {
-      "titulo": "MME renova concessão da Enel Rio até 2056",
+      "titulo": "Milho: produtor de MT precisará de 83 sacas por hectare para cobrir custos",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mme-renova-concessao-da-enel-rio-ate-2056/"
-    },
-    {
-      "titulo": "Soja reage e ofertas beiram R$ 170 em Paranaguá",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-reage-e-ofertas-beiram-r--170-em-paranagua_522094.html"
-    },
-    {
-      "titulo": "Ciclone pode provocar granizo e chuva intensa no Sul",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/ciclone-pode-provocar-granizo-e-chuva-intensa-no-sul_522089.html"
-    },
-    {
-      "titulo": "Como a logística da soja pode cortar custos e emissões",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/como-a-logistica-da-soja-pode-cortar-custos-e-emissoes_522082.html"
-    },
-    {
-      "titulo": "Soja e milho editados por CRISPR avançam em testes de campo",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-e-milho-editados-por-crispr-avancam-em-testes-de-campo_522080.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-09",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56628",
-      "validade": "2026-12-09"
+      "link": "https://www.canalrural.com.br/agricultura/agronegocio/milho-produtor-de-mt-precisara-de-83-sacas-por-hectare-para-cobrir-custos/"
     },
     {
       "titulo": "Ceará tem o maior rebanho suíno do Nordeste, com 1,41 milhão de cabeças e alta de 16,7% em cinco anos",
@@ -993,25 +992,11 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61116/importacao-de-ureia-sobe-e-alcanca-maior-patamar-de-2026.htm"
     },
     {
-      "titulo": "‘É uma vergonha’, diz presidente da ABPA sobre novo adiamento da UE para liberar a importação de frango brasileiro",
+      "titulo": "Exportações de café do Brasil sobem 22,3% em novembro",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/e-uma-vergonha-diz-presidente-da-abpa-sobre-novo-adiamento-da-ue-para-liberar-a-importacao-de-frango-brasileiro/"
-    },
-    {
-      "titulo": "Seapi participa de encontro internacional em Brasília sobre clima e agricultura sustentável",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/seapi-participa-de-encontro-internacional-em-brasilia-sobre-clima-e-agricultura-sustentavel/"
-    },
-    {
-      "titulo": "Dólar cai com alívio externo e expectativa sobre pacote fiscal",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/dolar-cai-com-alivio-externo-e-expectativa-sobre-pacote-fiscal/"
+      "link": "https://www.canalrural.com.br/economia/exportacoes-de-cafe-do-brasil-sobem-223-em-novembro/"
     },
     {
       "titulo": "UE não chega a acordo sobre retomada das exportações de frango do Brasil; tema vai a comitê em 2027",
@@ -1019,6 +1004,20 @@
       "data": "2026-12-09",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/ue-nao-aprova-proposta-de-reabilitar-frango-do-brasil-decisao-vai-a-comite-em-2027.ghtml"
+    },
+    {
+      "titulo": "Exportações de café crescem 22,3% em novembro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-cafe-crescem-22-3--em-novembro_522132.html"
+    },
+    {
+      "titulo": "Exportações de algodão crescem 8,75% na safra 2026/27",
+      "veiculo": "Agrolink",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-algodao-crescem-8-75--na-safra-2026-27_522117.html"
     },
     {
       "titulo": "UE adia decisão sobre importação de frango brasileiro",
@@ -1042,20 +1041,6 @@
       "link": "https://www.agrolink.com.br/noticias/brasil-registra-recordes-na-corrente-de-comercio--no-superavit-e-nas-exportacoes-em-2026--destaca-marcio-elias-rosa_522087.html"
     },
     {
-      "titulo": "Calor e seca devem reduzir safra de grãos na União Europeia",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/calor-e-seca-devem-reduzir-safra-de-graos-na-uniao-europeia_522083.html"
-    },
-    {
-      "titulo": "Embarques diários de soja caem 40% no início de dezembro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/embarques-diarios-de-soja-caem-40--no-inicio-de-dezembro_522081.html"
-    },
-    {
       "titulo": "Senado dos EUA rejeita tentativa de barrar acordo nuclear entre Trump e Arábia Saudita",
       "veiculo": "g1 Mundo",
       "data": "2026-12-09",
@@ -1070,6 +1055,41 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/09/ira-fecha-predios-publicos-para-economizar-combustivel-escassez-bloqueio-eua-guerra.ghtml"
     },
     {
+      "titulo": "‘É uma vergonha’, diz presidente da ABPA sobre novo adiamento da UE para liberar a importação de frango brasileiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/e-uma-vergonha-diz-presidente-da-abpa-sobre-novo-adiamento-da-ue-para-liberar-a-importacao-de-frango-brasileiro/"
+    },
+    {
+      "titulo": "Seapi participa de encontro internacional em Brasília sobre clima e agricultura sustentável",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/seapi-participa-de-encontro-internacional-em-brasilia-sobre-clima-e-agricultura-sustentavel/"
+    },
+    {
+      "titulo": "Dólar cai com alívio externo e expectativa sobre pacote fiscal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/dolar-cai-com-alivio-externo-e-expectativa-sobre-pacote-fiscal/"
+    },
+    {
+      "titulo": "Calor e seca devem reduzir safra de grãos na União Europeia",
+      "veiculo": "Agrolink",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/calor-e-seca-devem-reduzir-safra-de-graos-na-uniao-europeia_522083.html"
+    },
+    {
+      "titulo": "Embarques diários de soja caem 40% no início de dezembro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-09",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/embarques-diarios-de-soja-caem-40--no-inicio-de-dezembro_522081.html"
+    },
+    {
       "titulo": "Exportações brasileiras de arroz atingem maior volume para novembro desde 2015",
       "veiculo": "Canal Rural",
       "data": "2026-12-09",
@@ -1082,27 +1102,6 @@
       "data": "2026-12-09",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/cafe/el-nino-ameaca-safra-de-cafe-2027-28-e-preocupa-produtores/"
-    },
-    {
-      "titulo": "Câmara deve votar pacote de ajuste fiscal nesta quarta; FPA resiste e chama medidas de ‘tarifaço’",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/politica/camara-deve-votar-pacote-de-ajuste-fiscal-nesta-quarta-fpa-resiste-e-chama-medidas-de-tarifaco/"
-    },
-    {
-      "titulo": "Superquarta: mercado aposta em manutenção dos juros no Brasil e alta nos EUA",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/superquarta-mercado-aposta-em-manutencao-dos-juros-no-brasil-e-alta-nos-eua/"
-    },
-    {
-      "titulo": "Decisão da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-08",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml"
     }
   ],
   "cartoes": [
@@ -1539,9 +1538,16 @@
               "national currency/100kg",
               "23/11/2026",
               -10.0
+            ],
+            [
+              "Leite cru ao produtor",
+              46.06,
+              "100KG",
+              "01/10/2026",
+              -22.8
             ]
           ],
-          "nota": "Sem dados recentes para: Carcaça suína (classe E), Leite cru ao produtor.",
+          "nota": "Sem dados recentes para: Carcaça suína (classe E).",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
