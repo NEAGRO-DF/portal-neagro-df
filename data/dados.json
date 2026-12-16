@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T13:02-03:00",
+  "atualizado_em": "2026-12-16T13:17-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -752,6 +752,20 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151496336/equador-busca-conhecer-a-experiencia-brasileira-na-gestao-de-riscos-climaticos-na-agricultura"
     },
     {
+      "titulo": "ANP aprova estudos de quatro blocos exploratórios no Polígono do Pré-Sal",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/anp-aprova-estudos-de-quatro-blocos-exploratorios-no-poligono-do-pre-sal/"
+    },
+    {
+      "titulo": "BNDES estrutura plano imobiliário da Ceagesp com ativos estimados em R$ 180 milhões",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/bndes-estrutura-plano-imobiliario-da-ceagesp-com-ativos-estimados-em-r-180-milhoes/"
+    },
+    {
       "titulo": "JBS abre 150 vagas de emprego em Amparo (SP) e busca profissionais em 10 cidades da região",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
@@ -771,20 +785,6 @@
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/politica/bndes-e-meio-ambiente-firmam-acordo-para-projetos-sustentaveis-no-entorno-da-br-319/"
-    },
-    {
-      "titulo": "Projeto conserva 1 milhão de hectares em áreas privadas",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/projeto-conserva-1-milhao-de-hectares-em-areas-privadas/"
-    },
-    {
-      "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/"
     },
     {
       "titulo": "Região Sul responde por metade das vendas de café instantâneo",
@@ -820,6 +820,20 @@
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/inicio-da-escala-5-2--o-que-muda-no-agro-_522444.html"
+    },
+    {
+      "titulo": "Projeto conserva 1 milhão de hectares em áreas privadas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/projeto-conserva-1-milhao-de-hectares-em-areas-privadas/"
+    },
+    {
+      "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/"
     },
     {
       "titulo": "V Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
@@ -862,20 +876,6 @@
       "data": "2026-12-16",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "MDA anuncia agenda no RN com foco em acesso à terra e agricultura familiar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mda-anuncia-agenda-no-rn-com-foco-em-acesso-a-terra-e-agricultura-familiar/"
-    },
-    {
-      "titulo": "CNA reúne federações em encontro sobre inteligência artificial aplicada à comunicação",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/cna-reune-federacoes-em-encontro-sobre-inteligencia-artificial-aplicada-a-comunicacao/"
     },
     {
       "titulo": "Valorização externa favorece exportações de algodão",
