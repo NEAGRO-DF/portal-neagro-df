@@ -1195,12 +1195,12 @@ function renderEquipe(){
     ["Profa. Dra. Elen Presotto","Professora Adjunta, produção vegetal e bioeconomia","http://lattes.cnpq.br/4777116367119422","EP"],
     ["Prof. Dr. Thiago Dias Trombeta","Professor Adjunto, coordenador adjunto (piscicultura)","http://lattes.cnpq.br/2803207476967537","TT"]];
   $("#people").innerHTML=P.map(p=>`<div class="card person"><div class="ini">${p[3]}</div><div><b>${esc(p[0])}</b><span>${esc(p[1])}</span><a href="${esc(p[2])}" style="font-size:.8rem">Currículo Lattes</a></div></div>`).join("");
-  const R=[["Suinocultura","Ana Beatriz Liberal Dionizio; André Marinho de Souza Filho"],
-    ["Insumos e dados comuns","Dilson Thomas Fonseca; Antônio da Costa Ferreira Lima"],
-    ["Bovinocultura de corte e leite","Tatiana Paiva de Godoy; Antônio José Lima Campos"],
-    ["Avicultura de corte e postura","Ana Luisa Lopes Batista; Israel Matos Vargas; Amanda Almeida Mattos"],
-    ["Caprinocultura e ovinocultura","Jelson Luiz Dick; Francisco Alerton Souza Mendes"],
-    ["Piscicultura (tilápia)","Prof. Dr. Thiago Dias Trombeta"],
+  const R=[["Suinocultura","André Marinho de Souza Filho (coordenador de área); Ana Beatriz Liberal Dionizio"],
+    ["Insumos e dados comuns","Dilson Thomas Fonseca e Antônio da Costa Ferreira Lima (coordenadores de área)"],
+    ["Bovinocultura de corte e leite","Tatiana Paiva de Godoy (coordenadora de área); Antônio José Lima Campos"],
+    ["Avicultura de corte e postura","Ana Luisa Lopes Batista (coordenadora de área); Israel Matos Vargas; Amanda Almeida Mattos"],
+    ["Caprinocultura e ovinocultura","Jelson Luiz Dick (coordenador de área); Francisco Alerton Souza Mendes"],
+    ["Piscicultura (tilápia)","Prof. Dr. Thiago Dias Trombeta (coordenador adjunto)"],
     ["Responsáveis pelo site","Profa. Dra. Mayra Batista Bitencourt Fagundes; Profa. Dra. Elen Presotto"],["Mídias sociais","Profa. Dra. Elen Presotto; Kawany Cardoso Oliveira; Manuela Veloso Viegas Vidal"],["Montagem dos boletins","Profa. Dra. Mayra Batista Bitencourt Fagundes"]];
   $("#roster").innerHTML=R.map(r=>`<div><b>${esc(r[0])}</b>${esc(r[1])}</div>`).join("");
 }
