@@ -177,7 +177,7 @@
 
   /* Movimentação de animais (GTA) no DF, a partir dos quadros GTA_DF e GTA_SUINO publicados no código do painel.
      A GTA vem das planilhas oficiais do SIAGRO (SEAGRI-DF), processadas com as regras do NEAGRO-DF; por isso usa o
-     último mês fechado do quadro, sem depender do mês aprovado dos preços. Mês parcial não entra. */
+     último mês fechado do quadro, sem depender do mês aprovado dos preços (decisão da coordenação, dez/2026). Mês parcial não entra. */
   var ESPECIES = [["sui", "Suínos", "cabeças"], ["bov", "Bovinos", "cabeças"], ["ave", "Aves vivas", "aves"],
     ["cap", "Caprinos", "cabeças"], ["ovi", "Ovinos", "cabeças"], ["pei", "Peixes", "peixes"]];
   function gta(G, S) {
