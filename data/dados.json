@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T04:10-03:00",
+  "atualizado_em": "2026-12-16T06:32-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -691,11 +691,46 @@
       "validade": "2026-12-17"
     },
     {
+      "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61195/fique-sabendo-raio-de-abastecimento-com-reposicao-em-confinamento-de-bovinos.htm"
+    },
+    {
       "titulo": "Mercado do boi gordo: queda na cotação em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61194/mercado-do-boi-gordo-queda-na-cotacao-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: em São Paulo, a semana começou com cotações estáveis",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61189/mercado-do-boi-gordo-em-sao-paulo-a-semana-comecou-com-cotacoes-estaveis.htm"
+    },
+    {
+      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
+      "titulo": "Avanço de frente fria deve causar temporais em duas regiões do país",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/avanco-de-frente-fria-deve-causar-temporais-em-duas-regioes-do-pais/"
     },
     {
       "titulo": "Bahia deve ter máximas de até 38 °C por três dias seguidos em cinco municípios",
@@ -717,6 +752,13 @@
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/agrolink-news-conquista-2--lugar-no-premio-sindilat-de-jornalismo_522433.html"
+    },
+    {
+      "titulo": "Abate bovino cai 10,6% em Goiás",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/abate-de-bovinos-cai-10-6--em-goias-e-pode-pressionar-precos-da-carne--suinos--frangos-e-ovos-registram-recordes_522429.html"
     },
     {
       "titulo": "Grande safra não garante rentabilidade em 2027",
@@ -764,6 +806,34 @@
       "validade": "2026-12-16"
     },
     {
+      "titulo": "Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-15",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-mais-um-dia-de-baixa-diante-de-escalas-de-abate-confortaveis/"
+    },
+    {
+      "titulo": "Indústria de carne bovina deve se adaptar mais facilmente à escala 5×2, diz analista",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-15",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/industria-de-carne-bovina-deve-se-adaptar-mais-facilmente-a-escala-5x2-diz-analista/"
+    },
+    {
+      "titulo": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-15",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml"
+    },
+    {
+      "titulo": "Após safra recorde, produção de grãos deve cair no Brasil em 2027",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-15",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/safra-cair-2027.ghtml"
+    },
+    {
       "titulo": "Premiações científicas reforçam trabalho conjunto entre pesquisadores e bolsistas",
       "veiculo": "Embrapa",
       "data": "2026-12-15",
@@ -804,76 +874,6 @@
       "data": "2026-12-15",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151453950/novembro-registra-alta-nos-custos-de-producao-de-suinos-e-frangos"
-    },
-    {
-      "titulo": "Com R$ 96,6 milhões do Fundo Amazônia, Governo do Brasil fortalece produção sustentável na Amazônia Legal",
-      "veiculo": "Conab",
-      "data": "2026-12-15",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/com-r-96-6-milhoes-do-fundo-amazonia-governo-do-brasil-fortalece-producao-sustentavel-na-amazonia-legal"
-    },
-    {
-      "titulo": "Produção brasileira de grãos deve registrar 365,3 milhões de toneladas no ciclo 2026/27, segundo a Conab",
-      "veiculo": "Conab",
-      "data": "2026-12-15",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab"
-    },
-    {
-      "titulo": "Arroba do boi gordo tem mais um dia de baixa diante de escalas de abate confortáveis",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-mais-um-dia-de-baixa-diante-de-escalas-de-abate-confortaveis/"
-    },
-    {
-      "titulo": "Indústria de carne bovina deve se adaptar mais facilmente à escala 5×2, diz analista",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/industria-de-carne-bovina-deve-se-adaptar-mais-facilmente-a-escala-5x2-diz-analista/"
-    },
-    {
-      "titulo": "Perdas de soja na armazenagem e no pós-colheita custam bilhões ao agro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdas-de-soja-na-armazenagem-e-no-pos-colheita-custam-bilhoes-ao-agro/"
-    },
-    {
-      "titulo": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-15",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml"
-    },
-    {
-      "titulo": "Após safra recorde, produção de grãos deve cair no Brasil em 2027",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-15",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/safra-cair-2027.ghtml"
-    },
-    {
-      "titulo": "Café sobe nas bolsas internacionais nesta terça-feira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-sobe-nas-bolsas-internacionais-nesta-terca-feira_522421.html"
-    },
-    {
-      "titulo": "Pastagens: o patrimônio produtivo e ambiental da pecuária brasileira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/pastagens--o-patrimonio-produtivo-e-ambiental-da-pecuaria-brasileira_522418.html"
-    },
-    {
-      "titulo": "Soja: análise do solo ajuda a evitar gastos desnecessários com fertilizantes",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja--analise-do-solo-ajuda-a-evitar-gastos-desnecessarios-com-fertilizantes_522416.html"
     },
     {
       "titulo": "Preço do suíno vivo volta a cair e recua mais de 10% em algumas praças",
@@ -1016,27 +1016,6 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     },
     {
-      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
-    },
-    {
-      "titulo": "Painel discute impactos do El Niño para pecuária no Semiárido em 2027",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151465574/painel-discute-impactos-do-el-nino-para-pecuaria-no-semiarido-em-2027"
-    },
-    {
-      "titulo": "Embrapa promove intercâmbio para inspirar oportunidades de produção e organização nos territórios indígenas de MS",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151464815/embrapa-promove-intercambio-para-inspirar-oportunidades-de-producao-e-organizacao-nos-territorios-indigenas-de-ms"
-    },
-    {
       "titulo": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-15",
@@ -1126,6 +1105,27 @@
       "data": "2026-12-15",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/15/novo-governo-israel-reconhece-violencia-colonos-cisjordania-ue-agradece.ghtml"
+    },
+    {
+      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
+    },
+    {
+      "titulo": "Painel discute impactos do El Niño para pecuária no Semiárido em 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151465574/painel-discute-impactos-do-el-nino-para-pecuaria-no-semiarido-em-2027"
+    },
+    {
+      "titulo": "Embrapa promove intercâmbio para inspirar oportunidades de produção e organização nos territórios indígenas de MS",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151464815/embrapa-promove-intercambio-para-inspirar-oportunidades-de-producao-e-organizacao-nos-territorios-indigenas-de-ms"
     }
   ],
   "cartoes": [
