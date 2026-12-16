@@ -1267,7 +1267,7 @@ function initForm(){
       }
     }catch(err){}
     finally{btn.disabled=false;btn.textContent="Enviar demanda"}
-    const mailto=`mailto:${CT.email}?subject=${encodeURIComponent(titulo)}&body=${encodeURIComponent(corpo)}`;
+    const mailto=`mailto:${String(CT.email).replace(/\s+/g,"")}?subject=${encodeURIComponent(titulo)}&body=${encodeURIComponent(corpo)}`;
     out.innerHTML=`<div class="sent"><b>Sua demanda está pronta para envio.</b> Abra no seu programa de e-mail ou copie o texto e envie para <b>${esc(CT.email)}</b>.<pre id="fc-pre">${esc(titulo+"\n\n"+corpo)}</pre><div class="actions" style="margin-top:0"><a class="btn primary" href="${esc(mailto)}">Abrir no e-mail</a><button type="button" class="btn ghost" id="fc-copy">Copiar texto</button></div></div>`;
     const b=$("#fc-copy");if(b)b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(titulo+"\n\n"+corpo);b.textContent="Texto copiado"}catch(err){const r=document.createRange();r.selectNodeContents($("#fc-pre"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);b.textContent="Texto selecionado, use Ctrl+C"}});
   });
