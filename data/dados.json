@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T12:06-03:00",
+  "atualizado_em": "2026-12-16T12:17-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -787,39 +787,39 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
+      "titulo": "JBS abre 150 vagas de emprego em Amparo (SP) e busca profissionais em 10 cidades da região",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/vagas-de-emprego/jbs-abre-150-vagas-de-emprego-em-amparo-sp-e-busca-profissionais-em-10-cidades-da-regiao/"
+    },
+    {
+      "titulo": "Toffoli mantém cronograma da reforma tributária do consumo",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/toffoli-mantem-cronograma-da-reforma-tributaria-do-consumo/"
+    },
+    {
+      "titulo": "BNDES e Meio Ambiente firmam acordo para projetos sustentáveis no entorno da BR-319",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/bndes-e-meio-ambiente-firmam-acordo-para-projetos-sustentaveis-no-entorno-da-br-319/"
+    },
+    {
+      "titulo": "Projeto conserva 1 milhão de hectares em áreas privadas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/projeto-conserva-1-milhao-de-hectares-em-areas-privadas/"
+    },
+    {
       "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/"
-    },
-    {
-      "titulo": "MDA anuncia agenda no RN com foco em acesso à terra e agricultura familiar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mda-anuncia-agenda-no-rn-com-foco-em-acesso-a-terra-e-agricultura-familiar/"
-    },
-    {
-      "titulo": "CNA reúne federações em encontro sobre inteligência artificial aplicada à comunicação",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/cna-reune-federacoes-em-encontro-sobre-inteligencia-artificial-aplicada-a-comunicacao/"
-    },
-    {
-      "titulo": "Lei sancionada passa a tributar LCA e CRA a partir de 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/lei-sancionada-passa-a-tributar-lca-e-cra-a-partir-de-2027/"
-    },
-    {
-      "titulo": "Comissão da Câmara aprova novas regras para o preço mínimo do leite",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/comissao-da-camara-aprova-novas-regras-para-o-preco-minimo-do-leite/"
     },
     {
       "titulo": "Região Sul responde por metade das vendas de café instantâneo",
@@ -857,144 +857,25 @@
       "link": "https://www.agrolink.com.br/noticias/inicio-da-escala-5-2--o-que-muda-no-agro-_522444.html"
     },
     {
-      "titulo": "Paraná embarcou 21,9 mil toneladas de carne suína",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-carne-suina-do-pr-crescem-em-novembro-mesmo-com-suspensao-das-filipinas_522443.html"
-    },
-    {
-      "titulo": "Juros futuros sobem em ajuste leve na manhã desta quarta-feira",
+      "titulo": "MDA anuncia agenda no RN com foco em acesso à terra e agricultura familiar",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-em-ajuste-leve-na-manha-desta-quarta-feira/"
+      "link": "https://www.canalrural.com.br/politica/mda-anuncia-agenda-no-rn-com-foco-em-acesso-a-terra-e-agricultura-familiar/"
     },
     {
-      "titulo": "Arroba do boi gordo recua em 17 das 28 regiões monitoradas pelo Cepea",
+      "titulo": "CNA reúne federações em encontro sobre inteligência artificial aplicada à comunicação",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-17-das-28-regioes-monitoradas-pelo-cepea/"
+      "link": "https://www.canalrural.com.br/diversos/cna-reune-federacoes-em-encontro-sobre-inteligencia-artificial-aplicada-a-comunicacao/"
     },
     {
-      "titulo": "Novembro registra alta nos custos de produção de suínos e frangos",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151453950/novembro-registra-alta-nos-custos-de-producao-de-suinos-e-frangos"
-    },
-    {
-      "titulo": "Preço do suíno vivo volta a cair e recua mais de 10% em algumas praças",
-      "veiculo": "Agrolink",
-      "data": "2026-12-14",
+      "titulo": "Lei sancionada passa a tributar LCA e CRA a partir de 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/preco-do-suino-vivo-volta-a-cair-e-recua-mais-de-10--em-algumas-pracas_522291.html"
-    },
-    {
-      "titulo": "ABPA prevê alta para frango, suínos e ovos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-11",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/abpa-projeta-alta-na-producao-e-no-consumo-de-frango--carne-suina-e-ovos-em-2026-e-2027_522216.html"
-    },
-    {
-      "titulo": "ABPA projeta alta na produção de frango, suíno e ovos em 2026",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-09",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/abpa-projeta-alta-na-producao-de-frango-suino-e-ovos-em-2026/"
-    },
-    {
-      "titulo": "Ceará tem o maior rebanho suíno do Nordeste, com 1,41 milhão de cabeças e alta de 16,7% em cinco anos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-08",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/ceara-tem-o-maior-rebanho-suino-do-nordeste--com-1-41-milhao-de-cabecas-e-alta-de-16-7--em-cinco-anos_522063.html"
-    },
-    {
-      "titulo": "Preços do suíno vivo e da carcaça caem em novembro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/precos-do-suino-vivo-e-da-carcaca-caem-em-novembro_521859.html"
-    },
-    {
-      "titulo": "Paraná entrega primeira certificação de granja de reprodutores suínos sob nova regra federal",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/parana-entrega-primeira-certificacao-de-granja-de-reprodutores-suinos-sob-nova-regra-federal/"
-    },
-    {
-      "titulo": "Preços dos suíno vivo voltam a cair após três meses de recuperação, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-03",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/precos-dos-suino-vivo-voltam-a-cair-apos-tres-meses-de-recuperacao-aponta-cepea/"
-    },
-    {
-      "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-30",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/suinocultura-queda-nos-precos-e-oferta-elevada-preocupam-setor-para-2027/"
-    },
-    {
-      "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-11-30",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
-    },
-    {
-      "titulo": "São Cristóvão e Névis abre mercado para carne suína do Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-27",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/sao-cristovao-e-nevis-abre-mercado-para-carne-suina-do-brasil/"
-    },
-    {
-      "titulo": "Carne suína em baixa está mais competitiva do que nunca, avalia Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-26",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/carne-suina-em-baixa-esta-mais-competitiva-do-que-nunca-avalia-cepea/"
-    },
-    {
-      "titulo": "Preço do suíno vivo cai em novembro e alta do milho pressiona produtores",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-19",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/preco-do-suino-vivo-cai-em-novembro-e-alta-do-milho-pressiona-produtores/"
-    },
-    {
-      "titulo": "Nas Filipinas, ministro diz estar 'otimista' com negociações e que restrição à carne suína do Brasil 'é medida de 60 dias'",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-11-14",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/14/nas-filipinas-ministro-diz-estar-otimista-com-negociacoes-e-que-restricao-a-carne-suina-do-brasil-e-medida-de-60-dias.ghtml"
-    },
-    {
-      "titulo": "Suínos em alta recuperam o poder de compra do produtor, diz Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-10-15",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/suinos-em-alta-recuperam-o-poder-de-compra-do-produtor-diz-cepea/"
-    },
-    {
-      "titulo": "Preços do suíno vivo e da carne seguem em alta no início de outubro, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-10-08",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
-    },
-    {
-      "titulo": "Abates recordes e pressão sobre os preços marcam suinocultura brasileira em 2026",
-      "veiculo": "Canal Rural",
-      "data": "2026-09-09",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/abates-recordes-e-pressao-sobre-os-precos-marcam-suinocultura-brasileira-em-2026/"
+      "link": "https://www.canalrural.com.br/economia/lei-sancionada-passa-a-tributar-lca-e-cra-a-partir-de-2027/"
     },
     {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
@@ -1025,13 +906,6 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
     },
     {
-      "titulo": "Exportações de café recuam, mas têm terceiro maior volume para novembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/cafe/exportacoes-de-cafe-recuam-mas-tem-terceiro-maior-volume-para-novembro/"
-    },
-    {
       "titulo": "Valorização externa favorece exportações de algodão",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -1051,6 +925,13 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
+    },
+    {
+      "titulo": "Exportações de café recuam, mas têm terceiro maior volume para novembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/cafe/exportacoes-de-cafe-recuam-mas-tem-terceiro-maior-volume-para-novembro/"
     },
     {
       "titulo": "Tarifas norte-americanas: o Brasil produzirá menos açúcar e mais etanol?",
