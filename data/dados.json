@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T16:56-03:00",
+  "atualizado_em": "2026-12-16T19:22-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 394.5,
+      "valor": 394.3,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "15/12/2026",
-      "variacao_pct": -0.01,
-      "variacao_desc": "sobre 14/12/2026",
+      "referencia": "16/12/2026",
+      "variacao_pct": -0.05,
+      "variacao_desc": "sobre 15/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 165.91,
+      "valor": 166.45,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "15/12/2026",
-      "variacao_pct": -0.2,
-      "variacao_desc": "sobre 14/12/2026",
+      "referencia": "16/12/2026",
+      "variacao_pct": 0.33,
+      "variacao_desc": "sobre 15/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 66.08,
+      "valor": 65.92,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "15/12/2026",
-      "variacao_pct": -0.14,
-      "variacao_desc": "sobre 14/12/2026",
+      "referencia": "16/12/2026",
+      "variacao_pct": -0.24,
+      "variacao_desc": "sobre 15/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -731,6 +731,48 @@
       "validade": "2026-12-17"
     },
     {
+      "titulo": "Curso sobre sistemas agroflorestais na Amazônia é reformulado e inaugura trilha de aprendizagem",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151504726/curso-sobre-sistemas-agroflorestais-na-amazonia-e-reformulado-e-inaugura-trilha-de-aprendizagem"
+    },
+    {
+      "titulo": "Identificação botânica, coleta e herborização reúnem instituições em Rio Branco",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151515806/identificacao-botanica-coleta-e-herborizacao-reunem-instituicoes-em-rio-branco"
+    },
+    {
+      "titulo": "Embrapa lamenta o falecimento do cacique Raoni",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151511990/embrapa-lamenta-o-falecimento-do-cacique-raoni"
+    },
+    {
+      "titulo": "Bolivia inicia actividades del Proyecto Raíces Agroecológicas (GP-SAEP) con talleres técnicos en La Paz y Beni que fortalecen la agricultura familiar y los saberes indígenas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151510554/bolivia-inicia-actividades-del-proyecto-raices-agroecologicas-gp-saep-con-talleres-tecnicos-en-la-paz-y-beni-que-fortalecen-la-agricultura-familiar-y-los-saberes-indigenas"
+    },
+    {
+      "titulo": "Bolívia inicia atividades do Projeto Raízes Agroecológicas (GP-SAEP) com oficinas técnicas em La Paz e Beni que fortalecem a agricultura familiar e os saberes indígenas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151510538/bolivia-inicia-atividades-do-projeto-raizes-agroecologicas-gp-saep-com-oficinas-tecnicas-em-la-paz-e-beni-que-fortalecem-a-agricultura-familiar-e-os-saberes-indigenas"
+    },
+    {
+      "titulo": "Conab leva agenda de abastecimento à 5ª Fenafes e 4ª Fepafes em Natal",
+      "veiculo": "Conab",
+      "data": "2026-12-16",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-leva-agenda-de-abastecimento-a-5a-fenafes-e-4a-fepafes-em-natal"
+    },
+    {
       "titulo": "Mercado do boi gordo abriu estável em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
@@ -766,39 +808,53 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
-      "titulo": "Fundo Amazônia aprova R$ 66 milhões para monitoramento florestal e análise do CAR",
+      "titulo": "Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/fundo-amazonia-aprova-r-66-milhoes-para-monitoramento-florestal-e-analise-do-car/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-tem-negocios-limitados-e-precos-mistos-no-brasil-veja-as-cotacoes-por-regiao/"
     },
     {
-      "titulo": "Doda Miranda recebe elite do hipismo em torneio de R$ 275 mil em prêmios",
+      "titulo": "Ventos intensos e chuva de até 100 mm devem atingir 3 estados do Sudeste",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/doda-miranda-recebe-elite-do-hipismo-em-torneio-de-r-275-mil-em-premios/"
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/ventos-intensos-e-chuva-de-ate-100-mm-devem-atingir-3-estados-do-sudeste/"
     },
     {
-      "titulo": "ANP aprova regras para certificação do combustível sustentável de aviação",
+      "titulo": "Parceria entre MDA, Anater e GIZ destina R$ 10,6 milhões à regularização fundiária",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao/"
+      "link": "https://www.canalrural.com.br/politica/parceria-entre-mda-anater-e-giz-destina-r-106-milhoes-a-regularizacao-fundiaria/"
     },
     {
-      "titulo": "100 casos de ferrugem asiática em um único estado; saiba qual região lidera doença que mais ameaça a soja",
+      "titulo": "‘Debaixo d’água’: lavouras de soja em MS registram perdas de até 80%; excesso de chuvas encharca áreas e compromete rodovias",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/100-casos-de-ferrugem-asiatica-em-um-unico-estado-saiba-qual-regiao-lidera-doenca-que-mais-ameaca-a-soja/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/debaixo-dagua-lavouras-de-soja-em-ms-registram-perdas-de-ate-80-excesso-de-chuvas-encharca-areas-e-compromete-rodovias/"
     },
     {
-      "titulo": "Proposta que simplifica transporte de combustíveis no campo avança na Câmara",
+      "titulo": "Mapa nomeia 52 servidores para reforçar a Defesa Agropecuária",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/proposta-que-simplifica-transporte-de-combustiveis-no-campo-avanca-na-camara/"
+      "link": "https://www.canalrural.com.br/politica/mapa-nomeia-52-servidores-para-reforcar-a-defesa-agropecuaria/"
+    },
+    {
+      "titulo": "Fenologia da soja orienta o manejo do plantio à colheita",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/fenologia-da-soja-orienta-o-manejo-do-plantio-a-colheita_522499.html"
+    },
+    {
+      "titulo": "Produção de algodão em caroço deve cair 1,48% em 2026/27",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/producao-de-algodao-em-caroco-deve-cair-1-48--em-2026-27_522492.html"
     },
     {
       "titulo": "Coletiva Sistema Faeg/Senar: custo altos e pouco crédito fecham 2026 no aperto e acendem alerta para 2027 no agro de Goiás",
@@ -822,67 +878,25 @@
       "link": "https://www.agrolink.com.br/noticias/negociacao-de-derivativos-de-boi-gordo-sobe-14-55-na-b3_522467.html"
     },
     {
-      "titulo": "Paraná e Mato Grosso do Sul concentram 80% dos registros da ferrugem da soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/ferrugem-da-soja--chuva-de-ate-96-mm-pode-atrasar-pulverizacoes-no-pr-e-no-ms_522458.html"
-    },
-    {
-      "titulo": "Região Sul responde por metade das vendas de café instantâneo",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/regiao-sul-responde-por-metade-das-vendas-de-cafe-instantaneo_522451.html"
-    },
-    {
-      "titulo": "Haverá mercado para 25 bilhões de litros de etanol de milho?",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/havera-mercado-para-25-bilhoes-de-litros-de-etanol-de-milho-_522450.html"
-    },
-    {
-      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
-    },
-    {
-      "titulo": "ANP aprova estudos de quatro blocos exploratórios no Polígono do Pré-Sal",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/anp-aprova-estudos-de-quatro-blocos-exploratorios-no-poligono-do-pre-sal/"
-    },
-    {
-      "titulo": "BNDES estrutura plano imobiliário da Ceagesp com ativos estimados em R$ 180 milhões",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/bndes-estrutura-plano-imobiliario-da-ceagesp-com-ativos-estimados-em-r-180-milhoes/"
-    },
-    {
-      "titulo": "JBS abre 150 vagas de emprego em Amparo (SP) e busca profissionais em 10 cidades da região",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/vagas-de-emprego/jbs-abre-150-vagas-de-emprego-em-amparo-sp-e-busca-profissionais-em-10-cidades-da-regiao/"
-    },
-    {
-      "titulo": "Toffoli mantém cronograma da reforma tributária do consumo",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/toffoli-mantem-cronograma-da-reforma-tributaria-do-consumo/"
-    },
-    {
       "titulo": "Pesquisas para piscicultura sustentável são apresentadas ao ministro da Pesca e Aquicultura",
       "veiculo": "Embrapa",
       "data": "2026-12-16",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
+    },
+    {
+      "titulo": "Pré-lançamento do Projeto Raízes (GP-SAEP) no IV Congresso Argentino de Agroecologia destaca caminhos para a conservação de sementes crioulas e nativas e seu papel na transição para sistemas alimentares sustentáveis",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509447/pre-lancamento-do-projeto-raizes-gp-saep-no-iv-congresso-argentino-de-agroecologia-destaca-caminhos-para-a-conservacao-de-sementes-crioulas-e-nativas-e-seu-papel-na-transicao-para-sistemas-alimentares-sustentaveis"
+    },
+    {
+      "titulo": "Prelanzamiento del Proyecto Raíces (GP-SAEP) en el IV Congreso Argentino de Agroecología destaca los caminos para la conservación de semillas criollas y nativas y su papel en la transisión hacía sistemas alimentarios sostenibles",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509470/prelanzamiento-del-proyecto-raices-gp-saep-en-el-iv-congreso-argentino-de-agroecologia-destaca-los-caminos-para-la-conservacion-de-semillas-criollas-y-nativas-y-su-papel-en-la-transision-hacia-sistemas-alimentarios-sostenibles"
     },
     {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
@@ -906,18 +920,39 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
     },
     {
-      "titulo": "Alexandre Guerra assume presidência do Sindilat/RS até 2029",
+      "titulo": "Dólar fecha a R$ 5,7774 com fortalecimento global da moeda americana",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/alexandre-guerra-assume-presidencia-do-sindilat-rs-ate-2029/"
+      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-57774-com-fortalecimento-global-da-moeda-americana/"
     },
     {
-      "titulo": "Mapa lança módulo digital para apoiar exportações do agro",
+      "titulo": "Ibovespa fecha em alta de 0,7% e dólar comercial termina a R$ 5,7774",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/mapa-lanca-modulo-digital-para-apoiar-exportacoes-do-agro/"
+      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
+    },
+    {
+      "titulo": "Aneel aprova tarifa provisória de Itaipu em US$ 12,76 por kW-mês para 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/aneel-aprova-tarifa-provisoria-de-itaipu-em-us-1276-por-kw-mes-para-2027/"
+    },
+    {
+      "titulo": "El Niño muito forte deve marcar a safra de verão 2026/27",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/el-nino-muito-forte-deve-marcar-a-safra-de-verao-2026-27_522501.html"
+    },
+    {
+      "titulo": "Exportações do agronegócio paulista caem 9,9% em novembro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/exportacoes-do-agronegocio-paulista-caem-9-9--em-novembro_522498.html"
     },
     {
       "titulo": "Super El Niño pode reduzir produtividade de soja em Mato Grosso",
@@ -941,18 +976,32 @@
       "link": "https://www.agrolink.com.br/noticias/algodao-cepea--paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022_522439.html"
     },
     {
-      "titulo": "Dólar forte e estoques de óleo pressionam a soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/dolar-forte-e-estoques-de-oleo-pressionam-a-soja_522437.html"
-    },
-    {
       "titulo": "EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump",
       "veiculo": "g1 Mundo",
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
+    },
+    {
+      "titulo": "Alexandre Guerra assume presidência do Sindilat/RS até 2029",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/alexandre-guerra-assume-presidencia-do-sindilat-rs-ate-2029/"
+    },
+    {
+      "titulo": "Mapa lança módulo digital para apoiar exportações do agro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/mapa-lanca-modulo-digital-para-apoiar-exportacoes-do-agro/"
+    },
+    {
+      "titulo": "Dólar forte e estoques de óleo pressionam a soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/dolar-forte-e-estoques-de-oleo-pressionam-a-soja_522437.html"
     },
     {
       "titulo": "Carta Grãos e Agricultura - Balanço mundial ajustado valoriza o algodão brasileiro",
@@ -974,55 +1023,6 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
-    },
-    {
-      "titulo": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml"
-    },
-    {
-      "titulo": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml"
-    },
-    {
-      "titulo": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml"
-    },
-    {
-      "titulo": "Soja cai em Chicago e na B3",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-cai-em-chicago-e-na-b3_522423.html"
-    },
-    {
-      "titulo": "Lula se encontra com Xi Jinping no G20 e reforça parceria comercial entre Brasil e China",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/lula-se-encontra-com-xi-jinping-nos-estados-unidos.ghtml"
-    },
-    {
-      "titulo": "Lula critica tarifaço e defende que países reduzam dependência de parceiros comerciais: 'Não estamos apenas chorando'",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml"
-    },
-    {
-      "titulo": "Índia e EUA anunciam acordo comercial com meta de US$ 500 bilhões até 2030",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
     }
   ],
   "cartoes": [
