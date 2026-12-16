@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:11-03:00",
+  "atualizado_em": "2026-12-16T10:20-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -773,6 +773,13 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
+      "titulo": "Comissão da Câmara aprova novas regras para o preço mínimo do leite",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/comissao-da-camara-aprova-novas-regras-para-o-preco-minimo-do-leite/"
+    },
+    {
       "titulo": "Juros futuros sobem em ajuste leve na manhã desta quarta-feira",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
@@ -799,13 +806,6 @@
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/economia/ipc-s-acelera-para-076-na-segunda-quadrissemana-de-dezembro/"
-    },
-    {
-      "titulo": "Escala 5×2 é uma vitória para o trabalhador e um desafio para o campo",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/escala-5x2-entra-em-vigor-com-uma-vitoria-para-o-trabalhador-e-um-desafio-para-o-campo/"
     },
     {
       "titulo": "Novo adjuvante atua na camada de cera das folhas",
@@ -850,6 +850,13 @@
       "link": "https://www.agrolink.com.br/noticias/escassez-de-trigo-de-qualidade-pode-sustentar-precos_522436.html"
     },
     {
+      "titulo": "Escala 5×2 é uma vitória para o trabalhador e um desafio para o campo",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/escala-5x2-entra-em-vigor-com-uma-vitoria-para-o-trabalhador-e-um-desafio-para-o-campo/"
+    },
+    {
       "titulo": "Após decisão do STF, escala 5×2 entra em vigor nesta quarta-feira; veja o que muda",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
@@ -869,13 +876,6 @@
       "data": "2026-12-16",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/previsao-do-tempo/avanco-de-frente-fria-deve-causar-temporais-em-duas-regioes-do-pais/"
-    },
-    {
-      "titulo": "Bahia deve ter máximas de até 38 °C por três dias seguidos em cinco municípios",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ba/bahia-deve-ter-maximas-de-ate-38-c-por-tres-dias-seguidos-em-cinco-municipios/"
     },
     {
       "titulo": "Novembro registra alta nos custos de produção de suínos e frangos",
@@ -1559,13 +1559,6 @@
           ],
           "linhas": [
             [
-              "Carcaça bovina (classe R3)",
-              603.4,
-              "€/100Kg",
-              "30/11/2026",
-              0.2
-            ],
-            [
               "Carcaça suína (classe E)",
               138.95,
               "100 KG",
@@ -1580,7 +1573,7 @@
               16.8
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "Sem dados recentes para: Carcaça bovina (classe R3), Leite cru ao produtor.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
