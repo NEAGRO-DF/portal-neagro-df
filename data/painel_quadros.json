@@ -615,44 +615,89 @@
    {
     "uf": "GO",
     "nome": "Goiás",
-    "ultimos12": 70480
+    "ultimos12": 72803
    },
    {
     "uf": "BA",
     "nome": "Bahia",
-    "ultimos12": 29800
+    "ultimos12": 31319
    },
    {
     "uf": "CE",
     "nome": "Ceará",
-    "ultimos12": 25500
+    "ultimos12": 26390
    },
    {
     "uf": "SP",
     "nome": "São Paulo",
-    "ultimos12": 16797
+    "ultimos12": 17085
    },
    {
     "uf": "MG",
     "nome": "Minas Gerais",
-    "ultimos12": 11568
+    "ultimos12": 12057
+   },
+   {
+    "uf": "SC",
+    "nome": "Santa Catarina",
+    "ultimos12": 359
+   },
+   {
+    "uf": "PR",
+    "nome": "Paraná",
+    "ultimos12": 164
+   },
+   {
+    "uf": "MT",
+    "nome": "Mato Grosso",
+    "ultimos12": 162
+   },
+   {
+    "uf": "MS",
+    "nome": "Mato Grosso do Sul",
+    "ultimos12": 157
+   },
+   {
+    "uf": "RS",
+    "nome": "Rio Grande do Sul",
+    "ultimos12": 88
+   },
+   {
+    "uf": "SE",
+    "nome": "Sergipe",
+    "ultimos12": 55
+   },
+   {
+    "uf": "TO",
+    "nome": "Tocantins",
+    "ultimos12": 2
    }
   ],
   "origens": [
    {
     "uf": "GO",
     "nome": "Goiás",
-    "ultimos12": 33610
+    "ultimos12": 35860
    },
    {
     "uf": "MT",
     "nome": "Mato Grosso",
-    "ultimos12": 19862
+    "ultimos12": 20262
    },
    {
     "uf": "MG",
     "nome": "Minas Gerais",
     "ultimos12": 4216
+   },
+   {
+    "uf": "MS",
+    "nome": "Mato Grosso do Sul",
+    "ultimos12": 200
+   },
+   {
+    "uf": "PR",
+    "nome": "Paraná",
+    "ultimos12": 5
    }
   ],
   "fonte": "SEAGRI-DF, Guias de Trânsito Animal (GTA) de suínos emitidas e recebidas no DF, compiladas pelo NEAGRO-DF",

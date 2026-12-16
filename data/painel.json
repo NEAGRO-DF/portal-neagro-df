@@ -433,100 +433,100 @@
     }
   ],
   "gta": {
-    "mes": "out/26",
+    "mes": "nov/26",
     "inicio_ano": "jan/26",
-    "inicio_12": "nov/25",
-    "ate": "31/10/2026",
+    "inicio_12": "dez/25",
+    "ate": "30/11/2026",
     "parcial": null,
     "linhas": [
       {
         "especie": "Suínos",
         "unidade": "cabeças",
-        "entrada": 4790,
-        "saida": 13481,
-        "interno": 35262,
+        "entrada": 5655,
+        "saida": 14046,
+        "interno": 28310,
         "fluxos": {
           "entrada": {
-            "mes": 4790,
-            "ano": 53379,
-            "doze": 60546
+            "mes": 5655,
+            "ano": 59034,
+            "doze": 63322
           },
           "saida": {
-            "mes": 13481,
-            "ano": 137246,
-            "doze": 160914
+            "mes": 14046,
+            "ano": 151292,
+            "doze": 163901
           },
           "interno": {
-            "mes": 35262,
-            "ano": 323178,
-            "doze": 387237
+            "mes": 28310,
+            "ano": 351488,
+            "doze": 390169
           }
         }
       },
       {
         "especie": "Bovinos",
         "unidade": "cabeças",
-        "entrada": 501,
-        "saida": 924,
-        "interno": 2911,
+        "entrada": 241,
+        "saida": 829,
+        "interno": 3705,
         "fluxos": {
           "entrada": {
-            "mes": 501,
-            "ano": 10759,
-            "doze": 12750
+            "mes": 241,
+            "ano": 11000,
+            "doze": 11273
           },
           "saida": {
-            "mes": 924,
-            "ano": 6134,
-            "doze": 7206
+            "mes": 829,
+            "ano": 6963,
+            "doze": 7561
           },
           "interno": {
-            "mes": 2911,
-            "ano": 29298,
-            "doze": 34600
+            "mes": 3705,
+            "ano": 33003,
+            "doze": 36271
           }
         }
       },
       {
         "especie": "Aves vivas",
         "unidade": "aves",
-        "entrada": 577880,
-        "saida": 9329530,
-        "interno": 9604011,
+        "entrada": 331309,
+        "saida": 7077470,
+        "interno": 9270004,
         "fluxos": {
           "entrada": {
-            "mes": 577880,
-            "ano": 6307720,
-            "doze": 7730597
+            "mes": 331309,
+            "ano": 6639029,
+            "doze": 7481829
           },
           "saida": {
-            "mes": 9329530,
-            "ano": 87165853,
-            "doze": 106291911
+            "mes": 7077470,
+            "ano": 94243323,
+            "doze": 104206993
           },
           "interno": {
-            "mes": 9604011,
-            "ano": 96031139,
-            "doze": 114414442
+            "mes": 9270004,
+            "ano": 105301143,
+            "doze": 115290354
           }
         }
       },
       {
         "especie": "Caprinos",
         "unidade": "cabeças",
-        "entrada": 43,
-        "saida": 29,
+        "entrada": 170,
+        "saida": 30,
         "interno": 0,
         "fluxos": {
           "entrada": {
-            "mes": 43,
-            "ano": 2140,
-            "doze": 2568
+            "mes": 170,
+            "ano": 2310,
+            "doze": 2335
           },
           "saida": {
-            "mes": 29,
-            "ano": 325,
-            "doze": 393
+            "mes": 30,
+            "ano": 355,
+            "doze": 391
           },
           "interno": {
             "mes": 0,
@@ -538,48 +538,48 @@
       {
         "especie": "Ovinos",
         "unidade": "cabeças",
-        "entrada": 26,
-        "saida": 26,
-        "interno": 59,
+        "entrada": 0,
+        "saida": 106,
+        "interno": 64,
         "fluxos": {
           "entrada": {
-            "mes": 26,
+            "mes": 0,
             "ano": 1383,
-            "doze": 1498
+            "doze": 1428
           },
           "saida": {
-            "mes": 26,
-            "ano": 358,
-            "doze": 494
+            "mes": 106,
+            "ano": 464,
+            "doze": 519
           },
           "interno": {
-            "mes": 59,
-            "ano": 528,
-            "doze": 537
+            "mes": 64,
+            "ano": 592,
+            "doze": 601
           }
         }
       },
       {
         "especie": "Peixes",
         "unidade": "peixes",
-        "entrada": 57500,
-        "saida": 43505,
-        "interno": 8372,
+        "entrada": 35700,
+        "saida": 35629,
+        "interno": 7940,
         "fluxos": {
           "entrada": {
-            "mes": 57500,
-            "ano": 3082200,
-            "doze": 3662050
+            "mes": 35700,
+            "ano": 3117900,
+            "doze": 3265900
           },
           "saida": {
-            "mes": 43505,
-            "ano": 972969,
-            "doze": 1260417
+            "mes": 35629,
+            "ano": 1008598,
+            "doze": 1180966
           },
           "interno": {
-            "mes": 8372,
-            "ano": 152738,
-            "doze": 217935
+            "mes": 7940,
+            "ano": 160678,
+            "doze": 219525
           }
         }
       }
