@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:39-03:00",
+  "atualizado_em": "2026-12-16T12:06-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -731,6 +731,27 @@
       "validade": "2026-12-17"
     },
     {
+      "titulo": "Pesquisas para piscicultura sustentável são apresentadas ao ministro da Pesca e Aquicultura",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
+    },
+    {
+      "titulo": "V Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/v-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
+    },
+    {
+      "titulo": "Equador busca conhecer a experiência brasileira na gestão de riscos climáticos na agricultura",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151496336/equador-busca-conhecer-a-experiencia-brasileira-na-gestao-de-riscos-climaticos-na-agricultura"
+    },
+    {
       "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
@@ -766,6 +787,34 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
+      "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/"
+    },
+    {
+      "titulo": "MDA anuncia agenda no RN com foco em acesso à terra e agricultura familiar",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/mda-anuncia-agenda-no-rn-com-foco-em-acesso-a-terra-e-agricultura-familiar/"
+    },
+    {
+      "titulo": "CNA reúne federações em encontro sobre inteligência artificial aplicada à comunicação",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/cna-reune-federacoes-em-encontro-sobre-inteligencia-artificial-aplicada-a-comunicacao/"
+    },
+    {
+      "titulo": "Lei sancionada passa a tributar LCA e CRA a partir de 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/lei-sancionada-passa-a-tributar-lca-e-cra-a-partir-de-2027/"
+    },
+    {
       "titulo": "Comissão da Câmara aprova novas regras para o preço mínimo do leite",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
@@ -773,32 +822,25 @@
       "link": "https://www.canalrural.com.br/politica/comissao-da-camara-aprova-novas-regras-para-o-preco-minimo-do-leite/"
     },
     {
-      "titulo": "Juros futuros sobem em ajuste leve na manhã desta quarta-feira",
-      "veiculo": "Canal Rural",
+      "titulo": "Região Sul responde por metade das vendas de café instantâneo",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-em-ajuste-leve-na-manha-desta-quarta-feira/"
+      "link": "https://www.agrolink.com.br/noticias/regiao-sul-responde-por-metade-das-vendas-de-cafe-instantaneo_522451.html"
     },
     {
-      "titulo": "Arroba do boi gordo recua em 17 das 28 regiões monitoradas pelo Cepea",
-      "veiculo": "Canal Rural",
+      "titulo": "Haverá mercado para 25 bilhões de litros de etanol de milho?",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-17-das-28-regioes-monitoradas-pelo-cepea/"
+      "link": "https://www.agrolink.com.br/noticias/havera-mercado-para-25-bilhoes-de-litros-de-etanol-de-milho-_522450.html"
     },
     {
-      "titulo": "Preço do arroz recua e atinge menor patamar desde setembro",
-      "veiculo": "Canal Rural",
+      "titulo": "Milho Catarina amplia renda de agricultores familiares",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/arroz/preco-do-arroz-recua-e-atinge-menor-patamar-desde-setembro/"
-    },
-    {
-      "titulo": "IPC-S acelera para 0,76% na segunda quadrissemana de dezembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/ipc-s-acelera-para-076-na-segunda-quadrissemana-de-dezembro/"
+      "link": "https://www.agrolink.com.br/noticias/milho-catarina--desenvolvido-pela-epagri--aumenta-renda-de-familias-agricultoras_522447.html"
     },
     {
       "titulo": "Novo adjuvante atua na camada de cera das folhas",
@@ -822,60 +864,18 @@
       "link": "https://www.agrolink.com.br/noticias/exportacoes-de-carne-suina-do-pr-crescem-em-novembro-mesmo-com-suspensao-das-filipinas_522443.html"
     },
     {
-      "titulo": "Brasil embarcou 4,4 milhões de sacas de café",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-cepea--exportacoes-recuam--mas-volume-e-o-terceiro-maior-para-novembro_522440.html"
-    },
-    {
-      "titulo": "Pecuária brasileira reduz em 37,4% metano por quilo de carne",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/pecuaria-brasileira-reduz-em-37-4--metano-por-quilo-de-carne_522438.html"
-    },
-    {
-      "titulo": "Escassez de trigo de qualidade pode sustentar preços",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/escassez-de-trigo-de-qualidade-pode-sustentar-precos_522436.html"
-    },
-    {
-      "titulo": "Equador busca conhecer a experiência brasileira na gestão de riscos climáticos na agricultura",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151496336/equador-busca-conhecer-a-experiencia-brasileira-na-gestao-de-riscos-climaticos-na-agricultura"
-    },
-    {
-      "titulo": "Escala 5×2 é uma vitória para o trabalhador e um desafio para o campo",
+      "titulo": "Juros futuros sobem em ajuste leve na manhã desta quarta-feira",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/escala-5x2-entra-em-vigor-com-uma-vitoria-para-o-trabalhador-e-um-desafio-para-o-campo/"
+      "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-em-ajuste-leve-na-manha-desta-quarta-feira/"
     },
     {
-      "titulo": "Após decisão do STF, escala 5×2 entra em vigor nesta quarta-feira; veja o que muda",
+      "titulo": "Arroba do boi gordo recua em 17 das 28 regiões monitoradas pelo Cepea",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/apos-decisao-do-stf-escala-5x2-entra-em-vigor-nesta-quarta-feira-veja-o-que-muda/"
-    },
-    {
-      "titulo": "Estrangeiros retiram R$ 12,7 bilhões do Ibovespa em dezembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/estrangeiros-retiram-r-127-bilhoes-do-ibovespa-em-dezembro/"
-    },
-    {
-      "titulo": "Avanço de frente fria deve causar temporais em duas regiões do país",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/avanco-de-frente-fria-deve-causar-temporais-em-duas-regioes-do-pais/"
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-recua-em-17-das-28-regioes-monitoradas-pelo-cepea/"
     },
     {
       "titulo": "Novembro registra alta nos custos de produção de suínos e frangos",
@@ -1060,6 +1060,27 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     },
     {
+      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
+    },
+    {
+      "titulo": "Painel discute impactos do El Niño para pecuária no Semiárido em 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151465574/painel-discute-impactos-do-el-nino-para-pecuaria-no-semiarido-em-2027"
+    },
+    {
+      "titulo": "Embrapa promove intercâmbio para inspirar oportunidades de produção e organização nos territórios indígenas de MS",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151464815/embrapa-promove-intercambio-para-inspirar-oportunidades-de-producao-e-organizacao-nos-territorios-indigenas-de-ms"
+    },
+    {
       "titulo": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-15",
@@ -1114,27 +1135,6 @@
       "data": "2026-12-15",
       "tema": "Internacional",
       "link": "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml"
-    },
-    {
-      "titulo": "Índia e EUA anunciam acordo comercial com meta de US$ 500 bilhões até 2030",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
-    },
-    {
-      "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
-    },
-    {
-      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
     }
   ],
   "cartoes": [
