@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T01:45-03:00",
+  "atualizado_em": "2026-12-16T04:10-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -712,6 +712,34 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/ro/calor-deve-levar-maximas-a-37-c-em-rondonia-na-terca-feira-22/"
     },
     {
+      "titulo": "Agrolink News conquista 2º lugar no Prêmio Sindilat de Jornalismo",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/agrolink-news-conquista-2--lugar-no-premio-sindilat-de-jornalismo_522433.html"
+    },
+    {
+      "titulo": "Grande safra não garante rentabilidade em 2027",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/grande-safra-nao-garante-rentabilidade-em-2027_522427.html"
+    },
+    {
+      "titulo": "O que cada fase da soja revela sobre a produtividade",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/o-que-cada-fase-da-soja-revela-sobre-a-produtividade_522426.html"
+    },
+    {
+      "titulo": "Qual é a hora certa de lançar um produto no agro?",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/qual-e-a-hora-certa-de-lancar-um-produto-no-agro-_522425.html"
+    },
+    {
       "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-16",
@@ -734,6 +762,48 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56709",
       "validade": "2026-12-16"
+    },
+    {
+      "titulo": "Premiações científicas reforçam trabalho conjunto entre pesquisadores e bolsistas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151470237/premiacoes-cientificas-reforcam-trabalho-conjunto-entre-pesquisadores-e-bolsistas"
+    },
+    {
+      "titulo": "Produção de soja em Rondônia continua crescendo e deve alcançar quase três milhões de sacas na safra 2026/2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467934/producao-de-soja-em-rondonia-continua-crescendo-e-deve-alcancar-quase-tres-milhoes-de-sacas-na-safra-20262027"
+    },
+    {
+      "titulo": "Embrapa Agroenergia celebra parcerias com a Petrobras e amplia agenda de inovação em energia renovável",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467722/embrapa-agroenergia-celebra-parcerias-com-a-petrobras-e-amplia-agenda-de-inovacao-em-energia-renovavel"
+    },
+    {
+      "titulo": "Embrapa Maranhão inicia articulação para pesquisa com café canéfora no sul do estado",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151467608/embrapa-maranhao-inicia-articulacao-para-pesquisa-com-cafe-canefora-no-sul-do-estado"
+    },
+    {
+      "titulo": "Demoday do Avança Café apresenta soluções inovadoras para a cafeicultura e premia startups",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151454096/demoday-do-avanca-cafe-apresenta-solucoes-inovadoras-para-a-cafeicultura-e-premia-startups"
+    },
+    {
+      "titulo": "Novembro registra alta nos custos de produção de suínos e frangos",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151453950/novembro-registra-alta-nos-custos-de-producao-de-suinos-e-frangos"
     },
     {
       "titulo": "Com R$ 96,6 milhões do Fundo Amazônia, Governo do Brasil fortalece produção sustentável na Amazônia Legal",
@@ -804,76 +874,6 @@
       "data": "2026-12-15",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/soja--analise-do-solo-ajuda-a-evitar-gastos-desnecessarios-com-fertilizantes_522416.html"
-    },
-    {
-      "titulo": "Café: como diferenciar a queda natural de frutos das perdas anormais",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe--como-diferenciar-a-queda-natural-de-frutos-das-perdas-anormais_522414.html"
-    },
-    {
-      "titulo": "Mato Grosso: área do milho deve crescer 1,72% na safra 2026/27",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/mato-grosso--area-do-milho-deve-crescer-1-72--na-safra-2026-27_522413.html"
-    },
-    {
-      "titulo": "AVISO DE PAUTA – 3º Levantamento da Safra de Grãos 2026/27",
-      "veiculo": "Conab",
-      "data": "2026-12-14",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-3o-levantamento-da-safra-de-graos-2026-27"
-    },
-    {
-      "titulo": "Mercado do boi gordo: em São Paulo, a semana começou com cotações estáveis",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-14",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61189/mercado-do-boi-gordo-em-sao-paulo-a-semana-comecou-com-cotacoes-estaveis.htm"
-    },
-    {
-      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-14",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
-    },
-    {
-      "titulo": "O mercado do boi gordo em São Paulo encerra a semana com cotações estáveis",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-14",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61183/o-mercado-do-boi-gordo-em-sao-paulo-encerra-a-semana-com-cotacoes-estaveis.htm"
-    },
-    {
-      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-14",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
-    },
-    {
-      "titulo": "Embrapa analisa quatro décadas de pesquisas sobre pesca no Brasil",
-      "veiculo": "Embrapa",
-      "data": "2026-12-14",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151421438/embrapa-analisa-quatro-decadas-de-pesquisas-sobre-pesca-no-brasil"
-    },
-    {
-      "titulo": "Artigo – Zarc Níveis de Manejo: ferramenta que valoriza a conservação do solo se prepara para chegar ao Cerrado",
-      "veiculo": "Embrapa",
-      "data": "2026-12-14",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151419697/artigo--zarc-niveis-de-manejo-ferramenta-que-valoriza-a-conservacao-do-solo-se-prepara-para-chegar-ao-cerrado"
-    },
-    {
-      "titulo": "Bioeconomia e inovação: especialistas debatem futuro produtivo de Sergipe",
-      "veiculo": "Embrapa",
-      "data": "2026-12-14",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151416238/bioeconomia-e-inovacao-especialistas-debatem-futuro-produtivo-de-sergipe"
     },
     {
       "titulo": "Preço do suíno vivo volta a cair e recua mais de 10% em algumas praças",
@@ -1016,6 +1016,27 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     },
     {
+      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
+    },
+    {
+      "titulo": "Painel discute impactos do El Niño para pecuária no Semiárido em 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151465574/painel-discute-impactos-do-el-nino-para-pecuaria-no-semiarido-em-2027"
+    },
+    {
+      "titulo": "Embrapa promove intercâmbio para inspirar oportunidades de produção e organização nos territórios indígenas de MS",
+      "veiculo": "Embrapa",
+      "data": "2026-12-15",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151464815/embrapa-promove-intercambio-para-inspirar-oportunidades-de-producao-e-organizacao-nos-territorios-indigenas-de-ms"
+    },
+    {
       "titulo": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-15",
@@ -1105,27 +1126,6 @@
       "data": "2026-12-15",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/15/novo-governo-israel-reconhece-violencia-colonos-cisjordania-ue-agradece.ghtml"
-    },
-    {
-      "titulo": "'Lista da vergonha', reuniões em mandarim e mais: empresa chinesa é alvo de ação de R$ 3 milhões por assédio moral",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-14",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/lista-da-vergonha-multinacional-alvo-acao-assedio.ghtml"
-    },
-    {
-      "titulo": "Diretrizes orientam proteção de florestas plantadas durante o El Niño",
-      "veiculo": "Embrapa",
-      "data": "2026-12-14",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151408349/diretrizes-orientam-protecao-de-florestas-plantadas-durante-o-el-nino"
-    },
-    {
-      "titulo": "Dólar sobe a R$ 5,77 com fortalecimento global da moeda americana",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-14",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/dolar-sobe-a-r-577-com-fortalecimento-global-da-moeda-americana/"
     }
   ],
   "cartoes": [
@@ -1551,10 +1551,10 @@
           "linhas": [
             [
               "Carcaça bovina (classe R3)",
-              566.24,
+              603.4,
               "€/100Kg",
               "30/11/2026",
-              -6.0
+              0.2
             ],
             [
               "Carcaça suína (classe E)",
@@ -1565,10 +1565,10 @@
             ],
             [
               "Frango inteiro",
-              247.97,
+              284.64,
               "national currency/100kg",
               "30/11/2026",
-              -14.3
+              16.8
             ],
             [
               "Leite cru ao produtor",
