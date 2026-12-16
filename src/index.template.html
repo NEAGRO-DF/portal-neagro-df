@@ -1177,8 +1177,8 @@ function renderFoco(){
   const grade=a=>a.length?`<div class="kpis">${a.join("")}</div>`:"";
   el.innerHTML=`<span class="eyebrow">Em foco hoje</span><h3 style="margin:4px 0 6px">${esc(cad)}</h3>
     <p class="sub" style="margin:0 0 14px">Preços e relações de troca de ${esc(mesExt(P&&P.mes))}, último mês aprovado pela equipe, indicadores econômicos do dia e as notícias mais recentes da cadeia. <a href="#feature">Ler o boletim em destaque</a> · <a href="#calculadora">Calcular a relação de troca</a></p>
-    <h4 style="margin:0 0 8px">Preços</h4>${grade(precos)}
-    <h4 style="margin:0 0 8px">${g.length?"Relações de troca e movimentação de animais":"Relações de troca"}</h4>${grade(rel.concat(pend,g))}
+    ${precos.length?`<h4 style="margin:0 0 8px">Preços</h4>${grade(precos)}`:""}
+    ${rel.length+pend.length+g.length?`<h4 style="margin:0 0 8px">${g.length?"Relações de troca e movimentação de animais":"Relações de troca"}</h4>${grade(rel.concat(pend,g))}`:""}
     <h4 style="margin:0 0 8px">Indicadores econômicos</h4>${grade(macro)}
     <h4 style="margin:0 0 8px">Notícias da ${esc(cad.toLowerCase())}</h4>
     <div class="news">${nt.length?nt.map(x=>`<div class="card nw"><span class="t">${esc(cad)}</span><a href="${esc(x.link)}">${esc(x.titulo)}</a><div class="m"><span>${esc(x.veiculo)}</span>${x.data?`<span>${fdate(x.data)}</span>`:""}</div></div>`).join(""):`<p style="color:var(--muted)">Sem notícias recentes desta cadeia nas fontes acompanhadas.</p>`}</div>`;
