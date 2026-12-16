@@ -260,14 +260,19 @@
     },
     {
       "id": "tilapia",
-      "nome": "Indicador de Preço da Tilápia no DF",
-      "periodicidade": "Em implantação",
-      "descricao": "Indicador de preços da tilápia inteira in natura nas propriedades rurais do Distrito Federal, mercado com cerca de 782 aquicultores e consumo per capita de pescado acima da média nacional.",
+      "nome": "Caderno Piscicultura (tilápia)",
+      "periodicidade": "Mensal a partir de jan/2027",
+      "descricao": "Preços da tilápia ao produtor, relações de troca com os ingredientes da ração, trânsito de peixes no Distrito Federal, preços por canal de comercialização no DF/RIDE e comércio exterior. O DF reúne cerca de 782 aquicultores e tem consumo per capita de pescado acima da média nacional. A edição especial saiu em dezembro de 2026; os boletins mensais começam em janeiro de 2027.",
       "cadeias": [
         "Piscicultura"
       ],
       "coordenacao": "Prof. Thiago Dias Trombeta",
-      "acervo": []
+      "acervo": [
+        {
+          "rotulo": "Edição especial (dez/2026)",
+          "link": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0266-boletim-especial-piscicultura-neagro-df-2026-12-16.pdf"
+        }
+      ]
     }
   ],
   "edicoes": [
