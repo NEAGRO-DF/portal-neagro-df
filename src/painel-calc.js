@@ -175,22 +175,30 @@
     };
   }
 
-  /* Movimentação de animais (GTA) no DF, a partir do quadro GTA_DF publicado no código do painel. */
-  var ESPECIES = [["bov", "Bovinos"], ["ave", "Aves vivas"], ["cap", "Caprinos"], ["ovi", "Ovinos"]];
-  function gta(G, suinos, mesSuinos) {
+  /* Movimentação de animais (GTA) no DF, a partir dos quadros GTA_DF e GTA_SUINO publicados no código do painel.
+     A GTA vem das planilhas oficiais do SIAGRO (SEAGRI-DF), processadas com as regras do NEAGRO-DF; por isso usa o
+     último mês fechado do quadro, sem depender do mês aprovado dos preços. Mês parcial não entra. */
+  var ESPECIES = [["sui", "Suínos", "cabeças"], ["bov", "Bovinos", "cabeças"], ["ave", "Aves vivas", "aves"],
+    ["cap", "Caprinos", "cabeças"], ["ovi", "Ovinos", "cabeças"], ["pei", "Peixes", "peixes"]];
+  function gta(G, S) {
     if (!G || !G.meses) return null;
-    var MES_APROVADO = "out/26";
     var i = G.meses.length - 1;
-    while (i >= 0 && (ordem(G.meses[i]) > ordem(MES_APROVADO) || G.meses[i] === G.parcial)) {
-      i -= 1;
-    }
+    while (i >= 0 && G.meses[i] === G.parcial) i -= 1;
     if (i < 0) return null;
+    var mes = G.meses[i], ano = mes.slice(-2);
+    var ini = i; while (ini > 0 && G.meses[ini - 1].slice(-2) === ano) ini -= 1;
+    var soma = function (arr, a, b) { var t = 0; for (var k = a; k <= b; k++) t += (arr && arr[k]) || 0; return t; };
     var linhas = ESPECIES.map(function (e) {
-      var s = G[e[0]]; if (!s || !s.entrada || !s.saida) return null;
-      return { especie: e[1], entrada: s.entrada.total[i] || 0, saida: s.saida.total[i] || 0, interno: s.interno ? (s.interno.total[i] || 0) : null };
+      var s = e[0] === "sui" ? S : G[e[0]];
+      if (!s || !s.entrada || !s.saida) return null;
+      var j = i;
+      if (e[0] === "sui") { j = S.meses ? S.meses.indexOf(mes) : -1; if (j < 0) return null; }
+      var j0 = e[0] === "sui" ? S.meses.indexOf(G.meses[ini]) : ini, j12 = Math.max(0, j - 11);
+      var fl = function (f) { var o = s[f]; return o ? { mes: o.total[j] || 0, ano: soma(o.total, j0, j), doze: soma(o.total, j12, j) } : null; };
+      return { especie: e[1], unidade: e[2], entrada: (s.entrada.total[j] || 0), saida: (s.saida.total[j] || 0),
+        interno: s.interno ? (s.interno.total[j] || 0) : null, fluxos: { entrada: fl("entrada"), saida: fl("saida"), interno: fl("interno") } };
     }).filter(Boolean);
-    if (suinos && mesSuinos === G.meses[i]) linhas.unshift({ especie: "Suínos", entrada: suinos.entrada, saida: suinos.saida, interno: null });
-    return { mes: G.meses[i], parcial: null, ate: null, linhas: linhas };
+    return { mes: mes, inicio_ano: G.meses[ini], inicio_12: G.meses[Math.max(0, i - 11)], ate: G.fim || null, parcial: null, linhas: linhas };
   }
 
   var api = { calcular: calcular, gta: gta, mesclar: mesclar, ordem: ordem, camposUsados: camposUsados };

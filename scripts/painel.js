@@ -67,6 +67,17 @@ async function quadroGTA() {
   return JSON.parse(html.slice(i + 15, fim));
 }
 
+/* Quadro de suínos (GTA_SUINO e GTA_SUINO_MESES), lido do código do painel. */
+async function quadroGTASuinos() {
+  const vm = require("vm"), html = await htmlPainel(), ctx = vm.createContext({});
+  for (const nome of ["GTA_SUINO_MESES", "GTA_SUINO"]) {
+    const t = quadros.literal(html, nome);
+    if (!t) return null;
+    vm.runInContext(`var ${nome} = (${t});`, ctx, { timeout: 2000 });
+  }
+  return Object.assign({ meses: ctx.GTA_SUINO_MESES }, ctx.GTA_SUINO);
+}
+
 async function main() {
   const anterior = fs.existsSync(SAIDA) ? JSON.parse(fs.readFileSync(SAIDA, "utf8")) : null;
   const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
@@ -86,7 +97,7 @@ async function main() {
     return;
   }
   try {
-    resultado.gta = calc.gta(await quadroGTA(), resultado.gta_suinos, resultado.mes);
+    resultado.gta = calc.gta(await quadroGTA(), await quadroGTASuinos().catch(() => null));
     if (resultado.gta) log(`GTA do DF: ${resultado.gta.mes}`);
   } catch (e) {
     log(`GTA não atualizado (${e.message})`);
