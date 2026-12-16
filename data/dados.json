@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T13:32-03:00",
+  "atualizado_em": "2026-12-16T16:56-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -731,6 +731,13 @@
       "validade": "2026-12-17"
     },
     {
+      "titulo": "Mercado do boi gordo abriu estável em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61197/mercado-do-boi-gordo-abriu-estavel-em-sao-paulo.htm"
+    },
+    {
       "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
@@ -752,18 +759,95 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61189/mercado-do-boi-gordo-em-sao-paulo-a-semana-comecou-com-cotacoes-estaveis.htm"
     },
     {
-      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
-    },
-    {
       "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
+      "titulo": "Fundo Amazônia aprova R$ 66 milhões para monitoramento florestal e análise do CAR",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/fundo-amazonia-aprova-r-66-milhoes-para-monitoramento-florestal-e-analise-do-car/"
+    },
+    {
+      "titulo": "Doda Miranda recebe elite do hipismo em torneio de R$ 275 mil em prêmios",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/doda-miranda-recebe-elite-do-hipismo-em-torneio-de-r-275-mil-em-premios/"
+    },
+    {
+      "titulo": "ANP aprova regras para certificação do combustível sustentável de aviação",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/anp-aprova-regras-para-certificacao-do-combustivel-sustentavel-de-aviacao/"
+    },
+    {
+      "titulo": "100 casos de ferrugem asiática em um único estado; saiba qual região lidera doença que mais ameaça a soja",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/100-casos-de-ferrugem-asiatica-em-um-unico-estado-saiba-qual-regiao-lidera-doenca-que-mais-ameaca-a-soja/"
+    },
+    {
+      "titulo": "Proposta que simplifica transporte de combustíveis no campo avança na Câmara",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/proposta-que-simplifica-transporte-de-combustiveis-no-campo-avanca-na-camara/"
+    },
+    {
+      "titulo": "Coletiva Sistema Faeg/Senar: custo altos e pouco crédito fecham 2026 no aperto e acendem alerta para 2027 no agro de Goiás",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/coletiva-sistema-faeg-senar--custo-altos-e-pouco-credito-fecham-2026-no-aperto-e-acendem-alerta-para-2027-no-agro-de-goias_522485.html"
+    },
+    {
+      "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/tilapia-do-vietna-aumenta-pressao-sobre-frigorificos_522486.html"
+    },
+    {
+      "titulo": "Negociação de derivativos de boi gordo sobe 14,55 na B3",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/negociacao-de-derivativos-de-boi-gordo-sobe-14-55-na-b3_522467.html"
+    },
+    {
+      "titulo": "Paraná e Mato Grosso do Sul concentram 80% dos registros da ferrugem da soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/ferrugem-da-soja--chuva-de-ate-96-mm-pode-atrasar-pulverizacoes-no-pr-e-no-ms_522458.html"
+    },
+    {
+      "titulo": "Região Sul responde por metade das vendas de café instantâneo",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/regiao-sul-responde-por-metade-das-vendas-de-cafe-instantaneo_522451.html"
+    },
+    {
+      "titulo": "Haverá mercado para 25 bilhões de litros de etanol de milho?",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/havera-mercado-para-25-bilhoes-de-litros-de-etanol-de-milho-_522450.html"
+    },
+    {
+      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
     },
     {
       "titulo": "ANP aprova estudos de quatro blocos exploratórios no Polígono do Pré-Sal",
@@ -794,88 +878,11 @@
       "link": "https://www.canalrural.com.br/economia/toffoli-mantem-cronograma-da-reforma-tributaria-do-consumo/"
     },
     {
-      "titulo": "BNDES e Meio Ambiente firmam acordo para projetos sustentáveis no entorno da BR-319",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/bndes-e-meio-ambiente-firmam-acordo-para-projetos-sustentaveis-no-entorno-da-br-319/"
-    },
-    {
-      "titulo": "Região Sul responde por metade das vendas de café instantâneo",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/regiao-sul-responde-por-metade-das-vendas-de-cafe-instantaneo_522451.html"
-    },
-    {
-      "titulo": "Haverá mercado para 25 bilhões de litros de etanol de milho?",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/havera-mercado-para-25-bilhoes-de-litros-de-etanol-de-milho-_522450.html"
-    },
-    {
-      "titulo": "Milho Catarina amplia renda de agricultores familiares",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-catarina--desenvolvido-pela-epagri--aumenta-renda-de-familias-agricultoras_522447.html"
-    },
-    {
-      "titulo": "Novo adjuvante atua na camada de cera das folhas",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/novo-adjuvante-atua-na-camada-de-cera-das-folhas_522445.html"
-    },
-    {
-      "titulo": "Início da escala 5×2: o que muda no agro?",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/inicio-da-escala-5-2--o-que-muda-no-agro-_522444.html"
-    },
-    {
       "titulo": "Pesquisas para piscicultura sustentável são apresentadas ao ministro da Pesca e Aquicultura",
       "veiculo": "Embrapa",
       "data": "2026-12-16",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
-    },
-    {
-      "titulo": "IV Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/iv-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
-    },
-    {
-      "titulo": "Equador busca conhecer a experiência brasileira na gestão de riscos climáticos na agricultura",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151496336/equador-busca-conhecer-a-experiencia-brasileira-na-gestao-de-riscos-climaticos-na-agricultura"
-    },
-    {
-      "titulo": "Projeto conserva 1 milhão de hectares em áreas privadas",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/projeto-conserva-1-milhao-de-hectares-em-areas-privadas/"
-    },
-    {
-      "titulo": "Calorão pode elevar temperaturas em até 5 °C acima da média em parte do país, aponta Inmet",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calorao-pode-elevar-temperaturas-em-ate-5-c-acima-da-media-em-parte-do-pais-aponta-inmet/"
-    },
-    {
-      "titulo": "V Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/v-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
     },
     {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
@@ -892,18 +899,39 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61193/exportacao-de-couro-cai-em-novembro.htm"
     },
     {
-      "titulo": "Carta Grãos e Agricultura - Balanço mundial ajustado valoriza o algodão brasileiro",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61192/carta-graos-e-agricultura-balanco-mundial-ajustado-valoriza-o-algodao-brasileiro.htm"
-    },
-    {
       "titulo": "Recorde na exportação de gado vivo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
+    },
+    {
+      "titulo": "Alexandre Guerra assume presidência do Sindilat/RS até 2029",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/alexandre-guerra-assume-presidencia-do-sindilat-rs-ate-2029/"
+    },
+    {
+      "titulo": "Mapa lança módulo digital para apoiar exportações do agro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/mapa-lanca-modulo-digital-para-apoiar-exportacoes-do-agro/"
+    },
+    {
+      "titulo": "Super El Niño pode reduzir produtividade de soja em Mato Grosso",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/super-el-nino-pode-reduzir-produtividade-de-soja-em-mato-grosso_522476.html"
+    },
+    {
+      "titulo": "Custos e importações podem limitar a valorização do leite em Mato Grosso",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/custos-e-importacoes-podem-limitar-a-valorizacao-do-leite-em-mato-grosso_522460.html"
     },
     {
       "titulo": "Valorização externa favorece exportações de algodão",
@@ -925,6 +953,13 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
+    },
+    {
+      "titulo": "Carta Grãos e Agricultura - Balanço mundial ajustado valoriza o algodão brasileiro",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61192/carta-graos-e-agricultura-balanco-mundial-ajustado-valoriza-o-algodao-brasileiro.htm"
     },
     {
       "titulo": "Exportações de café recuam, mas têm terceiro maior volume para novembro",
@@ -969,20 +1004,6 @@
       "link": "https://www.agrolink.com.br/noticias/soja-cai-em-chicago-e-na-b3_522423.html"
     },
     {
-      "titulo": "Milho fecha em queda em Chicago e na B3 nesta terça-feira",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/milho-fecha-em-queda-em-chicago-e-na-b3-nesta-terca-feira_522422.html"
-    },
-    {
-      "titulo": "Exportações do agronegócio somam US$ 1,35 trilhão em dez anos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/exportacoes-do-agronegocio-somam-us--1-35-trilhao-em-dez-anos_522412.html"
-    },
-    {
       "titulo": "Lula se encontra com Xi Jinping no G20 e reforça parceria comercial entre Brasil e China",
       "veiculo": "g1 Mundo",
       "data": "2026-12-15",
@@ -1002,20 +1023,6 @@
       "data": "2026-12-15",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml"
-    },
-    {
-      "titulo": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml"
-    },
-    {
-      "titulo": "Cooperação internacional levou a Embrapa Agroenergia a centros de excelência em pesquisa na Europa",
-      "veiculo": "Embrapa",
-      "data": "2026-12-15",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151468136/cooperacao-internacional-levou-a-embrapa-agroenergia-a-centros-de-excelencia-em-pesquisa-na-europa"
     }
   ],
   "cartoes": [
