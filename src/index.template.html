@@ -1006,7 +1006,7 @@ function renderBoletins(){
       <div class="tb">${"<i></i>".repeat(12)}</div>
     </div>
     <div class="feature-body">
-      <div><span class="tag">${edF&&edF!==B.edicoes[0]?"Boletim em destaque":"Edição mais recente"}</span></div>
+      <div><span class="tag">${ed.etiqueta||(edF&&edF!==B.edicoes[0]?"Boletim em destaque":"Edição mais recente")}</span></div>
       <h3>${esc(ed.titulo)}</h3>
       <div class="meta">${desig(ed)?`<span>${esc(desig(ed))}</span>`:""}<span>${esc(numTxt(ed,true))}</span><span>${fmes(ed.data)}</span><span>${esc(serie.periodicidade)}</span></div>
       <p>${esc(ed.resumo)}</p>
