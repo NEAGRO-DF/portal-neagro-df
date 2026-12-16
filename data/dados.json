@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T12:22-03:00",
+  "atualizado_em": "2026-12-16T13:02-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -738,11 +738,11 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
     },
     {
-      "titulo": "V Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
+      "titulo": "IV Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
       "veiculo": "Embrapa",
       "data": "2026-12-16",
       "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/v-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/iv-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
     },
     {
       "titulo": "Equador busca conhecer a experiência brasileira na gestão de riscos climáticos na agricultura",
@@ -750,41 +750,6 @@
       "data": "2026-12-16",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151496336/equador-busca-conhecer-a-experiencia-brasileira-na-gestao-de-riscos-climaticos-na-agricultura"
-    },
-    {
-      "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61195/fique-sabendo-raio-de-abastecimento-com-reposicao-em-confinamento-de-bovinos.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: queda na cotação em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61194/mercado-do-boi-gordo-queda-na-cotacao-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: em São Paulo, a semana começou com cotações estáveis",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61189/mercado-do-boi-gordo-em-sao-paulo-a-semana-comecou-com-cotacoes-estaveis.htm"
-    },
-    {
-      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
-    },
-    {
-      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
       "titulo": "JBS abre 150 vagas de emprego em Amparo (SP) e busca profissionais em 10 cidades da região",
@@ -857,6 +822,48 @@
       "link": "https://www.agrolink.com.br/noticias/inicio-da-escala-5-2--o-que-muda-no-agro-_522444.html"
     },
     {
+      "titulo": "V Workshop da Rede Ater Leite avalia resultados e define planejamento para 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502726/v-workshop-da-rede-ater-leite-avalia-resultados-e-define-planejamento-para-2027"
+    },
+    {
+      "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61195/fique-sabendo-raio-de-abastecimento-com-reposicao-em-confinamento-de-bovinos.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: queda na cotação em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61194/mercado-do-boi-gordo-queda-na-cotacao-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo: em São Paulo, a semana começou com cotações estáveis",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61189/mercado-do-boi-gordo-em-sao-paulo-a-semana-comecou-com-cotacoes-estaveis.htm"
+    },
+    {
+      "titulo": "Alta para o boi gordo na região Oeste da Bahia",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61186/alta-para-o-boi-gordo-na-regiao-oeste-da-bahia.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-16",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
       "titulo": "MDA anuncia agenda no RN com foco em acesso à terra e agricultura familiar",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
@@ -871,11 +878,25 @@
       "link": "https://www.canalrural.com.br/diversos/cna-reune-federacoes-em-encontro-sobre-inteligencia-artificial-aplicada-a-comunicacao/"
     },
     {
-      "titulo": "Lei sancionada passa a tributar LCA e CRA a partir de 2027",
-      "veiculo": "Canal Rural",
+      "titulo": "Valorização externa favorece exportações de algodão",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/lei-sancionada-passa-a-tributar-lca-e-cra-a-partir-de-2027/"
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/algodao-cepea--paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022_522439.html"
+    },
+    {
+      "titulo": "Dólar forte e estoques de óleo pressionam a soja",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/dolar-forte-e-estoques-de-oleo-pressionam-a-soja_522437.html"
+    },
+    {
+      "titulo": "EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
     },
     {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
@@ -904,27 +925,6 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
-    },
-    {
-      "titulo": "Valorização externa favorece exportações de algodão",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/algodao-cepea--paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022_522439.html"
-    },
-    {
-      "titulo": "Dólar forte e estoques de óleo pressionam a soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/dolar-forte-e-estoques-de-oleo-pressionam-a-soja_522437.html"
-    },
-    {
-      "titulo": "EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
     },
     {
       "titulo": "Exportações de café recuam, mas têm terceiro maior volume para novembro",
