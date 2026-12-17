@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T19:22-03:00",
+  "atualizado_em": "2026-12-16T22:48-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -731,41 +731,6 @@
       "validade": "2026-12-17"
     },
     {
-      "titulo": "Curso sobre sistemas agroflorestais na Amazônia é reformulado e inaugura trilha de aprendizagem",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151504726/curso-sobre-sistemas-agroflorestais-na-amazonia-e-reformulado-e-inaugura-trilha-de-aprendizagem"
-    },
-    {
-      "titulo": "Identificação botânica, coleta e herborização reúnem instituições em Rio Branco",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151515806/identificacao-botanica-coleta-e-herborizacao-reunem-instituicoes-em-rio-branco"
-    },
-    {
-      "titulo": "Embrapa lamenta o falecimento do cacique Raoni",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151511990/embrapa-lamenta-o-falecimento-do-cacique-raoni"
-    },
-    {
-      "titulo": "Bolivia inicia actividades del Proyecto Raíces Agroecológicas (GP-SAEP) con talleres técnicos en La Paz y Beni que fortalecen la agricultura familiar y los saberes indígenas",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151510554/bolivia-inicia-actividades-del-proyecto-raices-agroecologicas-gp-saep-con-talleres-tecnicos-en-la-paz-y-beni-que-fortalecen-la-agricultura-familiar-y-los-saberes-indigenas"
-    },
-    {
-      "titulo": "Bolívia inicia atividades do Projeto Raízes Agroecológicas (GP-SAEP) com oficinas técnicas em La Paz e Beni que fortalecem a agricultura familiar e os saberes indígenas",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151510538/bolivia-inicia-atividades-do-projeto-raizes-agroecologicas-gp-saep-com-oficinas-tecnicas-em-la-paz-e-beni-que-fortalecem-a-agricultura-familiar-e-os-saberes-indigenas"
-    },
-    {
       "titulo": "Conab leva agenda de abastecimento à 5ª Fenafes e 4ª Fepafes em Natal",
       "veiculo": "Conab",
       "data": "2026-12-16",
@@ -808,39 +773,46 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
-      "titulo": "Soja tem negócios limitados e preços mistos no Brasil; veja as cotações por região",
+      "titulo": "Alimentos têm menor nível de resíduos de defensivos em 12 anos",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-tem-negocios-limitados-e-precos-mistos-no-brasil-veja-as-cotacoes-por-regiao/"
+      "link": "https://www.canalrural.com.br/agricultura/alimentos-tem-menor-nivel-de-residuos-de-defensivos-em-12-anos/"
     },
     {
-      "titulo": "Ventos intensos e chuva de até 100 mm devem atingir 3 estados do Sudeste",
+      "titulo": "Carga química derramada no Rio Doce pode deixar produtores capixabas sem água",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ventos-intensos-e-chuva-de-ate-100-mm-devem-atingir-3-estados-do-sudeste/"
+      "link": "https://www.canalrural.com.br/espirito-santo/carga-quimica-derramada-no-rio-doce-pode-deixar-produtores-capixabas-sem-agua/"
     },
     {
-      "titulo": "Parceria entre MDA, Anater e GIZ destina R$ 10,6 milhões à regularização fundiária",
+      "titulo": "Senado aprova projeto sobre circulação de máquinas agrícolas em rodovias",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/parceria-entre-mda-anater-e-giz-destina-r-106-milhoes-a-regularizacao-fundiaria/"
+      "link": "https://www.canalrural.com.br/politica/senado-aprova-projeto-sobre-circulacao-de-maquinas-agricolas-em-rodovias/"
     },
     {
-      "titulo": "‘Debaixo d’água’: lavouras de soja em MS registram perdas de até 80%; excesso de chuvas encharca áreas e compromete rodovias",
+      "titulo": "Preços da arroba do boi gordo hoje: veja como o mercado pecuário se comportou",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/debaixo-dagua-lavouras-de-soja-em-ms-registram-perdas-de-ate-80-excesso-de-chuvas-encharca-areas-e-compromete-rodovias/"
+      "link": "https://www.canalrural.com.br/pecuaria/precos-da-arroba-do-boi-gordo-hoje-veja-como-o-mercado-pecuario-se-comportou/"
     },
     {
-      "titulo": "Mapa nomeia 52 servidores para reforçar a Defesa Agropecuária",
+      "titulo": "Lorival Nogueira Luz Jr. assume comando da Raízen",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mapa-nomeia-52-servidores-para-reforcar-a-defesa-agropecuaria/"
+      "link": "https://www.canalrural.com.br/economia/lorival-nogueira-luz-jr-assume-comando-da-raizen/"
+    },
+    {
+      "titulo": "Café arábica recupera perdas em Nova York e robusta sobe em Londres",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-arabica-recupera-perdas-em-nova-york-e-robusta-sobe-em-londres_522503.html"
     },
     {
       "titulo": "Fenologia da soja orienta o manejo do plantio à colheita",
@@ -857,6 +829,13 @@
       "link": "https://www.agrolink.com.br/noticias/producao-de-algodao-em-caroco-deve-cair-1-48--em-2026-27_522492.html"
     },
     {
+      "titulo": "Mulheres ampliam protagonismo na pecuária sustentável do Pará",
+      "veiculo": "Agrolink",
+      "data": "2026-12-16",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/mulheres-ampliam-protagonismo-na-pecuaria-sustentavel-do-para_522487.html"
+    },
+    {
       "titulo": "Coletiva Sistema Faeg/Senar: custo altos e pouco crédito fecham 2026 no aperto e acendem alerta para 2027 no agro de Goiás",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -871,11 +850,32 @@
       "link": "https://www.agrolink.com.br/noticias/tilapia-do-vietna-aumenta-pressao-sobre-frigorificos_522486.html"
     },
     {
-      "titulo": "Negociação de derivativos de boi gordo sobe 14,55 na B3",
-      "veiculo": "Agrolink",
+      "titulo": "Curso sobre sistemas agroflorestais na Amazônia é reformulado e inaugura trilha de aprendizagem",
+      "veiculo": "Embrapa",
       "data": "2026-12-16",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/negociacao-de-derivativos-de-boi-gordo-sobe-14-55-na-b3_522467.html"
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151504726/curso-sobre-sistemas-agroflorestais-na-amazonia-e-reformulado-e-inaugura-trilha-de-aprendizagem"
+    },
+    {
+      "titulo": "Identificação botânica, coleta e herborização reúnem instituições em Rio Branco",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151515806/identificacao-botanica-coleta-e-herborizacao-reunem-instituicoes-em-rio-branco"
+    },
+    {
+      "titulo": "Embrapa lamenta o falecimento do cacique Raoni",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151511990/embrapa-lamenta-o-falecimento-do-cacique-raoni"
+    },
+    {
+      "titulo": "Bolivia inicia actividades del Proyecto Raíces Agroecológicas (GP-SAEP) con talleres técnicos en La Paz y Beni que fortalecen la agricultura familiar y los saberes indígenas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151510554/bolivia-inicia-actividades-del-proyecto-raices-agroecologicas-gp-saep-con-talleres-tecnicos-en-la-paz-y-beni-que-fortalecen-la-agricultura-familiar-y-los-saberes-indigenas"
     },
     {
       "titulo": "Pesquisas para piscicultura sustentável são apresentadas ao ministro da Pesca e Aquicultura",
@@ -885,18 +885,18 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
     },
     {
-      "titulo": "Pré-lançamento do Projeto Raízes (GP-SAEP) no IV Congresso Argentino de Agroecologia destaca caminhos para a conservação de sementes crioulas e nativas e seu papel na transição para sistemas alimentares sustentáveis",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
+      "titulo": "El Niño deve manter chuva acima da média no Rio Grande do Sul até o início de 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
       "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509447/pre-lancamento-do-projeto-raizes-gp-saep-no-iv-congresso-argentino-de-agroecologia-destaca-caminhos-para-a-conservacao-de-sementes-crioulas-e-nativas-e-seu-papel-na-transicao-para-sistemas-alimentares-sustentaveis"
+      "link": "https://www.canalrural.com.br/agricultura/el-nino-deve-manter-chuva-acima-da-media-no-rio-grande-do-sul-ate-o-inicio-de-2027/"
     },
     {
-      "titulo": "Prelanzamiento del Proyecto Raíces (GP-SAEP) en el IV Congreso Argentino de Agroecología destaca los caminos para la conservación de semillas criollas y nativas y su papel en la transisión hacía sistemas alimentarios sostenibles",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
+      "titulo": "Colômbia conclui negociação de acordo comercial com os Estados Unidos",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
       "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509470/prelanzamiento-del-proyecto-raices-gp-saep-en-el-iv-congreso-argentino-de-agroecologia-destaca-los-caminos-para-la-conservacion-de-semillas-criollas-y-nativas-y-su-papel-en-la-transision-hacia-sistemas-alimentarios-sostenibles"
+      "link": "https://www.canalrural.com.br/economia/colombia-conclui-negociacao-de-acordo-comercial-com-os-estados-unidos/"
     },
     {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
@@ -920,25 +920,25 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
     },
     {
-      "titulo": "Dólar fecha a R$ 5,7774 com fortalecimento global da moeda americana",
+      "titulo": "EUDR: Aprosoja Brasil e Abiove realizam live sobre impactos da regra europeia na cadeia da soja",
       "veiculo": "Canal Rural",
       "data": "2026-12-16",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-57774-com-fortalecimento-global-da-moeda-americana/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/eudr-aprosoja-brasil-e-abiove-realizam-live-sobre-impactos-da-regra-europeia-na-cadeia-da-soja/"
     },
     {
-      "titulo": "Ibovespa fecha em alta de 0,7% e dólar comercial termina a R$ 5,7774",
-      "veiculo": "Canal Rural",
+      "titulo": "Soja perde força em Chicago e fecha com oscilações moderadas",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
+      "link": "https://www.agrolink.com.br/noticias/soja-perde-forca-em-chicago-e-fecha-com-oscilacoes-moderadas_522505.html"
     },
     {
-      "titulo": "Aneel aprova tarifa provisória de Itaipu em US$ 12,76 por kW-mês para 2027",
-      "veiculo": "Canal Rural",
+      "titulo": "Milho amplia perdas na B3 e em Chicago nesta quarta-feira",
+      "veiculo": "Agrolink",
       "data": "2026-12-16",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/aneel-aprova-tarifa-provisoria-de-itaipu-em-us-1276-por-kw-mes-para-2027/"
+      "link": "https://www.agrolink.com.br/noticias/milho-amplia-perdas-na-b3-e-em-chicago-nesta-quarta-feira_522504.html"
     },
     {
       "titulo": "El Niño muito forte deve marcar a safra de verão 2026/27",
@@ -962,6 +962,55 @@
       "link": "https://www.agrolink.com.br/noticias/super-el-nino-pode-reduzir-produtividade-de-soja-em-mato-grosso_522476.html"
     },
     {
+      "titulo": "Imposto de 12% sobre exportação de petróleo é estendido por 60 dias",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/imposto-de-12-sobre-exportacao-de-petroleo-e-estendido-por-60-dias"
+    },
+    {
+      "titulo": "EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
+    },
+    {
+      "titulo": "Pré-lançamento do Projeto Raízes (GP-SAEP) no IV Congresso Argentino de Agroecologia destaca caminhos para a conservação de sementes crioulas e nativas e seu papel na transição para sistemas alimentares sustentáveis",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509447/pre-lancamento-do-projeto-raizes-gp-saep-no-iv-congresso-argentino-de-agroecologia-destaca-caminhos-para-a-conservacao-de-sementes-crioulas-e-nativas-e-seu-papel-na-transicao-para-sistemas-alimentares-sustentaveis"
+    },
+    {
+      "titulo": "Prelanzamiento del Proyecto Raíces (GP-SAEP) en el IV Congreso Argentino de Agroecología destaca los caminos para la conservación de semillas criollas y nativas y su papel en la transisión hacía sistemas alimentarios sostenibles",
+      "veiculo": "Embrapa",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509470/prelanzamiento-del-proyecto-raices-gp-saep-en-el-iv-congreso-argentino-de-agroecologia-destaca-los-caminos-para-la-conservacion-de-semillas-criollas-y-nativas-y-su-papel-en-la-transision-hacia-sistemas-alimentarios-sostenibles"
+    },
+    {
+      "titulo": "Dólar fecha a R$ 5,7774 com fortalecimento global da moeda americana",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-57774-com-fortalecimento-global-da-moeda-americana/"
+    },
+    {
+      "titulo": "Ibovespa fecha em alta de 0,7% e dólar comercial termina a R$ 5,7774",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"
+    },
+    {
+      "titulo": "Aneel aprova tarifa provisória de Itaipu em US$ 12,76 por kW-mês para 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-16",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/aneel-aprova-tarifa-provisoria-de-itaipu-em-us-1276-por-kw-mes-para-2027/"
+    },
+    {
       "titulo": "Custos e importações podem limitar a valorização do leite em Mato Grosso",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -974,55 +1023,6 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/algodao-cepea--paridade-de-exportacao-atinge-maior-patamar-desde-setembro-de-2022_522439.html"
-    },
-    {
-      "titulo": "EUA não veem acordo entre Brasil, Canadá e México como ameaça comercial, diz negociador de Trump",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/16/eua-nao-veem-acordo-entre-brasil-canada-e-mexico-como-ameaca-comercial-diz-negociador-de-trump.ghtml"
-    },
-    {
-      "titulo": "Alexandre Guerra assume presidência do Sindilat/RS até 2029",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/alexandre-guerra-assume-presidencia-do-sindilat-rs-ate-2029/"
-    },
-    {
-      "titulo": "Mapa lança módulo digital para apoiar exportações do agro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/mapa-lanca-modulo-digital-para-apoiar-exportacoes-do-agro/"
-    },
-    {
-      "titulo": "Dólar forte e estoques de óleo pressionam a soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/dolar-forte-e-estoques-de-oleo-pressionam-a-soja_522437.html"
-    },
-    {
-      "titulo": "Carta Grãos e Agricultura - Balanço mundial ajustado valoriza o algodão brasileiro",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61192/carta-graos-e-agricultura-balanco-mundial-ajustado-valoriza-o-algodao-brasileiro.htm"
-    },
-    {
-      "titulo": "Exportações de café recuam, mas têm terceiro maior volume para novembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/cafe/exportacoes-de-cafe-recuam-mas-tem-terceiro-maior-volume-para-novembro/"
-    },
-    {
-      "titulo": "Tarifas norte-americanas: o Brasil produzirá menos açúcar e mais etanol?",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61149/tarifas-norte-americanas-o-brasil-produzira-menos-acucar-e-mais-etanol.htm"
     }
   ],
   "cartoes": [
