@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17T13:32-03:00",
+  "atualizado_em": "2026-12-17T16:19-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -731,11 +731,81 @@
       "validade": "2026-12-18"
     },
     {
+      "titulo": "Livro celebra os 50 anos da Embrapa no Piauí",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151559657/livro-celebra-os-50-anos-da-embrapa-no-piaui"
+    },
+    {
+      "titulo": "Dias de campo do projeto Rio Doce Semear Digital reúnem mais de 400 participantes em MG e no ES",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151554850/dias-de-campo-do-projeto-rio-doce-semear-digital-reunem-mais-de-400-participantes-em-mg-e-no-es"
+    },
+    {
+      "titulo": "Embaixador do Canadá conhece tecnologias para a agricultura no Cerrado",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151551992/embaixador-do-canada-conhece-tecnologias-para-a-agricultura-no-cerrado"
+    },
+    {
+      "titulo": "Prosa Rural - Imagens aéreas para redesenho de agroecossistemas",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151497801/prosa-rural---imagens-aereas-para-redesenho-de-agroecossistemas"
+    },
+    {
+      "titulo": "Estudo aponta diferenças regionais nas emissões associadas à formação de pastagens no Brasil",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151544853/estudo-aponta-diferencas-regionais-nas-emissoes-associadas-a-formacao-de-pastagens-no-brasil"
+    },
+    {
+      "titulo": "AVISO DE PAUTA – 12º Boletim Prohort",
+      "veiculo": "Conab",
+      "data": "2026-12-17",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-12o-boletim-prohort-1"
+    },
+    {
       "titulo": "Carta Insumos - Glifosato permanece no mercado brasileiro",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-17",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61198/carta-insumos-glifosato-permanece-no-mercado-brasileiro.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-17",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
+      "titulo": "Justiça homologa plano de recuperação extrajudicial da Belagrícola",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/justica-homologa-plano-de-recuperacao-extrajudicial-da-belagricola/"
+    },
+    {
+      "titulo": "Agrária prevê investir R$ 1,7 bilhão em complexo de frango no Paraná",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/agraria-preve-investir-r-17-bilhao-em-complexo-de-frango-no-parana/"
+    },
+    {
+      "titulo": "FPA defende manutenção de texto do PLP 342/2026 na Câmara",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/fpa-defende-manutencao-de-texto-do-plp-342-2026-na-camara/"
     },
     {
       "titulo": "Galípolo diz que BC avalia política fiscal pelo impacto na inflação",
@@ -752,6 +822,48 @@
       "link": "https://www.canalrural.com.br/agricultura/seapi-participa-de-capacitacao-sobre-emergencia-fitossanitaria-no-para/"
     },
     {
+      "titulo": "Cambuci, uvaia e grumixama: ciência tenta levar frutas nativas da Mata Atlântica para a mesa dos brasileiros",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-17",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/17/cambuci-uvaia-e-grumixama-ciencia-tenta-levar-frutas-nativas-da-mata-atlantica-para-a-mesa-dos-brasileiros.ghtml"
+    },
+    {
+      "titulo": "Custo do milho 2ª safra sobe mais de 4% em três regiões",
+      "veiculo": "Agrolink",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/custo-do-milho-2--safra-sobe-mais-de-4--em-tres-regioes_522544.html"
+    },
+    {
+      "titulo": "Agro mineiro tem VBP de R$ 186,98 bilhões",
+      "veiculo": "Agrolink",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/agro-mineiro-alcanca-r--186-9-bi-em-producao_522542.html"
+    },
+    {
+      "titulo": "Café brasileiro busca espaço em mercado em expansão em Bangladesh",
+      "veiculo": "Agrolink",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-brasileiro-busca-espaco-em-mercado-em-expansao-em-bangladesh_522543.html"
+    },
+    {
+      "titulo": "Preços dos bovinos avançam no Paraná e carne fica mais cara",
+      "veiculo": "Agrolink",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/precos-dos-bovinos-avancam-no-parana-e-carne-fica-mais-cara_522537.html"
+    },
+    {
+      "titulo": "Aplicação localizada de defensivos em formação de pomares de citros gera economia de 40% em uma safra",
+      "veiculo": "Agrolink",
+      "data": "2026-12-17",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/aplicacao-localizada-de-defensivos-em-formacao-de-pomares-de-citros-gera-economia-de-40--em-uma-safra_522536.html"
+    },
+    {
       "titulo": "Durigan projeta déficit primário de 0,4% do PIB em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-17",
@@ -766,123 +878,6 @@
       "link": "https://www.canalrural.com.br/economia/producao-de-biodiesel-cresce-em-2026-mas-margens-das-usinas-seguem-pressionadas/"
     },
     {
-      "titulo": "Programa destina R$ 205,2 milhões a quatro aeroportos no Norte e Centro-Oeste",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/programa-destina-r-2052-milhoes-a-quatro-aeroportos-no-norte-e-centro-oeste/"
-    },
-    {
-      "titulo": "Cambuci, uvaia e grumixama: ciência tenta levar frutas nativas da Mata Atlântica para a mesa dos brasileiros",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-17",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/17/cambuci-uvaia-e-grumixama-ciencia-tenta-levar-frutas-nativas-da-mata-atlantica-para-a-mesa-dos-brasileiros.ghtml"
-    },
-    {
-      "titulo": "Agro pode recuperar margens em 2027",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/agro-pode-recuperar-rentabilidade-em-2027--mas-custos-limitam-margens_522523.html"
-    },
-    {
-      "titulo": "Manejo integrado de doenças no milho exige planejamento",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/manejo-integrado-de-doencas-no-milho-exige-planejamento-e-decisoes-estrategicas_522522.html"
-    },
-    {
-      "titulo": "Sistema da Epagri reduz custo do leite em 43%",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/sistema-de-producao-de-leite-da-epagri-reduz-em-43--o-custo-por-litro_522519.html"
-    },
-    {
-      "titulo": "BOI: Abates recuam no terceiro trimestre",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/boi-cepea--abates-recuam-no-terceiro-trimestre_522513.html"
-    },
-    {
-      "titulo": "SUÍNOS: Oferta elevada pressiona cotações, apesar da demanda de fim de ano",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/suinos-cepea--oferta-elevada-pressiona-cotacoes--apesar-da-demanda-de-fim-de-ano_522512.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-17",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56730",
-      "validade": "2026-12-17"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-17",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56729",
-      "validade": "2026-12-17"
-    },
-    {
-      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-17",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56719",
-      "validade": "2026-12-17"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-17",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56718",
-      "validade": "2026-12-17"
-    },
-    {
-      "titulo": "Chuvas Intensas: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-17",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56710",
-      "validade": "2026-12-17"
-    },
-    {
-      "titulo": "Conab leva agenda de abastecimento à 5ª Fenafes e 4ª Fepafes em Natal",
-      "veiculo": "Conab",
-      "data": "2026-12-16",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-leva-agenda-de-abastecimento-a-5a-fenafes-e-4a-fepafes-em-natal"
-    },
-    {
-      "titulo": "Mercado do boi gordo abriu estável em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61197/mercado-do-boi-gordo-abriu-estavel-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Fique Sabendo - Raio de abastecimento com reposição em confinamento de bovinos",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61195/fique-sabendo-raio-de-abastecimento-com-reposicao-em-confinamento-de-bovinos.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo: queda na cotação em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-16",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61194/mercado-do-boi-gordo-queda-na-cotacao-em-sao-paulo.htm"
-    },
-    {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -895,6 +890,34 @@
       "data": "2026-12-16",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
+    },
+    {
+      "titulo": "Nova versão do Agrotermos amplia acesso global ao conhecimento sobre agricultura tropical",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151559403/nova-versao-do-agrotermos-amplia-acesso-global-ao-conhecimento-sobre-agricultura-tropical"
+    },
+    {
+      "titulo": "Mercado do boi gordo: cai a cotação do “boi China” em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-17",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61200/mercado-do-boi-gordo-cai-a-cotacao-do-boi-china-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Vendas semanais de soja dos EUA somam 1,04 milhão de toneladas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/vendas-semanais-de-soja-dos-eua-somam-104-milhao-de-toneladas/"
+    },
+    {
+      "titulo": "Picchetti cita câmbio e La Niña como riscos ainda não materializados para o Copom",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-17",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/picchetti-cita-cambio-e-la-nina-como-riscos-ainda-nao-materializados-para-o-copom/"
     },
     {
       "titulo": "Avanço dos EUA faz Conab cortar previsão de exportação de soja para 2027",
@@ -1007,34 +1030,6 @@
       "data": "2026-12-16",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/exportacoes-do-agronegocio-paulista-caem-9-9--em-novembro_522498.html"
-    },
-    {
-      "titulo": "Super El Niño pode reduzir produtividade de soja em Mato Grosso",
-      "veiculo": "Agrolink",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/super-el-nino-pode-reduzir-produtividade-de-soja-em-mato-grosso_522476.html"
-    },
-    {
-      "titulo": "Pré-lançamento do Projeto Raízes (GP-SAEP) no IV Congresso Argentino de Agroecologia destaca caminhos para a conservação de sementes crioulas e nativas e seu papel na transição para sistemas alimentares sustentáveis",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509447/pre-lancamento-do-projeto-raizes-gp-saep-no-iv-congresso-argentino-de-agroecologia-destaca-caminhos-para-a-conservacao-de-sementes-crioulas-e-nativas-e-seu-papel-na-transicao-para-sistemas-alimentares-sustentaveis"
-    },
-    {
-      "titulo": "Prelanzamiento del Proyecto Raíces (GP-SAEP) en el IV Congreso Argentino de Agroecología destaca los caminos para la conservación de semillas criollas y nativas y su papel en la transisión hacía sistemas alimentarios sostenibles",
-      "veiculo": "Embrapa",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151509470/prelanzamiento-del-proyecto-raices-gp-saep-en-el-iv-congreso-argentino-de-agroecologia-destaca-los-caminos-para-la-conservacion-de-semillas-criollas-y-nativas-y-su-papel-en-la-transision-hacia-sistemas-alimentarios-sostenibles"
-    },
-    {
-      "titulo": "Dólar fecha a R$ 5,7774 com fortalecimento global da moeda americana",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-16",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-57774-com-fortalecimento-global-da-moeda-americana/"
     }
   ],
   "cartoes": [
@@ -1459,11 +1454,25 @@
           ],
           "linhas": [
             [
+              "Carcaça bovina (classe R3)",
+              642.49,
+              "€/100Kg",
+              "07/12/2026",
+              3.7
+            ],
+            [
               "Carcaça suína (classe E)",
               138.83,
               "100 KG",
               "07/12/2026",
               -15.2
+            ],
+            [
+              "Frango inteiro",
+              249.64,
+              "national currency/100kg",
+              "07/12/2026",
+              2.5
             ],
             [
               "Leite cru ao produtor",
@@ -1473,7 +1482,7 @@
               -22.9
             ]
           ],
-          "nota": "Sem dados recentes para: Carcaça bovina (classe R3), Frango inteiro.",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
