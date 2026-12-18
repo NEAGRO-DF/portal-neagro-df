@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:08-03:00",
+  "atualizado_em": "2026-12-18T11:17-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -1471,16 +1471,9 @@
               "national currency/100kg",
               "07/12/2026",
               -4.2
-            ],
-            [
-              "Leite cru ao produtor",
-              46.05,
-              "100KG",
-              "01/10/2026",
-              -22.9
             ]
           ],
-          "nota": "",
+          "nota": "Sem dados recentes para: Leite cru ao produtor.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
