@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:05-03:00",
+  "atualizado_em": "2026-12-18T11:08-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -734,6 +734,41 @@
       "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/precos-das-frutas-mantem-estabilidade-enquanto-hortalicas-alternam-altas-e-quedas-em-novembro-no-atacado-aponta-conab"
     },
     {
+      "titulo": "Quais os desafios esperados para a pecuária em 2027?",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61202/quais-os-desafios-esperados-para-a-pecuaria-em-2027.htm"
+    },
+    {
+      "titulo": "Fique Sabendo - Cotações de bovinos cruzados destinados à reposição em Santa Catarina",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61201/fique-sabendo-cotacoes-de-bovinos-cruzados-destinados-a-reposicao-em-santa-catarina.htm"
+    },
+    {
+      "titulo": "Carta Insumos - Glifosato permanece no mercado brasileiro",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61198/carta-insumos-glifosato-permanece-no-mercado-brasileiro.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo abriu estável em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61197/mercado-do-boi-gordo-abriu-estavel-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Rastreabilidade do lote ao indivíduo: novas regras para 2033",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
+    },
+    {
       "titulo": "PARA registra menor taxa de potencial risco agudo em alimentos monitorados em 2025",
       "veiculo": "Canal Rural",
       "data": "2026-12-18",
@@ -841,46 +876,6 @@
       "link": "https://www.canalrural.com.br/agricultura/novas-regras-para-renegociacao-de-dividas-de-produtores-e-cooperativas-sao-aprovadas-pelo-cmn/"
     },
     {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-18",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56748",
-      "validade": "2026-12-18"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-18",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56745",
-      "validade": "2026-12-18"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas, Distrito Federal e Leste Goiano (perigo)",
-      "veiculo": "INMET",
-      "data": "2026-12-18",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56741",
-      "validade": "2026-12-18"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-18",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56735",
-      "validade": "2026-12-18"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-18",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56734",
-      "validade": "2026-12-18"
-    },
-    {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -893,6 +888,27 @@
       "data": "2026-12-16",
       "tema": "Pesquisa",
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
+    },
+    {
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
+    },
+    {
+      "titulo": "Exportação de couro cai em novembro",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61193/exportacao-de-couro-cai-em-novembro.htm"
+    },
+    {
+      "titulo": "Recorde na exportação de gado vivo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-18",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
     },
     {
       "titulo": "El Niño influencia verão 2026/2027 no Rio Grande do Sul",
@@ -1012,27 +1028,6 @@
       "data": "2026-12-17",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/economia/picchetti-cita-cambio-e-la-nina-como-riscos-ainda-nao-materializados-para-o-copom/"
-    },
-    {
-      "titulo": "Avanço dos EUA faz Conab cortar previsão de exportação de soja para 2027",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/avanco-dos-eua-faz-conab-cortar-previsao-de-exportacao-de-soja-para-2027_522521.html"
-    },
-    {
-      "titulo": "Exportações do agro chegam a US$ 165 bilhões em 2026",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/exportacoes-do-agro-chegam-a-us--165-bilhoes-em-2026_522517.html"
-    },
-    {
-      "titulo": "Soja sobe em Chicago com avanço do petróleo",
-      "veiculo": "Agrolink",
-      "data": "2026-12-17",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-sobe-em-chicago-com-avanco-do-petroleo_522511.html"
     }
   ],
   "cartoes": [
