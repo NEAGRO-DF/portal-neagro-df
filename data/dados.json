@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-18T11:17-03:00",
+  "atualizado_em": "2026-12-18T13:13-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -699,32 +699,39 @@
       "validade": "2026-12-19"
     },
     {
-      "titulo": "Estudantes de SE e BA conhecem pesquisas em aquicultura e agroecologia",
+      "titulo": "Cultivo de mandioca e abacaxi diversifica agricultura em Abaeté",
       "veiculo": "Embrapa",
       "data": "2026-12-18",
       "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151591857/estudantes-de-se-e-ba-conhecem-pesquisas-em-aquicultura-e-agroecologia"
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151597196/cultivo-de-mandioca-e-abacaxi-diversifica-agricultura-em-abaete"
     },
     {
-      "titulo": "Projeto aprovado pela Finep vai transformar macaúba em fonte de energia, hidrogênio e bioprodutos",
+      "titulo": "Pesquisa valoriza ingredientes da biodiversidade brasileira na charcutaria sertaneja",
       "veiculo": "Embrapa",
       "data": "2026-12-18",
       "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151588605/projeto-aprovado-pela-finep-vai-transformar-macauba-em-fonte-de-energia-hidrogenio-e-bioprodutos"
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151597273/pesquisa-valoriza-ingredientes-da-biodiversidade-brasileira-na-charcutaria-sertaneja"
     },
     {
-      "titulo": "‘Ciência como alicerce, Roraima como propósito’: Hyana de Lima Primo toma posse como chefe-geral da Embrapa Roraima",
+      "titulo": "Embrapa contribui para a construção de políticas públicas para a pesca artesanal no Brasil",
       "veiculo": "Embrapa",
       "data": "2026-12-18",
       "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151573709/ciencia-como-alicerce-roraima-como-proposito-hyana-de-lima-primo-toma-posse-como-chefe-geral-da-embrapa-roraima"
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151595864/embrapa-contribui-para-a-construcao-de-politicas-publicas-para-a-pesca-artesanal-no-brasil"
     },
     {
-      "titulo": "Do caju nativo ao pomar tecnificado: Encontro em Bonfim mostra caminho para produzir caju em Roraima",
+      "titulo": "Projeto Raízes Agroecológicas inicia ações em prol da soberania alimentar e da agrobiodiversidade na Bolívia",
       "veiculo": "Embrapa",
       "data": "2026-12-18",
       "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151572676/do-caju-nativo-ao-pomar-tecnificado-encontro-em-bonfim-mostra-caminho-para-produzir-caju-em-roraima"
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151595124/projeto-raizes-agroecologicas-inicia-acoes-em-prol-da-soberania-alimentar-e-da-agrobiodiversidade-na-bolivia"
+    },
+    {
+      "titulo": "Proyecto Raíces Agroecológicas inicia actividades en favor de la soberanía alimentaria y la agrobiodiversidad en Bolivia",
+      "veiculo": "Embrapa",
+      "data": "2026-12-18",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151595152/proyecto-raices-agroecologicas-inicia-actividades-en-favor-de-la-soberania-alimentaria-y-la-agrobiodiversidad-en-bolivia"
     },
     {
       "titulo": "Preços das frutas mantêm estabilidade enquanto hortaliças alternam altas e quedas em novembro no atacado, aponta Conab",
@@ -769,6 +776,20 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61154/rastreabilidade-do-lote-ao-individuo-novas-regras-para-2033.htm"
     },
     {
+      "titulo": "MBRF registra recorde de produção de empanados em Abu Dabi",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-18",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/mbrf-registra-recorde-de-producao-de-empanados-em-abu-dabi/"
+    },
+    {
+      "titulo": "CNA debate responsabilidade fiscal em encontro nacional de economia",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-18",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/cna-debate-responsabilidade-fiscal-em-encontro-nacional-de-economia/"
+    },
+    {
       "titulo": "PARA registra menor taxa de potencial risco agudo em alimentos monitorados em 2025",
       "veiculo": "Canal Rural",
       "data": "2026-12-18",
@@ -788,20 +809,6 @@
       "data": "2026-12-18",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/aves-e-suinos/preco-do-frango-recua-com-demanda-enfraquecida/"
-    },
-    {
-      "titulo": "Mercado do boi gordo desacelera às vésperas do Natal e arroba recua, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-18",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/mercado-do-boi-gordo-desacelera-as-vesperas-do-natal-e-arroba-recua-aponta-cepea/"
-    },
-    {
-      "titulo": "Preços de frutas ficam estáveis e hortaliças oscilam no atacado em novembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-18",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/precos-de-frutas-ficam-estaveis-e-hortalicas-oscilam-no-atacado-em-novembro/"
     },
     {
       "titulo": "Como cultivar hortaliças em sistema de hidroponia",
@@ -867,13 +874,6 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56754",
       "validade": "2026-12-18"
-    },
-    {
-      "titulo": "Novas regras para renegociação de dívidas de produtores e cooperativas são aprovadas pelo CMN",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-18",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/novas-regras-para-renegociacao-de-dividas-de-produtores-e-cooperativas-sao-aprovadas-pelo-cmn/"
     },
     {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
@@ -953,13 +953,6 @@
       "link": "https://www.agrolink.com.br/noticias/argentina-reduz-previsao-da-safra-de-sorgo-em-350-mil-t_522569.html"
     },
     {
-      "titulo": "Nova versão do Agrotermos amplia acesso global ao conhecimento sobre agricultura tropical",
-      "veiculo": "Embrapa",
-      "data": "2026-12-17",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151559403/nova-versao-do-agrotermos-amplia-acesso-global-ao-conhecimento-sobre-agricultura-tropical"
-    },
-    {
       "titulo": "Mercado do boi gordo: cai a cotação do “boi China” em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-17",
@@ -972,6 +965,13 @@
       "data": "2026-12-17",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/17/omc-tarifas-eua-brasil.ghtml"
+    },
+    {
+      "titulo": "Nova versão do Agrotermos amplia acesso global ao conhecimento sobre agricultura tropical",
+      "veiculo": "Embrapa",
+      "data": "2026-12-17",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151559403/nova-versao-do-agrotermos-amplia-acesso-global-ao-conhecimento-sobre-agricultura-tropical"
     },
     {
       "titulo": "Alta de Chicago não reflete nos preços da soja brasileira, que cai junto com o dólar",
@@ -1466,14 +1466,14 @@
               -15.2
             ],
             [
-              "Frango inteiro",
-              596.09,
-              "national currency/100kg",
-              "07/12/2026",
-              -4.2
+              "Leite cru ao produtor",
+              46.05,
+              "100KG",
+              "01/10/2026",
+              -22.9
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "Sem dados recentes para: Frango inteiro.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
