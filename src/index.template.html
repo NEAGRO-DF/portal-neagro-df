@@ -1366,6 +1366,10 @@ if(EMBED){
     if(h.startsWith("#")&&h.length>1){const alvo=document.querySelector(h);if(alvo){e.preventDefault();enviar({tipo:"neagro-ir",y:alvo.getBoundingClientRect().top+window.scrollY})}}
     else if(/^https?:|^mailto:/.test(h)){a.target="_blank";a.rel="noopener"}
   });
+  /* Link do menu do WordPress com âncora (ex.: neagrodf.unb.br/#contato): o WordPress repassa a âncora ao iframe
+     e a página pede a rolagem até a seção depois de carregar. */
+  const irAncora=()=>{const h=location.hash;if(h.length>1){const alvo=document.querySelector(h);if(alvo)enviar({tipo:"neagro-ir",y:alvo.getBoundingClientRect().top+window.scrollY})}};
+  window.addEventListener("load",()=>setTimeout(irAncora,600));
 }
 const anoEl=document.getElementById("ano");if(anoEl)anoEl.textContent=new Date().getFullYear();
 })();
