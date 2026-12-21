@@ -46,7 +46,7 @@
       "irt": 290.5368,
       "casas": 1,
       "ler": "kg de suíno por tonelada de farelo",
-      "media": 228.4704,
+      "media": 230.6302,
       "meses": 22,
       "sinal": "desfavoravel",
       "conferir": false
@@ -68,7 +68,7 @@
       "irt": 356.7287,
       "casas": 1,
       "ler": "kg de frango por tonelada de farelo",
-      "media": 309.9579,
+      "media": 312.2337,
       "meses": 22,
       "sinal": "desfavoravel",
       "conferir": false
@@ -90,7 +90,7 @@
       "irt": 447.8581,
       "casas": 1,
       "ler": "dúzias de ovos por tonelada de farelo",
-      "media": 314.0677,
+      "media": 316.4179,
       "meses": 22,
       "sinal": "desfavoravel",
       "conferir": false
@@ -590,6 +590,6 @@
     "link": "",
     "endpoint": "base de dados interna do NEAGRO-DF",
     "gta_fonte": "SEAGRI-DF, GTAs emitidas e recebidas no DF, compiladas pelo NEAGRO-DF",
-    "extraido_em": "2026-12-18"
+    "extraido_em": "2026-12-21"
   }
 }
