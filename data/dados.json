@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T14:33-03:00",
+  "atualizado_em": "2026-12-22T17:33-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -681,11 +681,103 @@
       "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab"
     },
     {
+      "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-22",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61219/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm"
+    },
+    {
       "titulo": "Carta Grãos e Agricultura - Conab corta safra de grãos 2026/27, mas projeção é recorde",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-22",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61218/carta-graos-e-agricultura-conab-corta-safra-de-graos-2026-27-mas-projecao-e-recorde.htm"
+    },
+    {
+      "titulo": "Chuvas em MS deixam 43 trechos de rodovias interditados; veja quais",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/logistica/chuvas-em-ms-deixam-43-trechos-de-rodovias-interditados-veja-quais/"
+    },
+    {
+      "titulo": "Calor vai dar trégua? Previsão aponta até 40°C, temporais e muita chuva no dia 1º de janeiro; saiba onde",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/calor-vai-dar-tregua-previsao-aponta-ate-40c-temporais-e-muita-chuva-no-dia-1o-de-janeiro-saiba-onde/"
+    },
+    {
+      "titulo": "Tempestade com ventos de até 100 km/h no Sul deve se estender para mais áreas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/tempestade-com-ventos-de-ate-100-km-h-no-sul-deve-se-estender-para-mais-areas/"
+    },
+    {
+      "titulo": "Soja: consultoria vê cenário de ajustes nos preços e oportunidades de valorização em 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-consultoria-ve-cenario-de-ajustes-nos-precos-e-oportunidades-de-valorizacao-em-2027/"
+    },
+    {
+      "titulo": "Inteligência artificial ajuda o agricultor em uma das escolhas mais difíceis da safra: quais cultivares plantar e qual o melhor posicionamento?",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/projetos/conteudo-patrocinado/inteligencia-artificial-ajuda-o-agricultor-em-uma-das-escolhas-mais-dificeis-da-safra-quais-cultivares-plantar-e-qual-o-melhor-posicionamento/"
+    },
+    {
+      "titulo": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-22",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml"
+    },
+    {
+      "titulo": "Safra de laranja cresce, mas preços seguem em queda",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/safra-de-laranja-cresce--mas-precos-seguem-em-queda_522714.html"
+    },
+    {
+      "titulo": "Soja: 40% da safra exposta ainda pressiona a margem de lucro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja--40--da-safra-exposta-ainda-pressiona-a-margem-de-lucro_522726.html"
+    },
+    {
+      "titulo": "Café robusta perde 16,2% do valor no Brasil",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-robusta-perde-16-2--do-valor-no-brasil_522713.html"
+    },
+    {
+      "titulo": "Polônia embarca 40 mil t de trigo para o Egito",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/polonia-embarca-40-mil-t-de-trigo-para-o-egito_522723.html"
+    },
+    {
+      "titulo": "Boi gordo pode seguir valorizado",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-22",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56797",
+      "validade": "2026-12-22"
     },
     {
       "titulo": "Adiamento de CBS, IBS e Imposto Seletivo dá mais prazo à cadeia do café, diz Cecafé",
@@ -723,27 +815,6 @@
       "link": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/"
     },
     {
-      "titulo": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-22",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml"
-    },
-    {
-      "titulo": "Polônia embarca 40 mil t de trigo para o Egito",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/polonia-embarca-40-mil-t-de-trigo-para-o-egito_522723.html"
-    },
-    {
-      "titulo": "Boi gordo pode seguir valorizado",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html"
-    },
-    {
       "titulo": "Safra de arroz deve encolher 4,7% e reduzir estoques",
       "veiculo": "Agrolink",
       "data": "2026-12-22",
@@ -769,14 +840,6 @@
       "veiculo": "INMET",
       "data": "2026-12-22",
       "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56797",
-      "validade": "2026-12-22"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-22",
-      "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56789",
       "validade": "2026-12-22"
     },
@@ -795,13 +858,6 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61217/mercado-do-boi-gordo-calmo-em-sao-paulo.htm"
     },
     {
-      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-21",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
-    },
-    {
       "titulo": "ASBRAM reúne associados em São Paulo para apresentar as perspectivas do agronegócio em 2027",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-21",
@@ -814,62 +870,6 @@
       "data": "2026-12-21",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61204/mercado-do-boi-gordo-firme-no-acre.htm"
-    },
-    {
-      "titulo": "O tamanho do Brasil na geopolítica do agro - O Assunto #1870",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-21",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml"
-    },
-    {
-      "titulo": "Encontro de Confinamento e Recriadores da Scot Consultoria reúne lideranças da pecuária em abril de 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-21",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61208/encontro-de-confinamento-e-recriadores-da-scot-consultoria-reune-liderancas-da-pecuaria-em-abril-de-2027.htm"
-    },
-    {
-      "titulo": "Óleo no litoral do Nordeste recua e segue sem registro de novas manchas no mar",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/oleo-no-litoral-do-nordeste-recua-e-segue-sem-registro-de-novas-manchas-no-mar/"
-    },
-    {
-      "titulo": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/brasil-exportou-menos-carne-bovina-em-dezembro-mas-avancou-216-no-preco-medio/"
-    },
-    {
-      "titulo": "Juros futuros fecham estáveis em sessão de liquidez reduzida",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/juros-futuros-fecham-estaveis-em-sessao-de-liquidez-reduzida/"
-    },
-    {
-      "titulo": "Portaria define diretrizes para seguros em concessões de aeroportos, portos e hidrovias",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/portaria-define-diretrizes-para-seguros-em-concessoes-de-aeroportos-portos-e-hidrovias/"
-    },
-    {
-      "titulo": "ANP abre consulta pública sobre acordo para entidade administradora do mercado de gás",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/"
-    },
-    {
-      "titulo": "Tombamento na soja pode elevar custos e comprometer o estande",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/tombamento-na-soja-pode-elevar-custos-e-comprometer-o-estande_522694.html"
     },
     {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
@@ -886,18 +886,32 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
     },
     {
-      "titulo": "USDA registra venda de 204 mil toneladas de soja dos EUA para a China",
-      "veiculo": "Canal Rural",
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-22",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/usda-registra-venda-de-204-mil-toneladas-de-soja-dos-eua-para-a-china/"
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
-      "titulo": "Portaria define critérios de importação do acordo Mercosul-EFTA para 2027",
+      "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
       "veiculo": "Canal Rural",
       "data": "2026-12-22",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/portaria-define-criterios-de-importacao-do-acordo-mercosul-efta-para-2027/"
+      "link": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/"
+    },
+    {
+      "titulo": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/"
+    },
+    {
+      "titulo": "Exportações de frango têm pior resultado de 2026",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/exportacoes-de-frango-tem-pior-resultado-de-2026_522708.html"
     },
     {
       "titulo": "Perdas na safra fazem importações de trigo dispararem",
@@ -912,6 +926,20 @@
       "data": "2026-12-22",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
+    },
+    {
+      "titulo": "USDA registra venda de 204 mil toneladas de soja dos EUA para a China",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/usda-registra-venda-de-204-mil-toneladas-de-soja-dos-eua-para-a-china/"
+    },
+    {
+      "titulo": "Portaria define critérios de importação do acordo Mercosul-EFTA para 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/portaria-define-criterios-de-importacao-do-acordo-mercosul-efta-para-2027/"
     },
     {
       "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
@@ -935,13 +963,6 @@
       "link": "https://www.agrolink.com.br/noticias/soja-sobe-quase-2--em-chicago-e-contratos-chegam-a-us--13_522689.html"
     },
     {
-      "titulo": "Turquia autoriza importação de envoltórios bovinos do Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia_522685.html"
-    },
-    {
       "titulo": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
       "veiculo": "g1 Mundo",
       "data": "2026-12-21",
@@ -961,6 +982,13 @@
       "data": "2026-12-21",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml"
+    },
+    {
+      "titulo": "Turquia autoriza importação de envoltórios bovinos do Brasil",
+      "veiculo": "Agrolink",
+      "data": "2026-12-21",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia_522685.html"
     },
     {
       "titulo": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
@@ -996,34 +1024,6 @@
       "data": "2026-12-21",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/soja-cai-no-interior-mesmo-com-alta-em-chicago_522647.html"
-    },
-    {
-      "titulo": "Mato Grosso do Sul lança Operação El Niño para prevenir população dos danos de chuvas extremas",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/nacional/mato-grosso-do-sul-lanca-operacao-el-nino-para-prevenir-populacao-dos-danos-de-chuvas-extremas/"
-    },
-    {
-      "titulo": "Turquia autoriza importação de envoltórios bovinos tratados do Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/turquia-autoriza-importacao-de-envoltorios-bovinos-tratados-do-brasil/"
-    },
-    {
-      "titulo": "Soja pode subir em Chicago, mas safra brasileira pesa",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-pode-subir-em-chicago--mas-safra-brasileira-pesa_522646.html"
-    },
-    {
-      "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-20",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml"
     }
   ],
   "cartoes": [
