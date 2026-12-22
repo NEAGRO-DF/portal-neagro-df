@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-21T19:14-03:00",
+  "atualizado_em": "2026-12-21T23:42-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -667,13 +667,6 @@
       "validade": "2026-12-22"
     },
     {
-      "titulo": "Embrapa alcança nível de excelência no IG-Sest pelo segundo ano consecutivo",
-      "veiculo": "Embrapa",
-      "data": "2026-12-21",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151721478/embrapa-alcanca-nivel-de-excelencia-no-ig-sest-pelo-segundo-ano-consecutivo"
-    },
-    {
       "titulo": "AVISO DE PAUTA – Safra de Cana-de-Açúcar",
       "veiculo": "Conab",
       "data": "2026-12-21",
@@ -709,6 +702,20 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61204/mercado-do-boi-gordo-firme-no-acre.htm"
     },
     {
+      "titulo": "Encontro de Confinamento e Recriadores da Scot Consultoria reúne lideranças da pecuária em abril de 2027",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-21",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61208/encontro-de-confinamento-e-recriadores-da-scot-consultoria-reune-liderancas-da-pecuaria-em-abril-de-2027.htm"
+    },
+    {
+      "titulo": "Óleo no litoral do Nordeste recua e segue sem registro de novas manchas no mar",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-21",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/oleo-no-litoral-do-nordeste-recua-e-segue-sem-registro-de-novas-manchas-no-mar/"
+    },
+    {
       "titulo": "Brasil exportou menos carne bovina em dezembro, mas avançou 21,6% no preço médio",
       "veiculo": "Canal Rural",
       "data": "2026-12-21",
@@ -737,18 +744,18 @@
       "link": "https://www.canalrural.com.br/economia/anp-abre-consulta-publica-sobre-acordo-para-entidade-administradora-do-mercado-de-gas/"
     },
     {
-      "titulo": "Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/"
-    },
-    {
       "titulo": "O tamanho do Brasil na geopolítica do agro - O Assunto #1870",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-21",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml"
+    },
+    {
+      "titulo": "Tombamento na soja pode elevar custos e comprometer o estande",
+      "veiculo": "Agrolink",
+      "data": "2026-12-21",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/tombamento-na-soja-pode-elevar-custos-e-comprometer-o-estande_522694.html"
     },
     {
       "titulo": "Café: como acompanhar o desenvolvimento dos frutos",
@@ -779,13 +786,6 @@
       "link": "https://www.agrolink.com.br/noticias/milho--recesso-de-fim-de-ano-reduz-a-movimentacao-no-mercado_522683.html"
     },
     {
-      "titulo": "Juro alto turbina oscilação do café mesmo com safra recorde",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/juro-alto-turbina-oscilacao-do-cafe-mesmo-com-safra-recorde_522669.html"
-    },
-    {
       "titulo": "Tempestade: aviso do INMET para Leste Goiano, Distrito Federal e Noroeste de Minas (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-21",
@@ -808,6 +808,27 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56783",
       "validade": "2026-12-21"
+    },
+    {
+      "titulo": "Embrapa alcança nível de excelência no IG-Sest pelo segundo ano consecutivo",
+      "veiculo": "Embrapa",
+      "data": "2026-12-21",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151721478/embrapa-alcanca-nivel-de-excelencia-no-ig-sest-pelo-segundo-ano-consecutivo"
+    },
+    {
+      "titulo": "Ecoforte amplia em R$ 8,8 milhões apoio a redes de agroecologia e produção orgânica",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-21",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/ecoforte-amplia-em-r-88-milhoes-apoio-a-redes-de-agroecologia-e-producao-organica/"
+    },
+    {
+      "titulo": "Juro alto turbina oscilação do café mesmo com safra recorde",
+      "veiculo": "Agrolink",
+      "data": "2026-12-21",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/juro-alto-turbina-oscilacao-do-cafe-mesmo-com-safra-recorde_522669.html"
     },
     {
       "titulo": "Verão começa hoje com calorão acima de 40°C na semana do Natal; temporais, alagamentos e deslizamentos ameaçam o parte do país",
@@ -852,27 +873,6 @@
       "link": "https://www.agrolink.com.br/noticias/filipinas-quer-estender-suspensao-a-carne-suina-por-30-dias_522659.html"
     },
     {
-      "titulo": "Milho perde valor e compradores adiam negociações",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-perde-valor-e-compradores-adiam-negociacoes_522656.html"
-    },
-    {
-      "titulo": "O que está pressionando os preços da soja no Brasil?",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/o-que-esta-pressionando-os-precos-da-soja-no-brasil-_522654.html"
-    },
-    {
-      "titulo": "Agro da Bahia mobiliza R$ 188 milhões em projetos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/agro-da-bahia-mobiliza-r--188-milhoes-em-projetos_522638.html"
-    },
-    {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -887,11 +887,32 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
     },
     {
+      "titulo": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-21",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/"
+    },
+    {
+      "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-21",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-fecha-em-forte-alta-em-chicago-com-suporte-do-clima-no-brasil-e-da-demanda-norte-americana/"
+    },
+    {
       "titulo": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
       "veiculo": "Canal Rural",
       "data": "2026-12-21",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/"
+    },
+    {
+      "titulo": "Presidente do Senado chama restrição da UE à carne brasileira de 'injustificável' e defende reação",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-21",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/21/alcolumbre-senado-carne-reacao-ue.ghtml"
     },
     {
       "titulo": "Milho sobe até 1,90% em Chicago e avança na B3",
@@ -927,6 +948,13 @@
       "data": "2026-12-21",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/soja-cai-no-interior-mesmo-com-alta-em-chicago_522647.html"
+    },
+    {
+      "titulo": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-21",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/21/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-direcionadas-a-china.ghtml"
     },
     {
       "titulo": "Novo primeiro-ministro de Israel discute plano de paz para Gaza antes de viagem aos EUA para encontro com Trump",
@@ -997,34 +1025,6 @@
       "data": "2026-12-18",
       "tema": "Internacional",
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61193/exportacao-de-couro-cai-em-novembro.htm"
-    },
-    {
-      "titulo": "Milho fecha a US$ 4,41 por bushel em Chicago",
-      "veiculo": "Agrolink",
-      "data": "2026-12-18",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/milho-fecha-a-us--4-41-por-bushel-em-chicago_522605.html"
-    },
-    {
-      "titulo": "Soja: Chicago recupera parte das perdas em dezembro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-18",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja--chicago-recupera-parte-das-perdas-em-dezembro_522603.html"
-    },
-    {
-      "titulo": "Safra recorde de noz-pecã impulsiona exportações e reduz preços ao consumidor",
-      "veiculo": "Agrolink",
-      "data": "2026-12-18",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/safra-recorde-de-noz-peca-impulsiona-exportacoes-e-reduz-precos-ao-consumidor_522591.html"
-    },
-    {
-      "titulo": "Recorde na exportação de gado vivo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-18",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61184/recorde-na-exportacao-de-gado-vivo.htm"
     }
   ],
   "cartoes": [
