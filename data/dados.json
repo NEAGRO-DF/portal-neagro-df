@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22T17:33-03:00",
+  "atualizado_em": "2026-12-22T22:25-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 394.6,
+      "valor": 394.0,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "21/12/2026",
-      "variacao_pct": 0.27,
-      "variacao_desc": "sobre 18/12/2026",
+      "referencia": "22/12/2026",
+      "variacao_pct": -0.15,
+      "variacao_desc": "sobre 21/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 165.56,
+      "valor": 163.05,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "21/12/2026",
-      "variacao_pct": -0.02,
-      "variacao_desc": "sobre 18/12/2026",
+      "referencia": "22/12/2026",
+      "variacao_pct": -1.52,
+      "variacao_desc": "sobre 21/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 65.78,
+      "valor": 65.87,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "21/12/2026",
-      "variacao_pct": 0.08,
-      "variacao_desc": "sobre 18/12/2026",
+      "referencia": "22/12/2026",
+      "variacao_pct": 0.14,
+      "variacao_desc": "sobre 21/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -659,12 +659,54 @@
   },
   "noticias": [
     {
+      "titulo": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/previsao-indica-maximas-de-ate-39c-em-18-municipios-de-mato-grosso/"
+    },
+    {
       "titulo": "Baixa Umidade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-23",
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56802",
       "validade": "2026-12-23"
+    },
+    {
+      "titulo": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado"
+    },
+    {
+      "titulo": "Embrapa Maranhão prepara área do Campo Experimental Maracanã para a safra 2027",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151749782/embrapa-maranhao-prepara-area-do-campo-experimental-maracana-para-a-safra-2027"
+    },
+    {
+      "titulo": "Zoneamento auxilia citricultores a planejar o plantio e manejar o inseto transmissor do greening",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151606330/zoneamento-auxilia-citricultores-a-planejar-o-plantio-e-manejar-o-inseto-transmissor-do-greening"
+    },
+    {
+      "titulo": "Coquetel de fungos usa resíduos do dendê para acelerar produção de etanol de segunda geração",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151689775/coquetel-de-fungos-usa-residuos-do-dende-para-acelerar-producao-de-etanol-de-segunda-geracao"
+    },
+    {
+      "titulo": "Cogumelo juba-de-leão enriquece trigo com composto bioativo",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151685700/cogumelo-juba-de-leao-enriquece-trigo-com-composto-bioativo"
     },
     {
       "titulo": "Conab, Itaipu e ONU lançam edital de obras em unidade de Ponta Grossa com foco em inclusão e bem-estar",
@@ -693,6 +735,84 @@
       "data": "2026-12-22",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61218/carta-graos-e-agricultura-conab-corta-safra-de-graos-2026-27-mas-projecao-e-recorde.htm"
+    },
+    {
+      "titulo": "O papel do autocontrole na modernização da defesa agropecuária brasileira",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/o-papel-do-autocontrole-na-modernizacao-da-defesa-agropecuaria-brasileira/"
+    },
+    {
+      "titulo": "Arroba do boi gordo segue em leve queda à espera de novas altas em janeiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/"
+    },
+    {
+      "titulo": "Monitoramento não identifica novas manchas de óleo no mar do Nordeste",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/monitoramento-nao-identifica-novas-manchas-de-oleo-no-mar-do-nordeste/"
+    },
+    {
+      "titulo": "Petrobras estende apuração da estratégia comercial de diesel e gasolina",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/petrobras-estende-apuracao-da-estrategia-comercial-de-diesel-e-gasolina/"
+    },
+    {
+      "titulo": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-22",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml"
+    },
+    {
+      "titulo": "O agro evolui todos os dias. O Agrolink também",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/o-agro-evolui-todos-os-dias--o-agrolink-tambem_522733.html"
+    },
+    {
+      "titulo": "Safra de laranja cresce, mas preços seguem em queda",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/safra-de-laranja-cresce--mas-precos-seguem-em-queda_522714.html"
+    },
+    {
+      "titulo": "Soja: 40% da safra exposta ainda pressiona a margem de lucro",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja--40--da-safra-exposta-ainda-pressiona-a-margem-de-lucro_522726.html"
+    },
+    {
+      "titulo": "Café robusta perde 16,2% do valor no Brasil",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/cafe-robusta-perde-16-2--do-valor-no-brasil_522713.html"
+    },
+    {
+      "titulo": "Polônia embarca 40 mil t de trigo para o Egito",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/polonia-embarca-40-mil-t-de-trigo-para-o-egito_522723.html"
+    },
+    {
+      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-22",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56797",
+      "validade": "2026-12-22"
     },
     {
       "titulo": "Chuvas em MS deixam 43 trechos de rodovias interditados; veja quais",
@@ -730,54 +850,11 @@
       "link": "https://www.canalrural.com.br/projetos/conteudo-patrocinado/inteligencia-artificial-ajuda-o-agricultor-em-uma-das-escolhas-mais-dificeis-da-safra-quais-cultivares-plantar-e-qual-o-melhor-posicionamento/"
     },
     {
-      "titulo": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-22",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml"
-    },
-    {
-      "titulo": "Safra de laranja cresce, mas preços seguem em queda",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/safra-de-laranja-cresce--mas-precos-seguem-em-queda_522714.html"
-    },
-    {
-      "titulo": "Soja: 40% da safra exposta ainda pressiona a margem de lucro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja--40--da-safra-exposta-ainda-pressiona-a-margem-de-lucro_522726.html"
-    },
-    {
-      "titulo": "Café robusta perde 16,2% do valor no Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/cafe-robusta-perde-16-2--do-valor-no-brasil_522713.html"
-    },
-    {
-      "titulo": "Polônia embarca 40 mil t de trigo para o Egito",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/polonia-embarca-40-mil-t-de-trigo-para-o-egito_522723.html"
-    },
-    {
       "titulo": "Boi gordo pode seguir valorizado",
       "veiculo": "Agrolink",
       "data": "2026-12-22",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/boi-gordo-pode-seguir-valorizado_522707.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-22",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56797",
-      "validade": "2026-12-22"
     },
     {
       "titulo": "Adiamento de CBS, IBS e Imposto Seletivo dá mais prazo à cadeia do café, diz Cecafé",
@@ -794,84 +871,6 @@
       "link": "https://www.canalrural.com.br/economia/ampliar-inclui-barreiras-e-dois-municipios-de-goias-em-nova-rodada/"
     },
     {
-      "titulo": "ANP publica plano de gestão para 2027 com metas para combustíveis e transição energética",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/anp-publica-plano-de-gestao-para-2027-com-metas-para-combustiveis-e-transicao-energetica/"
-    },
-    {
-      "titulo": "Frigorífico 3 Irmãos encerra atividades em Santa Catarina",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/frigorifico-3-irmaos-encerra-atividades-em-santa-catarina/"
-    },
-    {
-      "titulo": "Dino suspende julgamento sobre acordo que adiou reforma tributária",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/dino-suspende-julgamento-sobre-acordo-que-adiou-reforma-tributaria/"
-    },
-    {
-      "titulo": "Safra de arroz deve encolher 4,7% e reduzir estoques",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/safra-de-arroz-deve-encolher-4-7--e-reduzir-estoques_522705.html"
-    },
-    {
-      "titulo": "Estoques menores podem impulsionar preços do algodão",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/estoques-menores-podem-impulsionar-precos-do-algodao_522704.html"
-    },
-    {
-      "titulo": "Chuvas irregulares podem limitar a safrinha de milho",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/chuvas-irregulares-podem-limitar-a-safrinha-de-milho_522703.html"
-    },
-    {
-      "titulo": "Tempestade: aviso do INMET para Noroeste de Minas (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-22",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56789",
-      "validade": "2026-12-22"
-    },
-    {
-      "titulo": "AVISO DE PAUTA – Safra de Cana-de-Açúcar",
-      "veiculo": "Conab",
-      "data": "2026-12-21",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-safra-de-cana-de-acucar-3"
-    },
-    {
-      "titulo": "Mercado do boi gordo calmo em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-21",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61217/mercado-do-boi-gordo-calmo-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "ASBRAM reúne associados em São Paulo para apresentar as perspectivas do agronegócio em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-21",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61214/asbram-reune-associados-em-sao-paulo-para-apresentar-as-perspectivas-do-agronegocio-em-2027.htm"
-    },
-    {
-      "titulo": "Mercado do boi gordo firme no Acre",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-21",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61204/mercado-do-boi-gordo-firme-no-acre.htm"
-    },
-    {
       "titulo": "Tilápia do Vietnã aumenta pressão sobre frigoríficos",
       "veiculo": "Agrolink",
       "data": "2026-12-16",
@@ -886,6 +885,13 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151502743/pesquisas-para-piscicultura-sustentavel-sao-apresentadas-ao-ministro-da-pesca-e-aquicultura"
     },
     {
+      "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Semiárido frente ao El Niño",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151553422/inseguranca-hidrica-e-calor-excessivo-desafiam-agropecuaria-no-semiarido-frente-ao-el-nino"
+    },
+    {
       "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-22",
@@ -893,18 +899,18 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
-      "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+      "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
       "veiculo": "Canal Rural",
       "data": "2026-12-22",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-queda-em-chicago-pressiona-precos-no-brasil-e-negocios-devem-ser-retomados-apenas-em-janeiro/"
     },
     {
-      "titulo": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
+      "titulo": "Eldorado Brasil conquista dois prêmios por inovação industrial no Congresso Internacional da ABTCP",
       "veiculo": "Canal Rural",
       "data": "2026-12-22",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/"
+      "link": "https://www.canalrural.com.br/agricultura/investimento-em-pesquisa-rende-a-eldorado-brasil-dois-premios-por-inovacao-industrial-no-congresso-internacional-da-abtcp/"
     },
     {
       "titulo": "Exportações de frango têm pior resultado de 2026",
@@ -926,6 +932,41 @@
       "data": "2026-12-22",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
+    },
+    {
+      "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo"
+    },
+    {
+      "titulo": "EUA e Brasil chegam a acordo para pôr fim a impasse sobre embaixadores",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/rubio-e-mauro-vieira-chegam-a-acordo-para-restaurar-visto-de-embaixadora-do-brasil-em-washington.ghtml"
+    },
+    {
+      "titulo": "Trump recebe novo premiê de Israel nos EUA e diz que 'não há plano imediato em relação ao Irã'",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml"
+    },
+    {
+      "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/"
+    },
+    {
+      "titulo": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/"
     },
     {
       "titulo": "USDA registra venda de 204 mil toneladas de soja dos EUA para a China",
@@ -982,48 +1023,6 @@
       "data": "2026-12-21",
       "tema": "Internacional",
       "link": "https://g1.globo.com/economia/noticia/2026/12/21/petroleo-alta-oriente-medio.ghtml"
-    },
-    {
-      "titulo": "Turquia autoriza importação de envoltórios bovinos do Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia_522685.html"
-    },
-    {
-      "titulo": "Selo verde mostra que 96% dos produtores de café de MG estão aptos a exportar para a UE",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/selo-verde-mostra-que-96-dos-produtores-de-cafe-de-mg-estao-aptos-a-exportar-para-a-ue/"
-    },
-    {
-      "titulo": "Soja fecha em forte alta em Chicago, com suporte do clima no Brasil e da demanda norte-americana",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-fecha-em-forte-alta-em-chicago-com-suporte-do-clima-no-brasil-e-da-demanda-norte-americana/"
-    },
-    {
-      "titulo": "Preços do milho em Chicago fecham o dia em alta com decisão dos EUA sobre o etanol",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/precos-do-milho-em-chicago-fecham-o-dia-em-alta-com-decisao-dos-eua-sobre-o-etanol/"
-    },
-    {
-      "titulo": "Soja e milho sob El Niño forte: onde está o risco até março",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/agrotempo/noticia/soja-e-milho-sob-el-nino-forte--onde-esta-o-risco-ate-marco_522670.html"
-    },
-    {
-      "titulo": "Soja cai no interior mesmo com alta em Chicago",
-      "veiculo": "Agrolink",
-      "data": "2026-12-21",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/soja-cai-no-interior-mesmo-com-alta-em-chicago_522647.html"
     }
   ],
   "cartoes": [
