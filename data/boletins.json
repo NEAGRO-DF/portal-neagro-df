@@ -281,6 +281,27 @@
   "edicoes": [
     {
       "serie": "animal",
+      "numero": "6.0274",
+      "designacao": "Vol. 4, No. 11 (nov. 2026)",
+      "data": "2026-12-23",
+      "titulo": "Boletim de Mercado NEAGRO-DF: Avicultura de corte e de postura, novembro de 2026",
+      "cadeias": [
+        "Avicultura de corte",
+        "Avicultura de postura"
+      ],
+      "resumo": "Caderno de Avicultura com os preços do frango vivo e dos ovos ao produtor, os índices de relação de troca com o milho e o farelo de soja, o trânsito de aves vivas e ovos férteis pela Guia de Trânsito Animal no Distrito Federal, as exportações brasileiras de carne de frango e o contexto de mercado de novembro.",
+      "destaques": [
+        "Ovo no DF a R$ 4,40 a dúzia em novembro (-0,9% no mês); a saca de milho custou 12,9 dúzias, 13,5% acima da média dinâmica, sinal desfavorável.",
+        "Frango vivo em GO a R$ 5,80/kg (+0,9%): IRT do milho favorável (9,03 kg por saca) e do farelo desfavorável (9,3% acima da média).",
+        "GTA: saída de 94,2 milhões de aves vivas do DF de jan/26 a nov/26, queda de 10,7% sobre o mesmo período de 2025.",
+        "Exportações de carne de frango: 423,5 mil t em novembro (-13,4%), com a UE adiando para 2027 a decisão sobre o frango brasileiro."
+      ],
+      "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0274-boletim-aves-neagro-df-2026-12-23.pdf",
+      "origem": "manual",
+      "pdf_original": "https://drive.google.com/file/d/1RU7sccVcrrRaLYplNFbZQFc9bcmGNezB/view"
+    },
+    {
+      "serie": "animal",
       "numero": "6.0273",
       "designacao": "Vol. 4, No. 11 (nov. 2026)",
       "data": "2026-12-23",
