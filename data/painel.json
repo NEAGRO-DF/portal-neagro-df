@@ -236,7 +236,7 @@
         18.2383,
         18.6469,
         20.2813,
-        null,
+        19.7338,
         null
       ]
     },
@@ -298,7 +298,7 @@
         2.67,
         2.73,
         2.76,
-        null,
+        2.64,
         null
       ]
     }
@@ -370,7 +370,26 @@
       "relacao": "Farelo de soja × leite (GO)"
     }
   ],
-  "alertas": [],
+  "alertas": [
+    {
+      "tipo": "pendente",
+      "campo": "lego",
+      "mes": "nov/26",
+      "texto": "Campo lego lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
+    },
+    {
+      "tipo": "pendente",
+      "campo": "scb_spbar",
+      "mes": "nov/26",
+      "texto": "Campo scb_spbar lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
+    },
+    {
+      "tipo": "pendente",
+      "campo": "ledf",
+      "mes": "nov/26",
+      "texto": "Campo ledf lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
+    }
+  ],
   "gta": {
     "mes": "nov/26",
     "inicio_ano": "jan/26",
