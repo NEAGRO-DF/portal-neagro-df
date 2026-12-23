@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T14:14-03:00",
+  "atualizado_em": "2026-12-23T17:11-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -701,6 +701,121 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
     },
     {
+      "titulo": "Rui Costa é anunciado para o Ministério de Minas e Energia",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/rui-costa-e-anunciado-para-o-ministerio-de-minas-e-energia/"
+    },
+    {
+      "titulo": "Demanda por caminhões eleva fretes em estados produtores em novembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/demanda-por-caminhoes-eleva-fretes-em-estados-produtores-em-novembro/"
+    },
+    {
+      "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda/"
+    },
+    {
+      "titulo": "Crédito rural: falhas ambientais podem barrar produtores regulares, aponta FGV",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/agronegocio/credito-rural-falhas-ambientais-podem-barrar-produtores-regulares-aponta-fgv/"
+    },
+    {
+      "titulo": "Venda de sêmen de brangus dispara mais de 35% e deve superar 1 milhão de doses",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/venda-de-semen-de-brangus-dispara-mais-de-35-e-deve-superar-1-milhao-de-doses/"
+    },
+    {
+      "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/suino/suinos-precos-em-queda-e-custos-altos-derrubam-rentabilidade-em-2026/"
+    },
+    {
+      "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-23",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
+    },
+    {
+      "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-23",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
+    },
+    {
+      "titulo": "Soja já tem bactéria no solo. Ainda vale inocular?",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja-ja-tem-bacteria-no-solo--ainda-vale-inocular-_522756.html"
+    },
+    {
+      "titulo": "Sorgo paga R$ 5 a R$ 6 a mais que o milho e ganha área",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/sorgo-paga-r--5-a-r--6-a-mais-que-o-milho-e-ganha-area_522752.html"
+    },
+    {
+      "titulo": "Trigo gaúcho rende 30 a 40 sacas e moinhos vão ao Paraná",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/trigo-gaucho-rende-30-a-40-sacas-e-moinhos-vao-ao-parana_522747.html"
+    },
+    {
+      "titulo": "Milho tem preços de até R$ 70 no RS, mas negócios travam",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/milho-tem-precos-de-ate-r--70-no-rs--mas-negocios-travam_522746.html"
+    },
+    {
+      "titulo": "Família transforma recomeço em agroindústria de frutas",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/apos-a-enchente--familia-rural-de-cruzeiro-do-sul-transforma-recomeco-em-novas-oportunidades_522745.html"
+    },
+    {
+      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano e Noroeste de Minas (grande perigo)",
+      "veiculo": "INMET",
+      "data": "2026-12-23",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56827",
+      "validade": "2026-12-28"
+    },
+    {
+      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (grande perigo)",
+      "veiculo": "INMET",
+      "data": "2026-12-23",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56826",
+      "validade": "2026-12-28"
+    },
+    {
+      "titulo": "Baixa Umidade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-23",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56814",
+      "validade": "2026-12-25"
+    },
+    {
       "titulo": "BNDES abre consulta pública para projetos de restauração na Mata Atlântica",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -736,84 +851,11 @@
       "link": "https://www.canalrural.com.br/agricultura/estudo-em-machadinho-relaciona-qualidade-biologica-do-solo-a-sanidade-da-erva-mate/"
     },
     {
-      "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/suino/suinos-precos-em-queda-e-custos-altos-derrubam-rentabilidade-em-2026/"
-    },
-    {
-      "titulo": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-23",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
-    },
-    {
-      "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-23",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
-    },
-    {
-      "titulo": "Sorgo paga R$ 5 a R$ 6 a mais que o milho e ganha área",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/sorgo-paga-r--5-a-r--6-a-mais-que-o-milho-e-ganha-area_522752.html"
-    },
-    {
-      "titulo": "Trigo gaúcho rende 30 a 40 sacas e moinhos vão ao Paraná",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/trigo-gaucho-rende-30-a-40-sacas-e-moinhos-vao-ao-parana_522747.html"
-    },
-    {
-      "titulo": "Milho tem preços de até R$ 70 no RS, mas negócios travam",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-tem-precos-de-ate-r--70-no-rs--mas-negocios-travam_522746.html"
-    },
-    {
-      "titulo": "Família transforma recomeço em agroindústria de frutas",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/apos-a-enchente--familia-rural-de-cruzeiro-do-sul-transforma-recomeco-em-novas-oportunidades_522745.html"
-    },
-    {
       "titulo": "Soja sobe a R$ 166 no porto, mas balcões do Sul recuam",
       "veiculo": "Agrolink",
       "data": "2026-12-23",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/soja-sobe-a-r--166-no-porto--mas-balcoes-do-sul-recuam_522738.html"
-    },
-    {
-      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano e Noroeste de Minas (grande perigo)",
-      "veiculo": "INMET",
-      "data": "2026-12-23",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56827",
-      "validade": "2026-12-28"
-    },
-    {
-      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (grande perigo)",
-      "veiculo": "INMET",
-      "data": "2026-12-23",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56826",
-      "validade": "2026-12-28"
-    },
-    {
-      "titulo": "Baixa Umidade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-23",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56814",
-      "validade": "2026-12-25"
     },
     {
       "titulo": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
@@ -828,48 +870,6 @@
       "data": "2026-12-23",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-apos-abertura-do-ipca-15-e-avanco-dos-treasuries/"
-    },
-    {
-      "titulo": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos-2/"
-    },
-    {
-      "titulo": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/"
-    },
-    {
-      "titulo": "Calor deve levar máximas a 41°C em 10 municípios de Mato Grosso do Sul",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/"
-    },
-    {
-      "titulo": "Fertilizantes caros levam produtores a adiar compras",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/fertilizantes-caros-levam-produtores-a-adiar-compras_522731.html"
-    },
-    {
-      "titulo": "Mercado do boi gordo calmo em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61217/mercado-do-boi-gordo-calmo-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "ASBRAM reúne associados em São Paulo para apresentar as perspectivas do agronegócio em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61214/asbram-reune-associados-em-sao-paulo-para-apresentar-as-perspectivas-do-agronegocio-em-2027.htm"
     },
     {
       "titulo": "Queda nos preços do suíno agrava perdas do produtor",
@@ -928,18 +928,39 @@
       "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
     },
     {
+      "titulo": "El Niño 2026: Dourados registra maior chuva acumulada do último quadrimestre em 48 anos",
+      "veiculo": "Embrapa",
+      "data": "2026-12-23",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151815486/el-nino-2026-dourados-registra-maior-chuva-acumulada-do-ultimo-quadrimestre-em-48-anos"
+    },
+    {
+      "titulo": "Alta demanda por caminhões pressiona fretes rodoviários em importantes estados produtores em novembro",
+      "veiculo": "Conab",
+      "data": "2026-12-23",
+      "tema": "Internacional",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro"
+    },
+    {
+      "titulo": "Soja na Argentina: 64% das lavouras estão em boas condições",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/internacional/soja-na-argentina-64-das-lavouras-estao-em-boas-condicoes/"
+    },
+    {
+      "titulo": "USDA mantém safra de soja do Brasil em 184 milhões de toneladas em 2026/27",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/usda-mantem-safra-de-soja-do-brasil-em-184-milhoes-de-toneladas-em-2026-27/"
+    },
+    {
       "titulo": "EUA vendem 458,8 mil toneladas de trigo da safra 2026/27 em uma semana",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/economia/eua-vendem-4588-mil-toneladas-de-trigo-da-safra-2026-27-em-uma-semana/"
-    },
-    {
-      "titulo": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/"
     },
     {
       "titulo": "Brasil supera EUA e China em avanço nas exportações",
@@ -970,6 +991,13 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml"
     },
     {
+      "titulo": "Soja: Bahia amplia prazo de plantio após impactos do El Niño",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-bahia-amplia-prazo-de-plantio-apos-impactos-do-el-nino/"
+    },
+    {
       "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Semiárido frente ao El Niño",
       "veiculo": "Embrapa",
       "data": "2026-12-22",
@@ -998,13 +1026,6 @@
       "link": "https://www.agrolink.com.br/noticias/perdas-na-safra-fazem-importacoes-de-trigo-dispararem_522706.html"
     },
     {
-      "titulo": "Oferta mundial pode pressionar preços da soja em 2027",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
-    },
-    {
       "titulo": "Brasil aceita embaixador dos EUA e países fecham acordo",
       "veiculo": "Agência Brasil",
       "data": "2026-12-22",
@@ -1026,6 +1047,13 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml"
     },
     {
+      "titulo": "Oferta mundial pode pressionar preços da soja em 2027",
+      "veiculo": "Agrolink",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/oferta-mundial-pode-pressionar-precos-da-soja-em-2027_522701.html"
+    },
+    {
       "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
       "veiculo": "Canal Rural",
       "data": "2026-12-22",
@@ -1038,34 +1066,6 @@
       "data": "2026-12-22",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/investimento-em-pesquisa-rende-a-eldorado-brasil-dois-premios-por-inovacao-industrial-no-congresso-internacional-da-abtcp/"
-    },
-    {
-      "titulo": "Petróleo sobe pela quarta sessão e Brent volta a superar US$ 90",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-sobe-pela-quarta-sessao-e-brent-volta-a-superar-us-90/"
-    },
-    {
-      "titulo": "Emenda que exige prestação de contas de 25% do superávit do Funcafé segue para sanção de Lula",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/emenda-que-exige-prestacao-de-contas-de-25-do-superavit-do-funcafe-segue-para-sancao-de-lula/"
-    },
-    {
-      "titulo": "USDA registra venda de 204 mil toneladas de soja dos EUA para a China",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/usda-registra-venda-de-204-mil-toneladas-de-soja-dos-eua-para-a-china/"
-    },
-    {
-      "titulo": "Portaria define critérios de importação do acordo Mercosul-EFTA para 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/portaria-define-criterios-de-importacao-do-acordo-mercosul-efta-para-2027/"
     }
   ],
   "cartoes": [
