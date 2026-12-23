@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T10:00-03:00",
+  "atualizado_em": "2026-12-23T10:40-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -659,25 +659,18 @@
   },
   "noticias": [
     {
-      "titulo": "Fique Sabendo - A alta da cotação do bezerro tende a continuar em 2027",
-      "veiculo": "Scot Consultoria",
+      "titulo": "Alta Genetics supera 9 milhões de doses de sêmen vendidas no Brasil em 2026",
+      "veiculo": "Canal Rural",
       "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61222/fique-sabendo-a-alta-da-cotacao-do-bezerro-tende-a-continuar-em-2027.htm"
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/alta-genetics-supera-9-milhoes-de-doses-de-semen-vendidas-no-brasil-em-2026/"
     },
     {
-      "titulo": "Mercado do boi gordo calmo em São Paulo",
-      "veiculo": "Scot Consultoria",
+      "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
+      "veiculo": "Canal Rural",
       "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61217/mercado-do-boi-gordo-calmo-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "ASBRAM reúne associados em São Paulo para apresentar as perspectivas do agronegócio em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61214/asbram-reune-associados-em-sao-paulo-para-apresentar-as-perspectivas-do-agronegocio-em-2027.htm"
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/suino/suinos-precos-em-queda-e-custos-altos-derrubam-rentabilidade-em-2026/"
     },
     {
       "titulo": "Juros futuros sobem após abertura do IPCA-15 e avanço dos Treasuries",
@@ -708,18 +701,18 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/"
     },
     {
-      "titulo": "Calor de até 38°C deve atingir 14 municípios do RS",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/"
-    },
-    {
       "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-23",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
+    },
+    {
+      "titulo": "Sorgo paga R$ 5 a R$ 6 a mais que o milho e ganha área",
+      "veiculo": "Agrolink",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/sorgo-paga-r--5-a-r--6-a-mais-que-o-milho-e-ganha-area_522752.html"
     },
     {
       "titulo": "Trigo gaúcho rende 30 a 40 sacas e moinhos vão ao Paraná",
@@ -748,6 +741,34 @@
       "data": "2026-12-23",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/fertilizantes-caros-levam-produtores-a-adiar-compras_522731.html"
+    },
+    {
+      "titulo": "Fique Sabendo - A alta da cotação do bezerro tende a continuar em 2027",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61222/fique-sabendo-a-alta-da-cotacao-do-bezerro-tende-a-continuar-em-2027.htm"
+    },
+    {
+      "titulo": "Mercado do boi gordo calmo em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61217/mercado-do-boi-gordo-calmo-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "ASBRAM reúne associados em São Paulo para apresentar as perspectivas do agronegócio em 2027",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61214/asbram-reune-associados-em-sao-paulo-para-apresentar-as-perspectivas-do-agronegocio-em-2027.htm"
+    },
+    {
+      "titulo": "Calor de até 38°C deve atingir 14 municípios do RS",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/"
     },
     {
       "titulo": "Sulfato de zinco é 10 vezes mais absorvido que óxido na soja",
@@ -830,46 +851,11 @@
       "validade": "2026-12-23"
     },
     {
-      "titulo": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
-      "veiculo": "Embrapa",
+      "titulo": "Do brut ao moscatel: como escolher o espumante para as festas de fim de ano",
+      "veiculo": "g1 Agronegócios",
       "data": "2026-12-22",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado"
-    },
-    {
-      "titulo": "Embrapa Maranhão prepara área do Campo Experimental Maracanã para a safra 2027",
-      "veiculo": "Embrapa",
-      "data": "2026-12-22",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151749782/embrapa-maranhao-prepara-area-do-campo-experimental-maracana-para-a-safra-2027"
-    },
-    {
-      "titulo": "Zoneamento auxilia citricultores a planejar o plantio e manejar o inseto transmissor do greening",
-      "veiculo": "Embrapa",
-      "data": "2026-12-22",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151606330/zoneamento-auxilia-citricultores-a-planejar-o-plantio-e-manejar-o-inseto-transmissor-do-greening"
-    },
-    {
-      "titulo": "Coquetel de fungos usa resíduos do dendê para acelerar produção de etanol de segunda geração",
-      "veiculo": "Embrapa",
-      "data": "2026-12-22",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151689775/coquetel-de-fungos-usa-residuos-do-dende-para-acelerar-producao-de-etanol-de-segunda-geracao"
-    },
-    {
-      "titulo": "Cogumelo juba-de-leão enriquece trigo com composto bioativo",
-      "veiculo": "Embrapa",
-      "data": "2026-12-22",
-      "tema": "Pesquisa",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151685700/cogumelo-juba-de-leao-enriquece-trigo-com-composto-bioativo"
-    },
-    {
-      "titulo": "Conab, Itaipu e ONU lançam edital de obras em unidade de Ponta Grossa com foco em inclusão e bem-estar",
-      "veiculo": "Conab",
-      "data": "2026-12-22",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-itaipu-e-onu-lancam-edital-de-obras-em-unidade-de-ponta-grossa-com-foco-em-inclusao-e-bem-estar"
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/22/como-escolher-o-espumante-para-as-festas-de-fim-de-ano.ghtml"
     },
     {
       "titulo": "Queda nos preços do suíno agrava perdas do produtor",
@@ -877,6 +863,13 @@
       "data": "2026-12-22",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/queda-nos-precos-do-suino-agrava-perdas-do-produtor_522712.html"
+    },
+    {
+      "titulo": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Pesquisa",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151752971/o-olhar-de-eliseu-alves-para-o-futuro-da-agricultura-no-cerrado"
     },
     {
       "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
@@ -942,20 +935,6 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml"
     },
     {
-      "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Semiárido frente ao El Niño",
-      "veiculo": "Embrapa",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151553422/inseguranca-hidrica-e-calor-excessivo-desafiam-agropecuaria-no-semiarido-frente-ao-el-nino"
-    },
-    {
-      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-22",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
-    },
-    {
       "titulo": "Exportações de frango têm pior resultado de 2026",
       "veiculo": "Agrolink",
       "data": "2026-12-22",
@@ -996,6 +975,20 @@
       "data": "2026-12-22",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/22/trump-recebe-novo-premie-de-israel-nos-eua.ghtml"
+    },
+    {
+      "titulo": "Insegurança hídrica e calor excessivo desafiam agropecuária no Semiárido frente ao El Niño",
+      "veiculo": "Embrapa",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151553422/inseguranca-hidrica-e-calor-excessivo-desafiam-agropecuaria-no-semiarido-frente-ao-el-nino"
+    },
+    {
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-22",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
       "titulo": "Soja: queda em Chicago pressiona preços no Brasil e negócios devem ser retomados apenas em janeiro",
@@ -1509,16 +1502,9 @@
               "national currency/100kg",
               "07/12/2026",
               2.4
-            ],
-            [
-              "Leite cru ao produtor",
-              46.23,
-              "100KG",
-              "01/10/2026",
-              -22.5
             ]
           ],
-          "nota": "",
+          "nota": "Sem dados recentes para: Leite cru ao produtor.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",

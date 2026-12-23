@@ -132,6 +132,13 @@
       "casas": 2,
       "variacao": 0.87
     },
+    "tilapia": {
+      "nome": "Tilápia (Grandes Lagos)",
+      "valor": 9.36,
+      "unidade": "R$/kg",
+      "casas": 2,
+      "variacao": -0.85
+    },
     "farelo": {
       "nome": "Farelo de soja GO",
       "valor": 1988.6,
@@ -363,14 +370,7 @@
       "relacao": "Farelo de soja × leite (GO)"
     }
   ],
-  "alertas": [
-    {
-      "tipo": "pendente",
-      "campo": "tilgl",
-      "mes": "nov/26",
-      "texto": "Campo tilgl lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    }
-  ],
+  "alertas": [],
   "gta": {
     "mes": "nov/26",
     "inicio_ano": "jan/26",
