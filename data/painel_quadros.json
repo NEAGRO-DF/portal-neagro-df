@@ -1,6 +1,6 @@
 {
  "versao_painel": "v5.19",
- "mes_aprovado": "out/26",
+ "mes_aprovado": "nov/26",
  "extraido_em": "2026-12-23",
  "producao": [
   {
@@ -387,7 +387,8 @@
    "jul/26",
    "ago/26",
    "set/26",
-   "out/26"
+   "out/26",
+   "nov/26"
   ],
   "entrada": {
    "total": [
@@ -412,7 +413,8 @@
     4682,
     7997,
     7191,
-    4790
+    4790,
+    5655
    ],
    "abate": [
     1925,
@@ -436,7 +438,8 @@
     1860,
     2295,
     2720,
-    1000
+    1000,
+    1180
    ],
    "engorda": [
     2000,
@@ -460,7 +463,8 @@
     2784,
     5680,
     4450,
-    3790
+    3790,
+    4450
    ]
   },
   "saida": {
@@ -486,7 +490,8 @@
     13701,
     14326,
     16294,
-    13481
+    13481,
+    14046
    ],
    "abate": [
     7138,
@@ -510,7 +515,8 @@
     9922,
     11544,
     11346,
-    9679
+    9679,
+    10264
    ],
    "engorda": [
     1352,
@@ -534,7 +540,8 @@
     3628,
     2535,
     4823,
-    3674
+    3674,
+    3723
    ]
   },
   "interno": {
@@ -560,7 +567,8 @@
     32708,
     34740,
     35302,
-    35262
+    35262,
+    28310
    ],
    "abate": [
     10452,
@@ -584,7 +592,8 @@
     11469,
     10618,
     11123,
-    10286
+    10286,
+    10521
    ],
    "engorda": [
     21080,
@@ -608,44 +617,45 @@
     21239,
     24122,
     24179,
-    24976
+    24976,
+    17789
    ]
   },
   "destinos": [
    {
     "uf": "GO",
     "nome": "Goiás",
-    "ultimos12": 72803
+    "ultimos12": 72054
    },
    {
     "uf": "BA",
     "nome": "Bahia",
-    "ultimos12": 31319
+    "ultimos12": 33091
    },
    {
     "uf": "CE",
     "nome": "Ceará",
-    "ultimos12": 26390
+    "ultimos12": 27620
    },
    {
     "uf": "SP",
     "nome": "São Paulo",
-    "ultimos12": 17085
+    "ultimos12": 17401
    },
    {
     "uf": "MG",
     "nome": "Minas Gerais",
-    "ultimos12": 12057
+    "ultimos12": 12538
    },
    {
     "uf": "SC",
     "nome": "Santa Catarina",
-    "ultimos12": 359
+    "ultimos12": 401
    },
    {
     "uf": "PR",
     "nome": "Paraná",
-    "ultimos12": 164
+    "ultimos12": 168
    },
    {
     "uf": "MT",
@@ -660,7 +670,7 @@
    {
     "uf": "RS",
     "nome": "Rio Grande do Sul",
-    "ultimos12": 88
+    "ultimos12": 89
    },
    {
     "uf": "SE",
@@ -677,17 +687,17 @@
    {
     "uf": "GO",
     "nome": "Goiás",
-    "ultimos12": 35860
+    "ultimos12": 37781
    },
    {
     "uf": "MT",
     "nome": "Mato Grosso",
-    "ultimos12": 20262
+    "ultimos12": 21442
    },
    {
     "uf": "MG",
     "nome": "Minas Gerais",
-    "ultimos12": 4216
+    "ultimos12": 3894
    },
    {
     "uf": "MS",

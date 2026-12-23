@@ -1,97 +1,97 @@
 {
-  "mes": "out/26",
-  "mes_anterior": "set/26",
+  "mes": "nov/26",
+  "mes_anterior": "out/26",
   "base": "mai/26",
   "indices": {
-    "ipca": 0.14,
-    "igpdi": 1.15
+    "ipca": 0.36,
+    "igpdi": 1.7
   },
   "resumo": [
     {
       "item": "Milho (GO)",
-      "variacao": -6.08
+      "variacao": -4.5
     },
     {
       "item": "Farelo de soja (GO)",
-      "variacao": 0.07
+      "variacao": -3.05
     },
     {
       "item": "Suíno vivo (DF)",
-      "variacao": 24.41
+      "variacao": -13.17
     },
     {
       "item": "Frango vivo (GO)",
-      "variacao": 3.05
+      "variacao": 0.87
     },
     {
       "item": "Ovo (GO)",
-      "variacao": 4.09
+      "variacao": -1.75
     }
   ],
   "semaforo": [
     {
       "cadeia": "Suinocultura",
       "relacao": "Milho × suíno vivo (DF)",
-      "irt": 8.6232,
+      "irt": 9.279,
       "casas": 1,
       "ler": "kg de suíno por saca de milho",
-      "media": 8.0421,
-      "meses": 22,
+      "media": 8.0959,
+      "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
     },
     {
       "cadeia": "Suinocultura",
       "relacao": "Farelo de soja × suíno vivo (DF)",
-      "irt": 290.5368,
+      "irt": 324.4046,
       "casas": 1,
       "ler": "kg de suíno por tonelada de farelo",
-      "media": 230.6302,
-      "meses": 22,
+      "media": 234.7073,
+      "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
     },
     {
       "cadeia": "Avicultura de corte",
       "relacao": "Milho × frango vivo (GO)",
-      "irt": 9.5409,
+      "irt": 9.0328,
       "casas": 1,
       "ler": "kg de frango por saca de milho",
-      "media": 10.1545,
-      "meses": 22,
+      "media": 10.1057,
+      "meses": 23,
       "sinal": "favoravel",
       "conferir": false
     },
     {
       "cadeia": "Avicultura de corte",
       "relacao": "Farelo de soja × frango vivo (GO)",
-      "irt": 356.7287,
+      "irt": 342.8621,
       "casas": 1,
       "ler": "kg de frango por tonelada de farelo",
-      "media": 312.2337,
-      "meses": 22,
+      "media": 313.5654,
+      "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
     },
     {
       "cadeia": "Avicultura de postura",
       "relacao": "Milho × ovo (GO)",
-      "irt": 11.9782,
+      "irt": 11.6422,
       "casas": 2,
       "ler": "dúzias de ovos por saca de milho",
-      "media": 10.2025,
-      "meses": 22,
+      "media": 10.2651,
+      "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
     },
     {
       "cadeia": "Avicultura de postura",
       "relacao": "Farelo de soja × ovo (GO)",
-      "irt": 447.8581,
+      "irt": 441.9111,
       "casas": 1,
       "ler": "dúzias de ovos por tonelada de farelo",
-      "media": 316.4179,
-      "meses": 22,
+      "media": 321.8742,
+      "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
     }
@@ -99,57 +99,49 @@
   "precos": {
     "suino": {
       "nome": "Suíno vivo DF",
-      "valor": 7.06,
+      "valor": 6.13,
       "unidade": "R$/kg",
       "casas": 2,
-      "variacao": 24.41
+      "variacao": -13.17
     },
     "milho": {
       "nome": "Milho DF",
-      "valor": 60.88,
+      "valor": 56.88,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "variacao": 4.86
+      "variacao": -6.57
     },
     "soja": {
       "nome": "Soja DF",
-      "valor": 143.91,
+      "valor": 142.25,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "variacao": 1.15
+      "variacao": -1.15
     },
     "ovo": {
       "nome": "Ovo DF",
-      "valor": 4.44,
+      "valor": 4.4,
       "unidade": "R$/dúzia",
       "casas": 2,
-      "variacao": 1.78
+      "variacao": -0.9
     },
     "frango": {
       "nome": "Frango vivo GO",
-      "valor": 5.75,
+      "valor": 5.8,
       "unidade": "R$/kg",
       "casas": 2,
-      "variacao": 3.05
-    },
-    "tilapia": {
-      "nome": "Tilápia (Grandes Lagos)",
-      "valor": 9.44,
-      "unidade": "R$/kg",
-      "casas": 2,
-      "variacao": -0.42
+      "variacao": 0.87
     },
     "farelo": {
       "nome": "Farelo de soja GO",
-      "valor": 2051.19,
+      "valor": 1988.6,
       "unidade": "R$/t",
       "casas": 2,
-      "variacao": 0.07
+      "variacao": -3.05
     }
   },
   "series": {
     "meses": [
-      "out/25",
       "nov/25",
       "dez/25",
       "jan/26",
@@ -161,11 +153,11 @@
       "jul/26",
       "ago/26",
       "set/26",
-      "out/26"
+      "out/26",
+      "nov/26"
     ],
     "irt": {
       "Milho × suíno vivo (DF)": [
-        6.3345,
         6.0523,
         6.5205,
         7.647,
@@ -177,10 +169,10 @@
         9.0799,
         9.9944,
         10.2308,
-        8.6232
+        8.6232,
+        9.279
       ],
       "Milho × boi gordo (SP)": [
-        0.1905,
         0.1864,
         0.1982,
         0.1944,
@@ -192,10 +184,10 @@
         0.1731,
         0.1786,
         0.1798,
+        null,
         null
       ],
       "Milho × frango vivo (GO)": [
-        8.2672,
         8.9951,
         10.3869,
         10.0308,
@@ -207,10 +199,10 @@
         9.7907,
         10.3553,
         10.4677,
-        9.5409
+        9.5409,
+        9.0328
       ],
       "Milho × ovo (GO)": [
-        9.983,
         10.4863,
         12.9275,
         11.8545,
@@ -222,10 +214,10 @@
         9.7154,
         10.7737,
         13.275,
-        11.9782
+        11.9782,
+        11.6422
       ],
       "Milho × leite (GO)": [
-        20.668,
         23.9739,
         27.4976,
         28.5027,
@@ -237,12 +229,12 @@
         18.2383,
         18.6469,
         20.2813,
+        null,
         null
       ]
     },
     "precos": {
       "sdf": [
-        8.64,
         8.8,
         8.8,
         7.96,
@@ -254,10 +246,10 @@
         5.88,
         5.35,
         5.675,
-        7.06
+        7.06,
+        6.13
       ],
       "milho_df": [
-        54.73,
         53.26,
         57.38,
         60.87,
@@ -269,10 +261,10 @@
         53.39,
         53.47,
         58.06,
-        60.88
+        60.88,
+        56.88
       ],
       "ovdf": [
-        4.4877,
         4.3733,
         4.4753,
         4.1667,
@@ -284,10 +276,10 @@
         4.829,
         4.4533,
         4.3623,
-        4.44
+        4.44,
+        4.4
       ],
       "ledf": [
-        2.5,
         2.43,
         2.3,
         2.3,
@@ -299,6 +291,7 @@
         2.67,
         2.73,
         2.76,
+        null,
         null
       ]
     }
@@ -311,10 +304,10 @@
     "Milho × ovo (GO)"
   ],
   "gta_suinos": {
-    "entrada": 4790,
-    "saida": 13481
+    "entrada": 5655,
+    "saida": 14046
   },
-  "meses_registrados": 22,
+  "meses_registrados": 23,
   "relacoes_esperadas": 19,
   "pendentes": [
     {
@@ -373,63 +366,9 @@
   "alertas": [
     {
       "tipo": "pendente",
-      "campo": "ub_go",
-      "mes": "out/26",
-      "texto": "Campo ub_go lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_mg",
-      "mes": "out/26",
-      "texto": "Campo ub_mg lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_ms",
-      "mes": "out/26",
-      "texto": "Campo ub_ms lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_mt",
-      "mes": "out/26",
-      "texto": "Campo ub_mt lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_pr",
-      "mes": "out/26",
-      "texto": "Campo ub_pr lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_sc",
-      "mes": "out/26",
-      "texto": "Campo ub_sc lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ub_sp",
-      "mes": "out/26",
-      "texto": "Campo ub_sp lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "lego",
-      "mes": "out/26",
-      "texto": "Campo lego lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "scb_spbar",
-      "mes": "out/26",
-      "texto": "Campo scb_spbar lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ledf",
-      "mes": "out/26",
-      "texto": "Campo ledf lançado nos meses anteriores e ainda sem valor em out/26 (lançamento pendente; o portal mostra a relação como em atualização)."
+      "campo": "tilgl",
+      "mes": "nov/26",
+      "texto": "Campo tilgl lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
     }
   ],
   "gta": {
