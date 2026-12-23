@@ -111,7 +111,7 @@
 
   function calcular(docsMeses, docsLanc, docsIndices) {
     // Último mês aprovado para publicação pelo NEAGRO-DF
-    var MES_APROVADO = "out/26";
+    var MES_APROVADO = "nov/26";
 
     var meses = mesclar(docsMeses, docsLanc).filter(function (m) {
       return ordem(m.mes) <= ordem(MES_APROVADO);
