@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-23T09:41-03:00",
+  "atualizado_em": "2026-12-23T09:50-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -680,39 +680,39 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61214/asbram-reune-associados-em-sao-paulo-para-apresentar-as-perspectivas-do-agronegocio-em-2027.htm"
     },
     {
-      "titulo": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
+      "titulo": "Colheita antecipada da soja em MT esbarra em falta de chuva e crédito caro",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos-2/"
+      "link": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/"
     },
     {
-      "titulo": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
+      "titulo": "Boi gordo bate recorde em 2026; veja o que puxou os preços",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/"
+      "link": "https://www.canalrural.com.br/diversos/boi-gordo-bate-recorde-em-2026-veja-o-que-puxou-os-precos/"
     },
     {
-      "titulo": "Calor deve levar máximas a 41°C em 10 municípios de Mato Grosso do Sul",
+      "titulo": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, diz FGV",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/"
+      "link": "https://www.canalrural.com.br/economia/ipc-s-sobe-082-na-terceira-quadrissemana-de-dezembro-diz-fgv/"
     },
     {
-      "titulo": "Calor de até 38°C deve atingir 14 municípios do RS",
+      "titulo": "Você viu? Produtor de SC sai de um aviário e chega a 21 granjas; veja a história",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/"
+      "link": "https://www.canalrural.com.br/aves-e-suinos/voce-viu-produtor-de-sc-sai-de-um-aviario-e-chega-a-21-granjas-veja-a-historia/"
     },
     {
-      "titulo": "Calor deve levar máximas de até 40°C a 21 municípios de Santa Catarina",
+      "titulo": "Calor de 40°C e temporais: veja a previsão do tempo para o Brasil",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-de-ate-40c-a-21-municipios-de-santa-catarina/"
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-40c-e-temporais-veja-a-previsao-do-tempo-para-o-brasil/"
     },
     {
       "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
@@ -757,6 +757,41 @@
       "link": "https://www.agrolink.com.br/noticias/sulfato-de-zinco-e-10-vezes-mais-absorvido-que-oxido-na-soja_522737.html"
     },
     {
+      "titulo": "Bahia deve ter máximas de até 40 °C por três dias seguidos",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/bahia-deve-ter-maximas-de-ate-40-c-por-tres-dias-seguidos-2/"
+    },
+    {
+      "titulo": "Boi gordo tem estabilidade antes do Natal, mas fêmeas caem no Triângulo Mineiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/"
+    },
+    {
+      "titulo": "Calor deve levar máximas a 41°C em 10 municípios de Mato Grosso do Sul",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/ms/calor-deve-levar-maximas-a-41c-em-10-municipios-de-mato-grosso-do-sul/"
+    },
+    {
+      "titulo": "Calor de até 38°C deve atingir 14 municípios do RS",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/rs/calor-de-ate-38c-deve-atingir-14-municipios-do-rs/"
+    },
+    {
+      "titulo": "Calor deve levar máximas de até 40°C a 21 municípios de Santa Catarina",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-23",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-de-ate-40c-a-21-municipios-de-santa-catarina/"
+    },
+    {
       "titulo": "Onda de Calor: aviso do INMET para Leste Goiano e Noroeste de Minas (grande perigo)",
       "veiculo": "INMET",
       "data": "2026-12-23",
@@ -773,41 +808,6 @@
       "validade": "2026-12-25"
     },
     {
-      "titulo": "Colheita antecipada da soja em MT esbarra em falta de chuva e crédito caro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/"
-    },
-    {
-      "titulo": "Boi gordo bate recorde em 2026; veja o que puxou os preços",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/boi-gordo-bate-recorde-em-2026-veja-o-que-puxou-os-precos/"
-    },
-    {
-      "titulo": "IPC-S sobe 0,82% na terceira quadrissemana de dezembro, diz FGV",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/ipc-s-sobe-082-na-terceira-quadrissemana-de-dezembro-diz-fgv/"
-    },
-    {
-      "titulo": "Você viu? Produtor de SC sai de um aviário e chega a 21 granjas; veja a história",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/voce-viu-produtor-de-sc-sai-de-um-aviario-e-chega-a-21-granjas-veja-a-historia/"
-    },
-    {
-      "titulo": "Calor de 40°C e temporais: veja a previsão do tempo para o Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/calor-de-40c-e-temporais-veja-a-previsao-do-tempo-para-o-brasil/"
-    },
-    {
       "titulo": "Previsão indica máximas de até 39°C em 18 municípios de Mato Grosso",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -821,20 +821,6 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56802",
       "validade": "2026-12-23"
-    },
-    {
-      "titulo": "Conab, Itaipu e ONU lançam edital de obras em unidade de Ponta Grossa com foco em inclusão e bem-estar",
-      "veiculo": "Conab",
-      "data": "2026-12-22",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-itaipu-e-onu-lancam-edital-de-obras-em-unidade-de-ponta-grossa-com-foco-em-inclusao-e-bem-estar"
-    },
-    {
-      "titulo": "Produção de cana deve chegar a 694,2 milhões de toneladas na safra 2026/27, aponta Conab",
-      "veiculo": "Conab",
-      "data": "2026-12-22",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab"
     },
     {
       "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
@@ -863,6 +849,20 @@
       "data": "2026-12-22",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/queda-nos-precos-do-suino-agrava-perdas-do-produtor_522712.html"
+    },
+    {
+      "titulo": "Conab, Itaipu e ONU lançam edital de obras em unidade de Ponta Grossa com foco em inclusão e bem-estar",
+      "veiculo": "Conab",
+      "data": "2026-12-22",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-itaipu-e-onu-lancam-edital-de-obras-em-unidade-de-ponta-grossa-com-foco-em-inclusao-e-bem-estar"
+    },
+    {
+      "titulo": "Produção de cana deve chegar a 694,2 milhões de toneladas na safra 2026/27, aponta Conab",
+      "veiculo": "Conab",
+      "data": "2026-12-22",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-de-cana-deve-chegar-a-694-2-milhoes-de-toneladas-na-safra-2026-27-aponta-conab"
     },
     {
       "titulo": "O olhar de Eliseu Alves para o futuro da agricultura no Cerrado",
@@ -1483,13 +1483,6 @@
           ],
           "linhas": [
             [
-              "Carcaça bovina (classe R3)",
-              671.0,
-              "€/100Kg",
-              "07/12/2026",
-              2.8
-            ],
-            [
               "Carcaça suína (classe E)",
               138.83,
               "100 KG",
@@ -1502,9 +1495,16 @@
               "national currency/100kg",
               "07/12/2026",
               2.4
+            ],
+            [
+              "Leite cru ao produtor",
+              46.23,
+              "100KG",
+              "01/10/2026",
+              -22.5
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "Sem dados recentes para: Carcaça bovina (classe R3).",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
