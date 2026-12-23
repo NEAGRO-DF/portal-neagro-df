@@ -299,6 +299,46 @@
     },
     {
       "serie": "animal",
+      "numero": "6.0271",
+      "designacao": "Vol. 4, No. 11 (nov. 2026)",
+      "data": "2026-12-23",
+      "titulo": "Boletim de Mercado NEAGRO-DF: Insumos (milho, farelo de soja, sorgo e soja), novembro de 2026",
+      "cadeias": [
+        "Insumos"
+      ],
+      "resumo": "Mês de referência: novembro de 2026. Preços de milho, farelo de soja, sorgo e soja em grão por praça, com destaque para o Distrito Federal, variações reais, efeito no custo das cadeias animais e contexto de mercado.",
+      "destaques": [
+        "Milho no DF a R$ 56,88 a saca em novembro, queda de 6,6% no mês; recuou em seis das oito praças.",
+        "Farelo de soja recuou em GO, SP e MT, apesar da forte alta em Chicago; o repasse ao custo da ração é o ponto de atenção para dezembro.",
+        "Soja em grão subiu em sete das oito praças; Goiás teve o menor preço (R$ 137,83 a saca).",
+        "Sorgo em Goiás valeu 88,2% do preço do milho goiano."
+      ],
+      "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0271-boletim-insumos-neagro-df-2026-12-23.pdf",
+      "origem": "manual",
+      "pdf_original": "https://drive.google.com/file/d/15fB3f-3UBerld5tlrCuUvS7xBxdeRIpc/view"
+    },
+    {
+      "serie": "animal",
+      "numero": "6.0261",
+      "designacao": "Vol. 4, No. 10 (out. 2026)",
+      "data": "2026-12-23",
+      "titulo": "Boletim de Mercado NEAGRO-DF: Insumos (milho, farelo de soja, sorgo e soja), outubro de 2026",
+      "cadeias": [
+        "Insumos"
+      ],
+      "resumo": "Mês de referência: outubro de 2026. Preços de milho, farelo de soja, sorgo e soja em grão por praça, com destaque para o Distrito Federal, variações reais, efeito no custo das cadeias animais e contexto de mercado.",
+      "destaques": [
+        "Milho caiu em sete das oito praças em outubro; o DF foi a exceção (R$ 60,88 a saca, +4,9%).",
+        "Farelo de soja fechou outubro no maior valor da série nas quatro praças acompanhadas.",
+        "Soja em grão recuou em sete das oito praças, pressionada por Chicago e pelo plantio adiantado.",
+        "Sorgo em Goiás recuou 6,3% depois do pico de setembro."
+      ],
+      "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0261-boletim-insumos-neagro-df-2026-12-23.pdf",
+      "origem": "manual",
+      "pdf_original": "https://drive.google.com/file/d/1oIGU7F5CL8Ry_JShWQiXt9dRM79hdrfw/view"
+    },
+    {
+      "serie": "animal",
       "numero": "6.0266",
       "designacao": "Vol. 4, No. 10 (out. 2026) · Edição Especial",
       "data": "2026-12-16",
