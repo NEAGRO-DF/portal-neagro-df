@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T14:16-03:00",
+  "atualizado_em": "2026-12-24T17:14-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -659,6 +659,27 @@
   },
   "noticias": [
     {
+      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-24",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61227/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-no-tocantins.htm"
+    },
+    {
+      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/"
+    },
+    {
+      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura/"
+    },
+    {
       "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
@@ -666,32 +687,11 @@
       "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/"
     },
     {
-      "titulo": "Calor predomina no país e temperaturas ficam até 5 °C acima da média",
-      "veiculo": "Canal Rural",
+      "titulo": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
+      "veiculo": "g1 Agronegócios",
       "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/calor-predomina-no-pais-e-temperaturas-ficam-ate-5-c-acima-da-media/"
-    },
-    {
-      "titulo": "Plantio de soja no Rio Grande do Sul avança para 90% da área prevista",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/plantio-de-soja-no-rio-grande-do-sul-avanca-para-90-da-area-prevista/"
-    },
-    {
-      "titulo": "Funcafé: o dinheiro do café tem destino",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/funcafe-o-dinheiro-do-cafe-tem-destino/"
-    },
-    {
-      "titulo": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons-2/"
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/brasil-registra-primeiro-herbicida-biologico-para-combater-plantas-daninhas.ghtml"
     },
     {
       "titulo": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
@@ -750,6 +750,34 @@
       "link": "https://www.agrolink.com.br/noticias/topo-da-soja-tem-cobertura-35-vezes-maior-que-o-baixeiro_522760.html"
     },
     {
+      "titulo": "Calor predomina no país e temperaturas ficam até 5 °C acima da média",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/calor-predomina-no-pais-e-temperaturas-ficam-ate-5-c-acima-da-media/"
+    },
+    {
+      "titulo": "Plantio de soja no Rio Grande do Sul avança para 90% da área prevista",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-soja-no-rio-grande-do-sul-avanca-para-90-da-area-prevista/"
+    },
+    {
+      "titulo": "Funcafé: o dinheiro do café tem destino",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/funcafe-o-dinheiro-do-cafe-tem-destino/"
+    },
+    {
+      "titulo": "Consumo de energia no país deve crescer 8,1% na próxima semana, projeta ONS",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/consumo-de-energia-no-pais-deve-crescer-81-na-proxima-semana-projeta-ons-2/"
+    },
+    {
       "titulo": "Embrapa mobiliza parceiros e discute planos para impulsionar cafeicultura em Roraima",
       "veiculo": "Embrapa",
       "data": "2026-12-23",
@@ -764,6 +792,34 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151812791/projeto-evitar-fogo-rende-medalha-amigo-do-bombeiro-a-embrapa-roraima"
     },
     {
+      "titulo": "Mercado do boi gordo firme em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "ECR 2027 – Baseado em fatos rurais. Qualquer semelhança não é mera coincidência",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61223/ecr-2027-baseado-em-fatos-rurais-qualquer-semelhanca-nao-e-mera-coincidencia.htm"
+    },
+    {
+      "titulo": "Fique Sabendo - A alta da cotação do bezerro tende a continuar em 2027",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61222/fique-sabendo-a-alta-da-cotacao-do-bezerro-tende-a-continuar-em-2027.htm"
+    },
+    {
+      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-23",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
+    },
+    {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -776,13 +832,6 @@
       "data": "2026-12-23",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml"
-    },
-    {
-      "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-23",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
     },
     {
       "titulo": "Baixa Umidade: aviso do INMET para Noroeste de Minas e Leste Goiano (perigo potencial)",
@@ -809,25 +858,11 @@
       "validade": "2026-12-28"
     },
     {
-      "titulo": "Mercado do boi gordo firme em São Paulo",
-      "veiculo": "Scot Consultoria",
+      "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
+      "veiculo": "g1 Agronegócios",
       "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "ECR 2027 – Baseado em fatos rurais. Qualquer semelhança não é mera coincidência",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61223/ecr-2027-baseado-em-fatos-rurais-qualquer-semelhanca-nao-e-mera-coincidencia.htm"
-    },
-    {
-      "titulo": "Fique Sabendo - A alta da cotação do bezerro tende a continuar em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61222/fique-sabendo-a-alta-da-cotacao-do-bezerro-tende-a-continuar-em-2027.htm"
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
     },
     {
       "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
@@ -835,41 +870,6 @@
       "data": "2026-12-23",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61219/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
-    },
-    {
-      "titulo": "Mapa registra primeiro bioherbicida do Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/"
-    },
-    {
-      "titulo": "Queimadas no Pará elevam degradação florestal da Amazônia em novembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/queimadas-no-para-elevam-degradacao-florestal-da-amazonia-em-novembro/"
-    },
-    {
-      "titulo": "Boi gordo perde força às vésperas do Natal; veja as cotações",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-as-vesperas-do-natal-veja-as-cotacoes/"
-    },
-    {
-      "titulo": "Mato Grosso do Sul corre contra o tempo para recuperar estradas após temporais",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/mato-grosso-do-sul-corre-contra-o-tempo-para-recuperar-estradas-apos-temporais/"
     },
     {
       "titulo": "Queda nos preços do suíno agrava perdas do produtor",
@@ -928,18 +928,46 @@
       "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
     },
     {
-      "titulo": "USDA eleva projeção da safra de milho do Brasil para 146 milhões de toneladas em 2026/27",
-      "veiculo": "Canal Rural",
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-24",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/usda-eleva-projecao-da-safra-de-milho-do-brasil-para-146-milhoes-de-toneladas-em-2026-27/"
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
-      "titulo": "Plantio de milho na Argentina atinge 75,2% da área prevista",
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/plantio-de-milho-na-argentina-atinge-752-da-area-prevista/"
+      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/"
+    },
+    {
+      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/"
+    },
+    {
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/"
+    },
+    {
+      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-2/"
+    },
+    {
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-2/"
     },
     {
       "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
@@ -984,6 +1012,20 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml"
     },
     {
+      "titulo": "USDA eleva projeção da safra de milho do Brasil para 146 milhões de toneladas em 2026/27",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/usda-eleva-projecao-da-safra-de-milho-do-brasil-para-146-milhoes-de-toneladas-em-2026-27/"
+    },
+    {
+      "titulo": "Plantio de milho na Argentina atinge 75,2% da área prevista",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-milho-na-argentina-atinge-752-da-area-prevista/"
+    },
+    {
       "titulo": "Embrapa Agropecuária Oeste consolida intercâmbio científico e parcerias internacionais em 2026",
       "veiculo": "Embrapa",
       "data": "2026-12-23",
@@ -1024,48 +1066,6 @@
       "data": "2026-12-23",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml"
-    },
-    {
-      "titulo": "Trump sinaliza ruptura histórica na ajuda dos EUA a Israel e critica Netanyahu em visita de novo premiê",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/23/trump-acena-com-ruptura-historica-na-ajuda-financeira-a-israel-e-critica-netanyahu.ghtml"
-    },
-    {
-      "titulo": "Onda de calor no Brasil impulsiona preços da soja em Chicago; veja cotações",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-no-brasil-impulsiona-precos-da-soja-em-chicago-veja-cotacoes/"
-    },
-    {
-      "titulo": "Ibovespa fecha em alta de 0,63% e dólar comercial recua a R$ 5,6476",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-em-alta-de-063-e-dolar-comercial-recua-a-r-56476/"
-    },
-    {
-      "titulo": "Nordeste exporta US$ 25,8 bi e soja lidera a pauta em 2026",
-      "veiculo": "Agrolink",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/nordeste-exporta-us--25-8-bi-e-soja-lidera-a-pauta-em-2026_522727.html"
-    },
-    {
-      "titulo": "Soja na Argentina: 64% das lavouras estão em boas condições",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/internacional/soja-na-argentina-64-das-lavouras-estao-em-boas-condicoes/"
-    },
-    {
-      "titulo": "USDA mantém safra de soja do Brasil em 184 milhões de toneladas em 2026/27",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/usda-mantem-safra-de-soja-do-brasil-em-184-milhoes-de-toneladas-em-2026-27/"
     }
   ],
   "cartoes": [
