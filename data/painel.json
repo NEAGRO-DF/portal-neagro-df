@@ -20,12 +20,20 @@
       "variacao": -13.17
     },
     {
+      "item": "Boi gordo (SP, Barretos, Scot)",
+      "variacao": 3.06
+    },
+    {
       "item": "Frango vivo (GO)",
       "variacao": 0.87
     },
     {
       "item": "Ovo (GO)",
       "variacao": -1.75
+    },
+    {
+      "item": "Leite (GO)",
+      "variacao": -3.6
     }
   ],
   "semaforo": [
@@ -49,6 +57,94 @@
       "media": 234.7073,
       "meses": 23,
       "sinal": "desfavoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (GO)",
+      "irt": 0.1393,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1813,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (MG)",
+      "irt": 0.158,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.2055,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (MS)",
+      "irt": 0.1348,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1736,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (MT)",
+      "irt": 0.1222,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1578,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (SP)",
+      "irt": 0.1538,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1935,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Farelo de soja × boi gordo (GO)",
+      "irt": 5.2888,
+      "casas": 2,
+      "ler": "@ de boi por tonelada de farelo",
+      "media": 5.5272,
+      "meses": 22,
+      "sinal": "normal",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Farelo de soja × boi gordo (MT)",
+      "irt": 5.1685,
+      "casas": 2,
+      "ler": "@ de boi por tonelada de farelo",
+      "media": 5.2377,
+      "meses": 22,
+      "sinal": "normal",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Farelo de soja × boi gordo (SP)",
+      "irt": 5.4669,
+      "casas": 2,
+      "ler": "@ de boi por tonelada de farelo",
+      "media": 5.5215,
+      "meses": 22,
+      "sinal": "normal",
       "conferir": false
     },
     {
@@ -94,6 +190,28 @@
       "meses": 23,
       "sinal": "desfavoravel",
       "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de leite",
+      "relacao": "Milho × leite (GO)",
+      "irt": 19.5485,
+      "casas": 2,
+      "ler": "litros de leite por saca de milho",
+      "media": 22.0301,
+      "meses": 23,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de leite",
+      "relacao": "Farelo de soja × leite (GO)",
+      "irt": 742.0149,
+      "casas": 1,
+      "ler": "litros de leite por tonelada de farelo",
+      "media": 682.3596,
+      "meses": 23,
+      "sinal": "desfavoravel",
+      "conferir": false
     }
   ],
   "precos": {
@@ -124,6 +242,13 @@
       "unidade": "R$/dúzia",
       "casas": 2,
       "variacao": -0.9
+    },
+    "leite": {
+      "nome": "Leite DF",
+      "valor": 2.61,
+      "unidade": "R$/litro",
+      "casas": 2,
+      "variacao": -1.14
     },
     "frango": {
       "nome": "Frango vivo GO",
@@ -192,7 +317,7 @@
         0.1786,
         0.1798,
         null,
-        null
+        0.1538
       ],
       "Milho × frango vivo (GO)": [
         8.9951,
@@ -237,7 +362,7 @@
         18.6469,
         20.2813,
         19.7338,
-        null
+        19.5485
       ]
     },
     "precos": {
@@ -299,7 +424,7 @@
         2.73,
         2.76,
         2.64,
-        null
+        2.61
       ]
     }
   },
@@ -319,22 +444,6 @@
   "pendentes": [
     {
       "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (GO)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (MG)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (MS)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (MT)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
       "relacao": "Milho × boi gordo (PR)"
     },
     {
@@ -343,53 +452,10 @@
     },
     {
       "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (SP)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Farelo de soja × boi gordo (GO)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Farelo de soja × boi gordo (MT)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
       "relacao": "Farelo de soja × boi gordo (SC)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Farelo de soja × boi gordo (SP)"
-    },
-    {
-      "cadeia": "Bovinocultura de leite",
-      "relacao": "Milho × leite (GO)"
-    },
-    {
-      "cadeia": "Bovinocultura de leite",
-      "relacao": "Farelo de soja × leite (GO)"
     }
   ],
-  "alertas": [
-    {
-      "tipo": "pendente",
-      "campo": "lego",
-      "mes": "nov/26",
-      "texto": "Campo lego lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "scb_spbar",
-      "mes": "nov/26",
-      "texto": "Campo scb_spbar lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    },
-    {
-      "tipo": "pendente",
-      "campo": "ledf",
-      "mes": "nov/26",
-      "texto": "Campo ledf lançado nos meses anteriores e ainda sem valor em nov/26 (lançamento pendente; o portal mostra a relação como em atualização)."
-    }
-  ],
+  "alertas": [],
   "gta": {
     "mes": "nov/26",
     "inicio_ano": "jan/26",
