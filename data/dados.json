@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T17:14-03:00",
+  "atualizado_em": "2026-12-24T22:22-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -659,32 +659,39 @@
   },
   "noticias": [
     {
-      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-24",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61227/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-no-tocantins.htm"
+      "titulo": "Calor deve levar máximas a 35 °C em duas cidades de SC na quinta-feira (31)",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/sc/calor-deve-levar-maximas-a-35-c-em-duas-cidades-de-sc-na-quinta-feira-31-2/"
     },
     {
-      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "titulo": "Onda de calor deve levar máximas a 36°C em dois municípios de Roraima",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/rr/onda-de-calor-deve-levar-maximas-a-36c-em-dois-municipios-de-roraima/"
+    },
+    {
+      "titulo": "Calor deve levar máximas a 35 °C em duas cidades de SC na quinta-feira (31)",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/calor-deve-levar-maximas-a-35-c-em-duas-cidades-de-sc-na-quinta-feira-31/"
+    },
+    {
+      "titulo": "Você viu? Nova banana resiste a doenças e tem cachos acima de 30 quilos",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/"
+      "link": "https://www.canalrural.com.br/agricultura/voce-viu-nova-banana-resiste-a-doencas-e-tem-cachos-acima-de-30-quilos/"
     },
     {
-      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "titulo": "Onda de calor deve levar máximas a 39 °C em 19 municípios de Mato Grosso",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura/"
-    },
-    {
-      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/"
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/onda-de-calor-deve-levar-maximas-a-39-c-em-19-municipios-de-mato-grosso/"
     },
     {
       "titulo": "Brasil registra primeiro herbicida biológico para combater plantas daninhas",
@@ -750,6 +757,34 @@
       "link": "https://www.agrolink.com.br/noticias/topo-da-soja-tem-cobertura-35-vezes-maior-que-o-baixeiro_522760.html"
     },
     {
+      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-24",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61227/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-no-tocantins.htm"
+    },
+    {
+      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/"
+    },
+    {
+      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura/"
+    },
+    {
+      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/"
+    },
+    {
       "titulo": "Calor predomina no país e temperaturas ficam até 5 °C acima da média",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
@@ -792,34 +827,6 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151812791/projeto-evitar-fogo-rende-medalha-amigo-do-bombeiro-a-embrapa-roraima"
     },
     {
-      "titulo": "Mercado do boi gordo firme em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "ECR 2027 – Baseado em fatos rurais. Qualquer semelhança não é mera coincidência",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61223/ecr-2027-baseado-em-fatos-rurais-qualquer-semelhanca-nao-e-mera-coincidencia.htm"
-    },
-    {
-      "titulo": "Fique Sabendo - A alta da cotação do bezerro tende a continuar em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61222/fique-sabendo-a-alta-da-cotacao-do-bezerro-tende-a-continuar-em-2027.htm"
-    },
-    {
-      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-23",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
-    },
-    {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -858,18 +865,11 @@
       "validade": "2026-12-28"
     },
     {
-      "titulo": "Quantos gramas de proteína tem um ovo? Entenda o que explica a febre de contar proteínas e se isso vale para você",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-23",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/23/quantos-gramas-de-proteina-tem-um-ovo-entenda-o-que-explica-a-febre-de-contar-proteinas-e-se-isso-vale-para-voce.ghtml"
-    },
-    {
-      "titulo": "Mercado do boi gordo: estabilidade em São Paulo",
+      "titulo": "Mercado do boi gordo firme em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-23",
       "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61219/mercado-do-boi-gordo-estabilidade-em-sao-paulo.htm"
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
     },
     {
       "titulo": "Queda nos preços do suíno agrava perdas do produtor",
@@ -928,46 +928,18 @@
       "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
     },
     {
-      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
-      "veiculo": "Scot Consultoria",
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
       "data": "2026-12-24",
       "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
+      "link": "https://www.canalrural.com.br/economia/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-7/"
     },
     {
       "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/"
-    },
-    {
-      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/"
-    },
-    {
-      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/"
-    },
-    {
-      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/diversos/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-2/"
-    },
-    {
-      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-2/"
+      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-6/"
     },
     {
       "titulo": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
@@ -1012,6 +984,48 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml"
     },
     {
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
+    },
+    {
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-4/"
+    },
+    {
+      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/politica/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-3/"
+    },
+    {
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-3/"
+    },
+    {
+      "titulo": "Trump sanciona Farm Bill com E15 liberado o ano todo nos EUA",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/diversos/trump-sanciona-farm-bill-com-e15-liberado-o-ano-todo-nos-eua-2/"
+    },
+    {
+      "titulo": "Transporte ferroviário de grãos nos EUA sobe 2% na semana até 12 de dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-24",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/transporte-ferroviario-de-graos-nos-eua-sobe-2-na-semana-ate-12-de-dezembro-2/"
+    },
+    {
       "titulo": "USDA eleva projeção da safra de milho do Brasil para 146 milhões de toneladas em 2026/27",
       "veiculo": "Canal Rural",
       "data": "2026-12-24",
@@ -1052,20 +1066,6 @@
       "data": "2026-12-23",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/brasil-supera-eua-e-china-em-avanco-nas-exportacoes_522754.html"
-    },
-    {
-      "titulo": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml"
-    },
-    {
-      "titulo": "VÍDEO: Milei imita choro para provocar oposição, e parlamentares deixam sessão na Argentina",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/23/milei-choro-provocar-oposicao-parlamentares-sessao-camara-argentina.ghtml"
     }
   ],
   "cartoes": [
