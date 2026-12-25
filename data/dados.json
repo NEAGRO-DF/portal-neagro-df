@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T14:14-03:00",
+  "atualizado_em": "2026-12-25T17:07-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -674,6 +674,13 @@
       "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151556080/prosa-rural---processo-com-leveduras-nativas-aprimora-a-qualidade-dos-vinhos-syrah-no-semiarido"
     },
     {
+      "titulo": "Mercado do boi gordo firme em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-25",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61224/mercado-do-boi-gordo-firme-em-sao-paulo.htm"
+    },
+    {
       "titulo": "ECR 2027 – Baseado em fatos rurais. Qualquer semelhança não é mera coincidência",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-25",
@@ -695,11 +702,53 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
     },
     {
+      "titulo": "Chuvas deixam 63 municípios de Mato Grosso do Sul com inundações",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/chuvas-deixam-63-municipios-de-mato-grosso-do-sul-com-inundacoes/"
+    },
+    {
+      "titulo": "Café brasileiro terá de superar desafios tributários, trabalhistas e logísticos em 2027",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/cafe/cafe-brasileiro-tera-de-superar-desafios-tributarios-trabalhistas-e-logisticos-em-2027/"
+    },
+    {
+      "titulo": "O mundo é vítima da mediocridade de seus líderes",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/opiniao-noticias/o-mundo-e-vitima-da-mediocridade-de-seus-lideres/"
+    },
+    {
+      "titulo": "Soja no Norte do Paraná tem bom desenvolvimento, apesar do excesso de chuva",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/parana-3/soja-no-norte-do-parana-tem-bom-desenvolvimento-apesar-do-excesso-de-chuva/"
+    },
+    {
       "titulo": "MT fecha 2026 com recordes na produção de soja e salto na demanda da indústria de biodiesel",
       "veiculo": "Canal Rural",
       "data": "2026-12-25",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/"
+    },
+    {
+      "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-25",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml"
+    },
+    {
+      "titulo": "Temporal atinge lavoura de milho em Dom Feliciano (RS)",
+      "veiculo": "Agrolink",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/temporal-atinge-lavoura-de-milho-em-dom-feliciano--rs-_522794.html"
     },
     {
       "titulo": "Árvore de Natal natural: quanto tempo leva para crescer?",
@@ -728,20 +777,6 @@
       "data": "2026-12-25",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/previsao-do-tempo/previsao-do-tempo-natal-tera-temporais-e-calor-de-quase-40c-saiba-onde/"
-    },
-    {
-      "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-25",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml"
-    },
-    {
-      "titulo": "Temporal atinge lavoura de milho em Dom Feliciano (RS)",
-      "veiculo": "Agrolink",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/temporal-atinge-lavoura-de-milho-em-dom-feliciano--rs-_522794.html"
     },
     {
       "titulo": "Calor deve levar máximas a 35 °C em duas cidades de SC na quinta-feira (31)",
@@ -835,41 +870,6 @@
       "link": "https://www.canalrural.com.br/agricultura/voce-viu-nova-banana-resiste-a-doencas-e-tem-cachos-acima-de-30-quilos/"
     },
     {
-      "titulo": "Onda de calor deve levar máximas a 39 °C em 19 municípios de Mato Grosso",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/onda-de-calor-deve-levar-maximas-a-39-c-em-19-municipios-de-mato-grosso/"
-    },
-    {
-      "titulo": "Topo da soja tem cobertura 35 vezes maior que o baixeiro",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/topo-da-soja-tem-cobertura-35-vezes-maior-que-o-baixeiro_522760.html"
-    },
-    {
-      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura-2/"
-    },
-    {
-      "titulo": "França volta a ficar livre de gripe aviária, informa ministra da Agricultura",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/franca-volta-a-ficar-livre-de-gripe-aviaria-informa-ministra-da-agricultura/"
-    },
-    {
-      "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/decreto-que-fixa-salario-minimo-em-r-1-743-e-publicado/"
-    },
-    {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -931,6 +931,13 @@
       "data": "2026-10-08",
       "tema": "Suinocultura",
       "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
+    },
+    {
+      "titulo": "Boi gordo pode começar 2027 com 16% da cota de carne à China comprometida",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/pecuaria/boi-gordo-pode-comecar-2027-com-16-da-cota-de-carne-a-china-comprometida/"
     },
     {
       "titulo": "El Niño: meteorologista prevê calor de 42 °C e excesso de chuva no Brasil em 2027",
@@ -1064,13 +1071,6 @@
       "data": "2026-12-24",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/plantio-de-milho-na-argentina-atinge-752-da-area-prevista/"
-    },
-    {
-      "titulo": "Embrapa Agropecuária Oeste consolida intercâmbio científico e parcerias internacionais em 2026",
-      "veiculo": "Embrapa",
-      "data": "2026-12-23",
-      "tema": "Internacional",
-      "link": "https://www.embrapa.br/busca-de-noticias/-/noticia/151820120/embrapa-agropecuaria-oeste-consolida-intercambio-cientifico-e-parcerias-internacionais-em-2026"
     }
   ],
   "cartoes": [
