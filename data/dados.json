@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25T17:07-03:00",
+  "atualizado_em": "2026-12-25T22:13-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -702,11 +702,53 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
     },
     {
+      "titulo": "Piauí deve registrar máximas de 39°C no domingo (27)",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/pi/piaui-deve-registrar-maximas-de-39c-no-domingo-27/"
+    },
+    {
+      "titulo": "Onda de calor deve levar máximas de até 39 °C a 14 municípios de São Paulo",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-14-municipios-de-sao-paulo/"
+    },
+    {
+      "titulo": "Até que idade um touro é produtivo? Especialista responde",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/ate-que-idade-um-touro-e-produtivo-especialista-responde/"
+    },
+    {
+      "titulo": "Festas impulsionam mercado de flores; produção exige até três anos",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/"
+    },
+    {
       "titulo": "Chuvas deixam 63 municípios de Mato Grosso do Sul com inundações",
       "veiculo": "Canal Rural",
       "data": "2026-12-25",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/diversos/chuvas-deixam-63-municipios-de-mato-grosso-do-sul-com-inundacoes/"
+    },
+    {
+      "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-25",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml"
+    },
+    {
+      "titulo": "Temporal atinge lavoura de milho em Dom Feliciano (RS)",
+      "veiculo": "Agrolink",
+      "data": "2026-12-25",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/temporal-atinge-lavoura-de-milho-em-dom-feliciano--rs-_522794.html"
     },
     {
       "titulo": "Café brasileiro terá de superar desafios tributários, trabalhistas e logísticos em 2027",
@@ -735,20 +777,6 @@
       "data": "2026-12-25",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/soja/mt-fecha-2026-com-recordes-na-producao-de-soja-e-salto-na-demanda-da-industria-de-biodiesel/"
-    },
-    {
-      "titulo": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-25",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml"
-    },
-    {
-      "titulo": "Temporal atinge lavoura de milho em Dom Feliciano (RS)",
-      "veiculo": "Agrolink",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/temporal-atinge-lavoura-de-milho-em-dom-feliciano--rs-_522794.html"
     },
     {
       "titulo": "Árvore de Natal natural: quanto tempo leva para crescer?",
@@ -840,34 +868,6 @@
       "data": "2026-12-24",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/frente-fria-traz-intensa-mudanca-do-tempo-com-temporais-severos--chuvas-de-200-mm-e-ventos-de-100-km-h_522779.html"
-    },
-    {
-      "titulo": "Milho no Sul: preços vão a R$ 70 e negócios seguem travados",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-no-sul--precos-vao-a-r--70-e-negocios-seguem-travados_522781.html"
-    },
-    {
-      "titulo": "Soja trava no Sul e calor preocupa lavouras no Centro-Oeste",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-trava-no-sul-e-calor-preocupa-lavouras-no-centro-oeste_522773.html"
-    },
-    {
-      "titulo": "Chuvas em MS: como fica o escoamento da safra de soja?",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/chuvas-em-ms--como-fica-o-escoamento-da-safra-de-soja-_522771.html"
-    },
-    {
-      "titulo": "Você viu? Nova banana resiste a doenças e tem cachos acima de 30 quilos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-24",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/voce-viu-nova-banana-resiste-a-doencas-e-tem-cachos-acima-de-30-quilos/"
     },
     {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
