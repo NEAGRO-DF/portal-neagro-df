@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T17:49-03:00",
+  "atualizado_em": "2026-12-28T20:58-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 395.2,
+      "valor": 396.0,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "23/12/2026",
-      "variacao_pct": 0.3,
-      "variacao_desc": "sobre 22/12/2026",
+      "referencia": "28/12/2026",
+      "variacao_pct": 0.2,
+      "variacao_desc": "sobre 23/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 160.64,
+      "valor": 159.44,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "23/12/2026",
-      "variacao_pct": -1.48,
-      "variacao_desc": "sobre 22/12/2026",
+      "referencia": "28/12/2026",
+      "variacao_pct": -0.75,
+      "variacao_desc": "sobre 23/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 65.92,
+      "valor": 65.88,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "23/12/2026",
-      "variacao_pct": 0.08,
-      "variacao_desc": "sobre 22/12/2026",
+      "referencia": "28/12/2026",
+      "variacao_pct": -0.06,
+      "variacao_desc": "sobre 23/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -682,6 +682,34 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61228/semana-comeca-com-cotacoes-estaveis-e-poucos-negocios-no-mercado-do-boi-gordo-em-sao-paulo.htm"
     },
     {
+      "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-28",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61227/fique-sabendo-cotacoes-de-bovinos-nelore-destinados-a-reposicao-no-tocantins.htm"
+    },
+    {
+      "titulo": "Arroba do boi gordo inicia a semana em movimento de alta; veja cotações",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/"
+    },
+    {
+      "titulo": "Queda de energia mata centenas de tilápias e causa prejuízo de R$ 400 mil a produtores",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/parana/queda-de-energia-mata-centenas-de-tilapias-e-causa-prejuizo-de-r-400-mil-a-produtores/"
+    },
+    {
+      "titulo": "BNDES aprova R$ 40 milhões para tecnologias que prometem reduzir perdas no campo",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-40-milhoes-para-tecnologias-que-prometem-reduzir-perdas-no-campo/"
+    },
+    {
       "titulo": "Alerta de tempestade para o Sul com ventos de até 100 km/h é publicado pelo Inmet",
       "veiculo": "Canal Rural",
       "data": "2026-12-28",
@@ -694,27 +722,6 @@
       "data": "2026-12-28",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/economia/tesouro-adia-para-2031-pico-da-divida-bruta-e-projeta-dbgg-em-921-do-pib/"
-    },
-    {
-      "titulo": "Adiamento da reforma tributária alivia empresas, mas prazo preocupa",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-prazo-preocupa/"
-    },
-    {
-      "titulo": "Onda de calor vai acabar? Frente fria tem data para chegar e aliviar temperaturas em diferentes estados; veja quando e onde",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-vai-acabar-frente-fria-tem-data-para-chegar-e-aliviar-temperaturas-em-diferentes-estados-veja-quando-e-onde/"
-    },
-    {
-      "titulo": "‘Animais estão passando sede’, alerta produtor após 6 dias sem energia em MS",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/animais-estao-passando-sede-alerta-produtor-apos-6-dias-sem-energia-em-ms/"
     },
     {
       "titulo": "Após recuperação dos preços em 2026, cadeia produtiva do arroz em SC projeta novos desafios para 2027",
@@ -750,6 +757,27 @@
       "data": "2026-12-28",
       "tema": "Mercado",
       "link": "https://www.agrolink.com.br/noticias/soja-26-27--plantio-chega-a-95-4---mas-clima-preocupa_522811.html"
+    },
+    {
+      "titulo": "Adiamento da reforma tributária alivia empresas, mas prazo preocupa",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-prazo-preocupa/"
+    },
+    {
+      "titulo": "Onda de calor vai acabar? Frente fria tem data para chegar e aliviar temperaturas em diferentes estados; veja quando e onde",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/onda-de-calor-vai-acabar-frente-fria-tem-data-para-chegar-e-aliviar-temperaturas-em-diferentes-estados-veja-quando-e-onde/"
+    },
+    {
+      "titulo": "‘Animais estão passando sede’, alerta produtor após 6 dias sem energia em MS",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/animais-estao-passando-sede-alerta-produtor-apos-6-dias-sem-energia-em-ms/"
     },
     {
       "titulo": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
@@ -845,34 +873,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/pi/piaui-deve-registrar-maximas-de-39c-no-domingo-27/"
     },
     {
-      "titulo": "Onda de calor deve levar máximas de até 39 °C a 14 municípios de São Paulo",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-levar-maximas-de-ate-39-c-a-14-municipios-de-sao-paulo/"
-    },
-    {
-      "titulo": "Até que idade um touro é produtivo? Especialista responde",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/ate-que-idade-um-touro-e-produtivo-especialista-responde/"
-    },
-    {
-      "titulo": "Festas impulsionam mercado de flores; produção exige até três anos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/natal-e-ano-novo-impulsionam-mercado-de-flores-producao-exige-ate-tres-anos/"
-    },
-    {
-      "titulo": "Chuvas deixam 63 municípios de Mato Grosso do Sul com inundações",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-25",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/chuvas-deixam-63-municipios-de-mato-grosso-do-sul-com-inundacoes/"
-    },
-    {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
       "veiculo": "Canal Rural",
       "data": "2026-12-23",
@@ -936,25 +936,39 @@
       "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
     },
     {
+      "titulo": "Brasil pode ganhar espaço no mercado global de etanol com avanço do E15 nos EUA",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/nacional/brasil-pode-ganhar-espaco-no-mercado-global-de-etanol-com-avanco-do-e15-nos-eua/"
+    },
+    {
+      "titulo": "Ibovespa fecha estável e dólar comercial sobe 0,57%",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/"
+    },
+    {
+      "titulo": "Juros futuros sobem com foco em gasolina e repercussão de ataque dos EUA a Cuba",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-com-foco-em-gasolina-e-repercussao-de-ataque-dos-eua-a-cuba/"
+    },
+    {
+      "titulo": "Soja despenca em Chicago após ameaça de Trump sobre compras da China e derruba preços no Brasil",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-despenca-em-chicago-apos-ameaca-de-trump-sobre-compras-da-china-e-derruba-precos-no-brasil/"
+    },
+    {
       "titulo": "Petróleo fecha em queda com foco em estoques e baixa liquidez",
       "veiculo": "Canal Rural",
       "data": "2026-12-28",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-estoques-e-baixa-liquidez/"
-    },
-    {
-      "titulo": "Argentina atinge 90% da cota de exportação de carne bovina para a China",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/pecuaria/argentina-atinge-90-da-cota-de-exportacao-de-carne-bovina-para-a-china/"
-    },
-    {
-      "titulo": "Queda na produção de carne nos EUA e na Austrália deve favorecer Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/pecuaria/queda-na-producao-de-carne-nos-eua-e-na-australia-deve-favorecer-brasil/"
     },
     {
       "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
@@ -990,6 +1004,20 @@
       "data": "2026-12-28",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-dos-eua-a-cuba-provoca-cancelamento-de-voos-e-restricoes-no-espaco-aereo-da-ilha.ghtml"
+    },
+    {
+      "titulo": "Argentina atinge 90% da cota de exportação de carne bovina para a China",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/pecuaria/argentina-atinge-90-da-cota-de-exportacao-de-carne-bovina-para-a-china/"
+    },
+    {
+      "titulo": "Queda na produção de carne nos EUA e na Austrália deve favorecer Brasil",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-28",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/pecuaria/queda-na-producao-de-carne-nos-eua-e-na-australia-deve-favorecer-brasil/"
     },
     {
       "titulo": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
@@ -1046,34 +1074,6 @@
       "data": "2026-12-24",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/eua-ampliam-apoio-as-exportacoes-e-miram-o-mercado-do-arroz_522787.html"
-    },
-    {
-      "titulo": "Trigo na Argentina atrasa 16 pontos e colheita chega a 68%",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/trigo-na-argentina-atrasa-16-pontos-e-colheita-chega-a-68-_522783.html"
-    },
-    {
-      "titulo": "Falta trigo de qualidade no Sul e importação ganha espaço",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/falta-trigo-de-qualidade-no-sul-e-importacao-ganha-espaco_522782.html"
-    },
-    {
-      "titulo": "Preço global do trigo cai 7% e toca mínima de 4 meses",
-      "veiculo": "Agrolink",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/preco-global-do-trigo-cai-7--e-toca-minima-de-4-meses_522757.html"
-    },
-    {
-      "titulo": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-24",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml"
     }
   ],
   "cartoes": [
@@ -1498,6 +1498,27 @@
           ],
           "linhas": [
             [
+              "Carcaça bovina (classe R3)",
+              612.76,
+              "€/100Kg",
+              "14/12/2026",
+              -5.8
+            ],
+            [
+              "Carcaça suína (classe E)",
+              139.22,
+              "100 KG",
+              "14/12/2026",
+              -14.9
+            ],
+            [
+              "Frango inteiro",
+              598.13,
+              "national currency/100kg",
+              "14/12/2026",
+              -3.5
+            ],
+            [
               "Leite cru ao produtor",
               47.44,
               "100KG",
@@ -1505,7 +1526,7 @@
               6.6
             ]
           ],
-          "nota": "Sem dados recentes para: Carcaça bovina (classe R3), Carcaça suína (classe E), Frango inteiro.",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
