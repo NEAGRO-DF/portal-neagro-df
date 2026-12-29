@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T14:58-03:00",
+  "atualizado_em": "2026-12-29T18:34-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -675,39 +675,74 @@
       "validade": "2026-12-30"
     },
     {
-      "titulo": "Agro perde 202 mil trabalhadores em três meses, aponta IBGE",
-      "veiculo": "Canal Rural",
+      "titulo": "Mapa inclui suco de uva integral tinto na PGPM após proposta da Conab",
+      "veiculo": "Conab",
       "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/agro-perde-202-mil-trabalhadores-em-tres-meses-aponta-ibge/"
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/mapa-inclui-suco-de-uva-integral-tinto-na-pgpm-apos-proposta-da-conab"
     },
     {
-      "titulo": "BNDES aprova R$ 198 milhões para transformar pastagens degradadas em lavouras de cacau",
-      "veiculo": "Canal Rural",
+      "titulo": "Três razões para participar do Encontro de Confinamento e Recriadores da Scot Consultoria em 2027",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-198-milhoes-para-transformar-pastagens-degradadas-em-lavouras-de-cacau/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61232/tres-razoes-para-participar-do-encontro-de-confinamento-e-recriadores-da-scot-consultoria-em-2027.htm"
     },
     {
-      "titulo": "Chile condiciona retomada de mina da Anglo American a garantias de segurança",
-      "veiculo": "Canal Rural",
+      "titulo": "Preços do boi gordo firmes em São Paulo",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/chile-condiciona-retomada-de-mina-da-anglo-american-a-garantias-de-seguranca/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61231/precos-do-boi-gordo-firmes-em-sao-paulo.htm"
     },
     {
-      "titulo": "Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lideram",
-      "veiculo": "Canal Rural",
+      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/plantio-de-soja-chega-a-96-no-brasil-mas-avanco-ainda-e-desigual-veja-estados-que-lideram/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
     },
     {
-      "titulo": "Combate a incêndios em Porto de Moz recebe seis aviões no Pará",
+      "titulo": "‘Perdi 100% da soja’: produtor do RS relata drama após enchentes que alagaram lavouras",
       "veiculo": "Canal Rural",
       "data": "2026-12-29",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/combate-a-incendios-em-porto-de-moz-recebe-seis-avioes-no-para/"
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/"
+    },
+    {
+      "titulo": "Mapa inclui suco de uva integral tinto na política de preços mínimos",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/mapa-inclui-suco-de-uva-integral-tinto-na-politica-de-precos-minimos/"
+    },
+    {
+      "titulo": "Preço do etanol sobe em 17 estados e no Distrito Federal, aponta ANP",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-17-estados-e-no-distrito-federal-aponta-anp/"
+    },
+    {
+      "titulo": "Contratação de caminhoneiro autônomo pode gerar crédito de R$ 434 a cada R$ 10 mil em frete",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/contratacao-de-caminhoneiro-autonomo-pode-gerar-credito-de-r-434-a-cada-r-10-mil-em-frete/"
+    },
+    {
+      "titulo": "Ministério da Agricultura adia para 2029 adequação sanitária de granjas de suínos",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/aves-e-suinos/ministerio-da-agricultura-adia-para-2029-adequacao-sanitaria-de-granjas-de-suinos/"
+    },
+    {
+      "titulo": "Conseleite/RS projeta leite a R$ 2,2815 por litro em dezembro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/pecuaria/conseleite-rs-projeta-leite-a-r-22815-por-litro-em-dezembro/"
     },
     {
       "titulo": "Safra 26/27 exige atenção a fungicida fora do mercado",
@@ -760,6 +795,41 @@
       "validade": "2026-12-29"
     },
     {
+      "titulo": "Agro perde 202 mil trabalhadores em três meses, aponta IBGE",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/agro-perde-202-mil-trabalhadores-em-tres-meses-aponta-ibge/"
+    },
+    {
+      "titulo": "BNDES aprova R$ 198 milhões para transformar pastagens degradadas em lavouras de cacau",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-198-milhoes-para-transformar-pastagens-degradadas-em-lavouras-de-cacau/"
+    },
+    {
+      "titulo": "Chile condiciona retomada de mina da Anglo American a garantias de segurança",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/chile-condiciona-retomada-de-mina-da-anglo-american-a-garantias-de-seguranca/"
+    },
+    {
+      "titulo": "Plantio de soja chega a 96% no Brasil, mas avanço ainda é desigual; veja estados que lideram",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-soja-chega-a-96-no-brasil-mas-avanco-ainda-e-desigual-veja-estados-que-lideram/"
+    },
+    {
+      "titulo": "Combate a incêndios em Porto de Moz recebe seis aviões no Pará",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/combate-a-incendios-em-porto-de-moz-recebe-seis-avioes-no-para/"
+    },
+    {
       "titulo": "Calor deve levar máximas a 40 °C em três cidades de Mato Grosso do Sul",
       "veiculo": "Canal Rural",
       "data": "2026-12-29",
@@ -800,76 +870,6 @@
       "data": "2026-12-28",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/"
-    },
-    {
-      "titulo": "Queda de energia mata centenas de tilápias e causa prejuízo de R$ 400 mil a produtores",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/parana/queda-de-energia-mata-centenas-de-tilapias-e-causa-prejuizo-de-r-400-mil-a-produtores/"
-    },
-    {
-      "titulo": "Após recuperação dos preços em 2026, cadeia produtiva do arroz em SC projeta novos desafios para 2027",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/apos-recuperacao-dos-precos-em-2026--cadeia-produtiva-do-arroz-em-sc-projeta-novos-desafios-para-2027_522821.html"
-    },
-    {
-      "titulo": "Soja após cobertura rende 33 sacas a mais em ano seco",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-apos-cobertura-rende-33-sacas-a-mais-em-ano-seco_522815.html"
-    },
-    {
-      "titulo": "Etanol de milho atrai R$ 11,85 bi em 9 projetos no Brasil",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/etanol-de-milho-atrai-r--11-85-bi-em-9-projetos-no-brasil_522814.html"
-    },
-    {
-      "titulo": "Trigo no Sul vale até 38% mais que um ano atrás",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/trigo-no-sul-vale-ate-38--mais-que-um-ano-atras_522813.html"
-    },
-    {
-      "titulo": "Soja 26/27: plantio chega a 95,4%, mas clima preocupa",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-26-27--plantio-chega-a-95-4---mas-clima-preocupa_522811.html"
-    },
-    {
-      "titulo": "BNDES aprova R$ 40 milhões para tecnologias que prometem reduzir perdas no campo",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-40-milhoes-para-tecnologias-que-prometem-reduzir-perdas-no-campo/"
-    },
-    {
-      "titulo": "Alerta de tempestade para o Sul com ventos de até 100 km/h é publicado pelo Inmet",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/alerta-de-tempestade-para-o-sul-com-ventos-de-ate-100-km-h-e-publicado-pelo-inmet/"
-    },
-    {
-      "titulo": "Tesouro adia para 2031 pico da dívida bruta e projeta DBGG em 92,1% do PIB",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/tesouro-adia-para-2031-pico-da-divida-bruta-e-projeta-dbgg-em-921-do-pib/"
-    },
-    {
-      "titulo": "Adiamento da reforma tributária alivia empresas, mas prazo preocupa",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-prazo-preocupa/"
     },
     {
       "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
@@ -942,18 +942,39 @@
       "link": "https://www.scotconsultoria.com.br/noticias/cartas/61229/carta-graos-e-agricultura-a-cotacao-da-soja-recua-na-segunda-quinzena-de-dezembro-com-dolar-e-premio-menores.htm"
     },
     {
-      "titulo": "EUA criticam EUDR e citam risco para exportações agrícolas",
-      "veiculo": "Canal Rural",
+      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-29",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/eua-criticam-eudr-e-citam-risco-para-exportacoes-agricolas/"
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
-      "titulo": "Ucrânia destina US$ 4,874 milhões para financiar produção agrícola",
+      "titulo": "El Niño perde força no primeiro semestre de 2027 e La Niña avança no segundo",
       "veiculo": "Canal Rural",
       "data": "2026-12-29",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/ucrania-destina-us-4874-milhoes-para-financiar-producao-agricola/"
+      "link": "https://www.canalrural.com.br/agricultura/el-nino-perde-forca-no-primeiro-semestre-de-2027-e-la-nina-avanca-no-segundo/"
+    },
+    {
+      "titulo": "Petróleo fecha em queda com foco em tensões geopolíticas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-tensoes-geopoliticas/"
+    },
+    {
+      "titulo": "Receita define habilitação para suspensão de IBS e CBS em operações de exportação",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/receita-define-habilitacao-para-suspensao-de-ibs-e-cbs-em-operacoes-de-exportacao/"
+    },
+    {
+      "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml"
     },
     {
       "titulo": "China compra soja dos EUA e Brasil deve ficar atento",
@@ -1005,6 +1026,20 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml"
     },
     {
+      "titulo": "EUA criticam EUDR e citam risco para exportações agrícolas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/eua-criticam-eudr-e-citam-risco-para-exportacoes-agricolas/"
+    },
+    {
+      "titulo": "Ucrânia destina US$ 4,874 milhões para financiar produção agrícola",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/ucrania-destina-us-4874-milhoes-para-financiar-producao-agricola/"
+    },
+    {
       "titulo": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
       "veiculo": "g1 Agronegócios",
       "data": "2026-12-28",
@@ -1038,41 +1073,6 @@
       "data": "2026-12-28",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/28/ataque-dos-eua-a-cuba-provoca-cancelamento-de-voos-e-restricoes-no-espaco-aereo-da-ilha.ghtml"
-    },
-    {
-      "titulo": "Brasil pode ganhar espaço no mercado global de etanol com avanço do E15 nos EUA",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/nacional/brasil-pode-ganhar-espaco-no-mercado-global-de-etanol-com-avanco-do-e15-nos-eua/"
-    },
-    {
-      "titulo": "Ibovespa fecha estável e dólar comercial sobe 0,57%",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/ibovespa-fecha-estavel-e-dolar-comercial-sobe-057/"
-    },
-    {
-      "titulo": "Juros futuros sobem com foco em gasolina e repercussão de ataque dos EUA a Cuba",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/juros-futuros-sobem-com-foco-em-gasolina-e-repercussao-de-ataque-dos-eua-a-cuba/"
-    },
-    {
-      "titulo": "Soja despenca em Chicago após ameaça de Trump sobre compras da China e derruba preços no Brasil",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-despenca-em-chicago-apos-ameaca-de-trump-sobre-compras-da-china-e-derruba-precos-no-brasil/"
-    },
-    {
-      "titulo": "Petróleo fecha em queda com foco em estoques e baixa liquidez",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-estoques-e-baixa-liquidez/"
     }
   ],
   "cartoes": [
@@ -1504,21 +1504,14 @@
               10.3
             ],
             [
-              "Carcaça suína (classe E)",
-              139.22,
-              "100 KG",
-              "14/12/2026",
-              -14.9
-            ],
-            [
-              "Frango inteiro",
-              251.36,
-              "national currency/100kg",
-              "14/12/2026",
-              -12.6
+              "Leite cru ao produtor",
+              47.46,
+              "100KG",
+              "01/11/2026",
+              -20.5
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "Sem dados recentes para: Carcaça suína (classe E), Frango inteiro.",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
