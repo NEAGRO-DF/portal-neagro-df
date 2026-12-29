@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T19:12-03:00",
+  "atualizado_em": "2026-12-29T19:18-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -752,19 +752,19 @@
       "link": "https://www.agrolink.com.br/noticias/recuperacao-da-soja-e-frete-mais-caro-pressionam-margem-nas-proteinas_522819.html"
     },
     {
-      "titulo": "Milho mantém pressão sobre custos de aves e suínos",
-      "veiculo": "Agrolink",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/alta-do-milho-na-b3-mantem-pressao-de-custo-sobre-avicultura-e-suinocultura_522818.html"
-    },
-    {
       "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-29",
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56907",
       "validade": "2026-12-29"
+    },
+    {
+      "titulo": "Milho mantém pressão sobre custos de aves e suínos",
+      "veiculo": "Agrolink",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/alta-do-milho-na-b3-mantem-pressao-de-custo-sobre-avicultura-e-suinocultura_522818.html"
     },
     {
       "titulo": "Três razões para participar do Encontro de Confinamento e Recriadores da Scot Consultoria em 2027",
@@ -872,25 +872,18 @@
       "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/"
     },
     {
-      "titulo": "Suínos: preços em queda e custos altos derrubam rentabilidade em 2026",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-23",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/suino/suinos-precos-em-queda-e-custos-altos-derrubam-rentabilidade-em-2026/"
+      "titulo": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-13",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml"
     },
     {
-      "titulo": "Queda nos preços do suíno agrava perdas do produtor",
-      "veiculo": "Agrolink",
-      "data": "2026-12-22",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/queda-nos-precos-do-suino-agrava-perdas-do-produtor_522712.html"
-    },
-    {
-      "titulo": "Suinocultura: queda nos preços e oferta elevada preocupam setor para 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-30",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/opiniao-noticias/suinocultura-queda-nos-precos-e-oferta-elevada-preocupam-setor-para-2027/"
+      "titulo": "Clima e entressafra influenciam preços de tomate e carne bovina na cesta básica de novembro",
+      "veiculo": "Conab",
+      "data": "2026-12-11",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/clima-e-entressafra-influenciam-precos-de-tomate-e-carne-bovina-na-cesta-basica-de-novembro"
     },
     {
       "titulo": "Consumo de carne de porco deve bater recorde este ano, com carne bovina mais cara, mostra relatório do Itaú",
@@ -898,41 +891,6 @@
       "data": "2026-11-30",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
-    },
-    {
-      "titulo": "Carne suína em baixa está mais competitiva do que nunca, avalia Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-26",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/carne-suina-em-baixa-esta-mais-competitiva-do-que-nunca-avalia-cepea/"
-    },
-    {
-      "titulo": "Preço do suíno vivo cai em novembro e alta do milho pressiona produtores",
-      "veiculo": "Canal Rural",
-      "data": "2026-11-19",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/preco-do-suino-vivo-cai-em-novembro-e-alta-do-milho-pressiona-produtores/"
-    },
-    {
-      "titulo": "Nas Filipinas, ministro diz estar 'otimista' com negociações e que restrição à carne suína do Brasil 'é medida de 60 dias'",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-11-14",
-      "tema": "Agronegócio",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/14/nas-filipinas-ministro-diz-estar-otimista-com-negociacoes-e-que-restricao-a-carne-suina-do-brasil-e-medida-de-60-dias.ghtml"
-    },
-    {
-      "titulo": "Suínos em alta recuperam o poder de compra do produtor, diz Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-10-15",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/suinos-em-alta-recuperam-o-poder-de-compra-do-produtor-diz-cepea/"
-    },
-    {
-      "titulo": "Preços do suíno vivo e da carne seguem em alta no início de outubro, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-10-08",
-      "tema": "Suinocultura",
-      "link": "https://www.canalrural.com.br/suino/precos-do-suino-vivo-e-da-carne-seguem-em-alta-no-inicio-de-outubro-aponta-cepea/"
     },
     {
       "titulo": "Brasil decide acionar Lei de Reciprocidade contra a UE por suspensões de carnes e mel",
