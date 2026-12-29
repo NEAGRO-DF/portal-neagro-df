@@ -182,7 +182,8 @@
     "https://drive.google.com/file/d/1xKL-86FsvkuxKuacqdhtRoujeHW3csmy/view",
     "https://drive.google.com/file/d/1xeKMSyWN9QE3wmBRHJR631xRusllubWn/view",
     "https://drive.google.com/file/d/1ybUu6G54PaM1zI0ChMhjKAdG4OXwEWMX/view",
-    "https://drive.google.com/file/d/1yjMkTOXfWBQFjhsg0NX0AZqjY_kPTY9n/view"
+    "https://drive.google.com/file/d/1yjMkTOXfWBQFjhsg0NX0AZqjY_kPTY9n/view",
+    "https://drive.google.com/file/d/1wa3B2YDQRM3UXpOCI7M8R0WCVXoArCIL/view"
   ],
   "series": [
     {
@@ -289,16 +290,17 @@
         "Caprinocultura",
         "Ovinocultura"
       ],
-      "resumo": "Caderno de Caprinocultura e Ovinocultura com os preços do cordeiro vivo e da carcaça, da carcaça caprina e do leite de cabra, o trânsito de animais pela Guia de Trânsito Animal no Distrito Federal, o comércio exterior da carne ovina e caprina e o contexto de mercado de novembro.",
+      "resumo": "Caderno de Caprinocultura e Ovinocultura com os preços do cordeiro vivo e da carcaça, da carcaça caprina e do leite de cabra, a nova relação de troca entre milho e cordeiro vivo (em teste), o trânsito de animais pela Guia de Trânsito Animal no Distrito Federal, o comércio exterior da carne ovina e caprina e o contexto de mercado de novembro.",
       "destaques": [
         "Cordeiro vivo a R$ 18,66 o quilo na média das cinco praças em novembro, alta de 3,4% no mês; no Paraná, +11,6%.",
+        "Novo IRT (em teste): a saca de milho no DF custou 3,05 kg de cordeiro vivo em novembro, 18% abaixo da média da série, sinal favorável ao produtor.",
         "Carcaça caprina a R$ 30,09 o quilo nas seis praças do Nordeste (+2,7%); Pernambuco lidera, a R$ 37,33.",
         "GTA: 170 caprinos entraram no DF em novembro, ante 43 em outubro; não houve entrada de ovinos, e 106 saíram.",
         "Déficit de US$ 3,08 milhões na carne ovina e caprina em novembro: 289,4 toneladas importadas contra 5,56 exportadas."
       ],
       "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0275-boletim-caprinocultura-e-ovinocultura-neagro-df-2026-12-29.pdf",
       "origem": "manual",
-      "pdf_original": "https://drive.google.com/file/d/1wa3B2YDQRM3UXpOCI7M8R0WCVXoArCIL/view",
+      "pdf_original": "https://drive.google.com/file/d/1la9h7G7KRJ8GB8BuS1Q51FSANLmKw8rp/view",
       "foto": "ovino",
       "etiqueta": "Boletim em destaque do mês"
     },
