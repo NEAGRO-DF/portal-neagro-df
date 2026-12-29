@@ -286,7 +286,8 @@ FOCO_RE = {"Suinocultura": r"su[ií]n|porc|lech[aã]o|peste su",
            "Bovinocultura de corte": r"\bboi\b|bovin|arroba|pecu[aá]ria de corte|bezerr|frigor",
            "Avicultura de corte": r"frango|av[ií]col|avicul|\bovos?\b|gripe avi",
            "Piscicultura": r"til[aá]pia|pescado|piscicul|peixe",
-           "Insumos": r"milho|farelo|soja|fertiliz|ureia"}
+           "Insumos": r"milho|farelo|soja|fertiliz|ureia",
+           "Caprinocultura": r"caprin|ovin|cordeiro|cabra|bode|carneiro|ovinocul|caprinocul"}
 
 
 def _foco():
