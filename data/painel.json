@@ -105,6 +105,28 @@
     },
     {
       "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (PR)",
+      "irt": 0.1366,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1719,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Milho × boi gordo (SC)",
+      "irt": 0.1494,
+      "casas": 2,
+      "ler": "@ de boi por saca de milho",
+      "media": 0.1878,
+      "meses": 22,
+      "sinal": "favoravel",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
       "relacao": "Milho × boi gordo (SP)",
       "irt": 0.1538,
       "casas": 2,
@@ -132,6 +154,17 @@
       "casas": 2,
       "ler": "@ de boi por tonelada de farelo",
       "media": 5.2377,
+      "meses": 22,
+      "sinal": "normal",
+      "conferir": false
+    },
+    {
+      "cadeia": "Bovinocultura de corte",
+      "relacao": "Farelo de soja × boi gordo (SC)",
+      "irt": 5.8529,
+      "casas": 2,
+      "ler": "@ de boi por tonelada de farelo",
+      "media": 5.9707,
       "meses": 22,
       "sinal": "normal",
       "conferir": false
@@ -441,20 +474,7 @@
   },
   "meses_registrados": 23,
   "relacoes_esperadas": 19,
-  "pendentes": [
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (PR)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Milho × boi gordo (SC)"
-    },
-    {
-      "cadeia": "Bovinocultura de corte",
-      "relacao": "Farelo de soja × boi gordo (SC)"
-    }
-  ],
+  "pendentes": [],
   "alertas": [],
   "gta": {
     "mes": "nov/26",
@@ -614,6 +634,6 @@
     "link": "",
     "endpoint": "base de dados interna do NEAGRO-DF",
     "gta_fonte": "SEAGRI-DF, GTAs emitidas e recebidas no DF, compiladas pelo NEAGRO-DF",
-    "extraido_em": "2026-12-29"
+    "extraido_em": "2026-12-30"
   }
 }
