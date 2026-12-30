@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T14:40-03:00",
+  "atualizado_em": "2026-12-30T17:54-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -667,6 +667,13 @@
       "validade": "2027-01-01"
     },
     {
+      "titulo": "Conab fecha negociação de 60 mil toneladas de milho para abastecer unidades em quatro estados",
+      "veiculo": "Conab",
+      "data": "2026-12-30",
+      "tema": "Abastecimento",
+      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fecha-negociacao-de-60-mil-toneladas-de-milho-para-abastecer-unidades-em-quatro-estados"
+    },
+    {
       "titulo": "Conab negocia contratos de opção de venda equivalentes a 128,3 mil toneladas de arroz",
       "veiculo": "Conab",
       "data": "2026-12-30",
@@ -674,11 +681,118 @@
       "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-negocia-contratos-de-opcao-de-venda-equivalentes-a-128-3-mil-toneladas-de-arroz"
     },
     {
+      "titulo": "Cotação do boi gordo sobe no mercado paulista",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-30",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61235/cotacao-do-boi-gordo-sobe-no-mercado-paulista.htm"
+    },
+    {
       "titulo": "Fique Sabendo - O peso à desmama muda conforme a região",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-30",
       "tema": "Pecuária",
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61234/fique-sabendo-o-peso-a-desmama-muda-conforme-a-regiao.htm"
+    },
+    {
+      "titulo": "Plantio de grãos de verão se aproxima da conclusão no Rio Grande do Sul",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-graos-de-verao-se-aproxima-da-conclusao-no-rio-grande-do-sul/"
+    },
+    {
+      "titulo": "Modernização do Aeroporto Sant’Ana avança com inclusão de Ponta Grossa no AmpliAR",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/modernizacao-do-aeroporto-santana-avanca-com-inclusao-de-ponta-grossa-no-ampliar/"
+    },
+    {
+      "titulo": "Adeus ao recorde? Onda de calor e falta de chuva motivam cortes na produção de soja",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/adeus-ao-recorde-onda-de-calor-e-falta-de-chuva-motivam-cortes-na-producao-de-soja/"
+    },
+    {
+      "titulo": "Inmet mantém alerta de onda de calor no Norte até segunda-feira",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/inmet-mantem-alerta-de-onda-de-calor-no-norte-ate-segunda-feira/"
+    },
+    {
+      "titulo": "ANP publica metas de redução de emissões para gás natural em 2026",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-gas-natural-em-2026/"
+    },
+    {
+      "titulo": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-30",
+      "tema": "Agronegócio",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/30/da-ordenha-ao-queijo-veja-os-cuidados-para-produzir-leite-de-qualidade.ghtml"
+    },
+    {
+      "titulo": "Produção de leite deve crescer em ritmo menor em 2027",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/producao-de-leite-deve-crescer-em-ritmo-menor-em-2027_522869.html"
+    },
+    {
+      "titulo": "Estresses podem consumir até 82% do potencial da lavoura",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/estresses-podem-consumir-ate-82--do-potencial-da-lavoura_522874.html"
+    },
+    {
+      "titulo": "Carne, leite e ovos: o que mudou da fazenda até a mesa",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/carne--leite-e-ovos--o-que-mudou-da-fazenda-ate-a-mesa_522873.html"
+    },
+    {
+      "titulo": "Queda na produção brasileira de trigo eleva preços",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/queda-na-producao-brasileira-de-trigo-eleva-precos_522867.html"
+    },
+    {
+      "titulo": "Soja, boi e algodão sobem mais de 20% em 2026",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.agrolink.com.br/noticias/soja--boi-e-algodao-sobem-mais-de-20--em-2026_522864.html"
+    },
+    {
+      "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
+      "veiculo": "Agência Brasil",
+      "data": "2026-12-30",
+      "tema": "Economia",
+      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
+    },
+    {
+      "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
+      "veiculo": "INMET",
+      "data": "2026-12-30",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56917",
+      "validade": "2026-12-30"
+    },
+    {
+      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (grande perigo)",
+      "veiculo": "INMET",
+      "data": "2026-12-30",
+      "tema": "Clima",
+      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56908",
+      "validade": "2026-12-30"
     },
     {
       "titulo": "Semana começa com cotações estáveis e poucos negócios no mercado do boi gordo em São Paulo",
@@ -723,20 +837,6 @@
       "link": "https://www.canalrural.com.br/politica/mapa-nomeia-62-aprovados-para-cargos-na-defesa-agropecuaria-2/"
     },
     {
-      "titulo": "Queda na produção brasileira de trigo eleva preços",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/queda-na-producao-brasileira-de-trigo-eleva-precos_522867.html"
-    },
-    {
-      "titulo": "Soja, boi e algodão sobem mais de 20% em 2026",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja--boi-e-algodao-sobem-mais-de-20--em-2026_522864.html"
-    },
-    {
       "titulo": "Soja cai e trigo sobe: o que move os grãos no fim do ano",
       "veiculo": "Agrolink",
       "data": "2026-12-30",
@@ -758,29 +858,6 @@
       "link": "https://www.agrolink.com.br/noticias/milho-vai-de-r--41-a-r--70--veja-o-cenario-nos-estados_522860.html"
     },
     {
-      "titulo": "Lei garante Bolsa Família a trabalhador rural contratado por safra",
-      "veiculo": "Agência Brasil",
-      "data": "2026-12-30",
-      "tema": "Economia",
-      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
-    },
-    {
-      "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
-      "veiculo": "INMET",
-      "data": "2026-12-30",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56917",
-      "validade": "2026-12-30"
-    },
-    {
-      "titulo": "Onda de Calor: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (grande perigo)",
-      "veiculo": "INMET",
-      "data": "2026-12-30",
-      "tema": "Clima",
-      "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56908",
-      "validade": "2026-12-30"
-    },
-    {
       "titulo": "BNDES aprova R$ 198,4 milhões para projeto de cacau sustentável na Bahia",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
@@ -793,83 +870,6 @@
       "data": "2026-12-30",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-4042-milhoes-para-novos-implementos-agricolas/"
-    },
-    {
-      "titulo": "Mapa inclui suco de uva integral tinto na PGPM após proposta da Conab",
-      "veiculo": "Conab",
-      "data": "2026-12-29",
-      "tema": "Abastecimento",
-      "link": "https://www.gov.br/conab/pt-br/assuntos/noticias/mapa-inclui-suco-de-uva-integral-tinto-na-pgpm-apos-proposta-da-conab"
-    },
-    {
-      "titulo": "Três razões para participar do Encontro de Confinamento e Recriadores da Scot Consultoria em 2027",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61232/tres-razoes-para-participar-do-encontro-de-confinamento-e-recriadores-da-scot-consultoria-em-2027.htm"
-    },
-    {
-      "titulo": "Preços do boi gordo firmes em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61231/precos-do-boi-gordo-firmes-em-sao-paulo.htm"
-    },
-    {
-      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
-    },
-    {
-      "titulo": "Integração lavoura pecuária - Parte 02",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61207/integracao-lavoura-pecuaria-parte-02.htm"
-    },
-    {
-      "titulo": "Arroba do boi gordo vai se despedindo de 2026 em alta; veja as cotações",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-vai-se-despedindo-de-2026-em-alta-veja-as-cotacoes/"
-    },
-    {
-      "titulo": "‘Perdi 100% da soja’: produtor do RS relata drama após enchentes que alagaram lavouras",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/perdi-100-da-soja-produtor-do-rs-relata-drama-apos-enchentes-que-alagaram-lavouras/"
-    },
-    {
-      "titulo": "Mapa inclui suco de uva integral tinto na política de preços mínimos",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/mapa-inclui-suco-de-uva-integral-tinto-na-politica-de-precos-minimos/"
-    },
-    {
-      "titulo": "Safra 26/27 exige atenção a fungicida fora do mercado",
-      "veiculo": "Agrolink",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/safra-26-27-exige-atencao-a-fungicida-fora-do-mercado_522848.html"
-    },
-    {
-      "titulo": "Seca no Matopiba corta projeção da safra de soja",
-      "veiculo": "Agrolink",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/seca-no-matopiba-corta-projecao-da-safra-de-soja_522847.html"
-    },
-    {
-      "titulo": "Milho avança no Sul, mas temporais deixam danos pontuais",
-      "veiculo": "Agrolink",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-avanca-no-sul--mas-temporais-deixam-danos-pontuais_522839.html"
     },
     {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
@@ -900,6 +900,62 @@
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
     },
     {
+      "titulo": "Preço de importação por tonelada de fertilizantes só fica abaixo de 2022",
+      "veiculo": "Scot Consultoria",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61233/preco-de-importacao-por-tonelada-de-fertilizantes-so-fica-abaixo-de-2022.htm"
+    },
+    {
+      "titulo": "Petróleo fecha em queda pela quinta sessão seguida",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-pela-quinta-sessao-seguida/"
+    },
+    {
+      "titulo": "El Niño em 2027: Embrapa orienta produtores a se prepararem para seca no Semiárido",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/el-nino-em-2027-embrapa-orienta-produtores-a-se-prepararem-para-seca-no-semiarido/"
+    },
+    {
+      "titulo": "ANP publica metas de redução de emissões para produtores e importadores de gás natural",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-produtores-e-importadores-de-gas-natural/"
+    },
+    {
+      "titulo": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
+      "veiculo": "g1 Agronegócios",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml"
+    },
+    {
+      "titulo": "Trigo puxa alta de 9% nas exportações de cereais da UE",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/trigo-puxa-alta-de-9--nas-exportacoes-de-cereais-da-ue_522872.html"
+    },
+    {
+      "titulo": "Exportações recordes sustentam preços do algodão",
+      "veiculo": "Agrolink",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.agrolink.com.br/noticias/algodao--exportacoes-recordes-impulsionam-precos_522853.html"
+    },
+    {
+      "titulo": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
+      "veiculo": "g1 Mundo",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml"
+    },
+    {
       "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
@@ -921,46 +977,11 @@
       "link": "https://www.canalrural.com.br/economia/abiec-apoia-acionamento-da-lei-de-reciprocidade-contra-restricoes-da-uniao-europeia/"
     },
     {
-      "titulo": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
-      "veiculo": "g1 Agronegócios",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml"
-    },
-    {
-      "titulo": "Exportações recordes sustentam preços do algodão",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/algodao--exportacoes-recordes-impulsionam-precos_522853.html"
-    },
-    {
-      "titulo": "Bombardeio russo deixa mais de 220 mineiros presos na Ucrânia antes da trégua de Ano Novo",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml"
-    },
-    {
       "titulo": "ABPA apoia acionamento da Lei de Reciprocidade Econômica contra a União Europeia",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/economia/abpa-apoia-acionamento-da-lei-de-reciprocidade-economica-contra-a-uniao-europeia/"
-    },
-    {
-      "titulo": "Carta Grãos e Agricultura - A cotação da soja recua na segunda quinzena de dezembro, com dólar e prêmio menores",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/cartas/61229/carta-graos-e-agricultura-a-cotacao-da-soja-recua-na-segunda-quinzena-de-dezembro-com-dolar-e-premio-menores.htm"
-    },
-    {
-      "titulo": "Fêmeas ganham espaço na exportação de gado em pé, em um ano de recorde",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61196/femeas-ganham-espaco-na-exportacao-de-gado-em-pe-em-um-ano-de-recorde.htm"
     },
     {
       "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
@@ -1017,27 +1038,6 @@
       "data": "2026-12-29",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml"
-    },
-    {
-      "titulo": "Brasil decide acionar Lei de Reciprocidade contra a UE por suspensões de carnes e mel",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/pecuaria/brasil-decide-acionar-lei-de-reciprocidade-contra-a-ue-por-suspensoes-de-carnes-e-mel/"
-    },
-    {
-      "titulo": "Soja sobe em Chicago com compras da China, mas mercado brasileiro tem pouca movimentação",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-sobe-em-chicago-com-compras-da-china-mas-mercado-brasileiro-tem-pouca-movimentacao/"
-    },
-    {
-      "titulo": "El Niño perde força no primeiro semestre de 2027 e La Niña avança no segundo",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/el-nino-perde-forca-no-primeiro-semestre-de-2027-e-la-nina-avanca-no-segundo/"
     }
   ],
   "cartoes": [
