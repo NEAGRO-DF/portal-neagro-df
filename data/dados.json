@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T20:08-03:00",
+  "atualizado_em": "2026-12-29T22:54-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -659,6 +659,20 @@
   },
   "noticias": [
     {
+      "titulo": "BNDES aprova R$ 198,4 milhões para projeto de cacau sustentável na Bahia",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-1984-milhoes-para-projeto-de-cacau-sustentavel-na-bahia/"
+    },
+    {
+      "titulo": "BNDES aprova R$ 40,42 milhões para novos implementos agrícolas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-4042-milhoes-para-novos-implementos-agricolas/"
+    },
+    {
       "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano, Noroeste de Minas e Distrito Federal (perigo potencial)",
       "veiculo": "INMET",
       "data": "2026-12-30",
@@ -731,20 +745,6 @@
       "link": "https://www.canalrural.com.br/economia/mapa-inclui-suco-de-uva-integral-tinto-na-politica-de-precos-minimos/"
     },
     {
-      "titulo": "Preço do etanol sobe em 17 estados e no Distrito Federal, aponta ANP",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-17-estados-e-no-distrito-federal-aponta-anp/"
-    },
-    {
-      "titulo": "Contratação de caminhoneiro autônomo pode gerar crédito de R$ 434 a cada R$ 10 mil em frete",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/contratacao-de-caminhoneiro-autonomo-pode-gerar-credito-de-r-434-a-cada-r-10-mil-em-frete/"
-    },
-    {
       "titulo": "Safra 26/27 exige atenção a fungicida fora do mercado",
       "veiculo": "Agrolink",
       "data": "2026-12-29",
@@ -786,6 +786,20 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56907",
       "validade": "2026-12-29"
+    },
+    {
+      "titulo": "Preço do etanol sobe em 17 estados e no Distrito Federal, aponta ANP",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/preco-do-etanol-sobe-em-17-estados-e-no-distrito-federal-aponta-anp/"
+    },
+    {
+      "titulo": "Contratação de caminhoneiro autônomo pode gerar crédito de R$ 434 a cada R$ 10 mil em frete",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/contratacao-de-caminhoneiro-autonomo-pode-gerar-credito-de-r-434-a-cada-r-10-mil-em-frete/"
     },
     {
       "titulo": "Ministério da Agricultura adia para 2029 adequação sanitária de granjas de suínos",
@@ -858,20 +872,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/sp/onda-de-calor-deve-elevar-maximas-a-ate-41-c-em-20-municipios-de-sao-paulo/"
     },
     {
-      "titulo": "CCEE projeta bandeira verde até 2028 e vê cobrança em outubro de 2027 no cenário pessimista",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/ccee-projeta-bandeira-verde-ate-2028-e-ve-cobranca-em-outubro-de-2027-no-cenario-pessimista/"
-    },
-    {
-      "titulo": "Semana começa com cotações estáveis e poucos negócios no mercado do boi gordo em São Paulo",
-      "veiculo": "Scot Consultoria",
-      "data": "2026-12-28",
-      "tema": "Pecuária",
-      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61228/semana-comeca-com-cotacoes-estaveis-e-poucos-negocios-no-mercado-do-boi-gordo-em-sao-paulo.htm"
-    },
-    {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-28",
@@ -898,6 +898,13 @@
       "data": "2026-11-30",
       "tema": "Agronegócio",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
+    },
+    {
+      "titulo": "ABPA apoia acionamento da Lei de Reciprocidade Econômica contra a União Europeia",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/abpa-apoia-acionamento-da-lei-de-reciprocidade-economica-contra-a-uniao-europeia/"
     },
     {
       "titulo": "Carta Grãos e Agricultura - A cotação da soja recua na segunda quinzena de dezembro, com dólar e prêmio menores",
@@ -933,20 +940,6 @@
       "data": "2026-12-29",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/el-nino-perde-forca-no-primeiro-semestre-de-2027-e-la-nina-avanca-no-segundo/"
-    },
-    {
-      "titulo": "Petróleo fecha em queda com foco em tensões geopolíticas",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-tensoes-geopoliticas/"
-    },
-    {
-      "titulo": "Receita define habilitação para suspensão de IBS e CBS em operações de exportação",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/receita-define-habilitacao-para-suspensao-de-ibs-e-cbs-em-operacoes-de-exportacao/"
     },
     {
       "titulo": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
@@ -1005,6 +998,20 @@
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml"
     },
     {
+      "titulo": "Petróleo fecha em queda com foco em tensões geopolíticas",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-com-foco-em-tensoes-geopoliticas/"
+    },
+    {
+      "titulo": "Receita define habilitação para suspensão de IBS e CBS em operações de exportação",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-29",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/receita-define-habilitacao-para-suspensao-de-ibs-e-cbs-em-operacoes-de-exportacao/"
+    },
+    {
       "titulo": "EUA criticam EUDR e citam risco para exportações agrícolas",
       "veiculo": "Canal Rural",
       "data": "2026-12-29",
@@ -1031,13 +1038,6 @@
       "data": "2026-12-28",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/soja-pode-travar-na-europa-sem-prova-de-legalidade_522827.html"
-    },
-    {
-      "titulo": "Super El Niño: como o solo pode proteger sua safra",
-      "veiculo": "Agrolink",
-      "data": "2026-12-28",
-      "tema": "Internacional",
-      "link": "https://www.agrolink.com.br/noticias/super-el-nino--como-o-solo-pode-proteger-sua-safra_522826.html"
     }
   ],
   "cartoes": [
@@ -1462,6 +1462,13 @@
           ],
           "linhas": [
             [
+              "Carcaça bovina (classe R3)",
+              650.74,
+              "€/100Kg",
+              "14/12/2026",
+              10.3
+            ],
+            [
               "Carcaça suína (classe E)",
               139.22,
               "100 KG",
@@ -1483,7 +1490,7 @@
               -20.5
             ]
           ],
-          "nota": "Sem dados recentes para: Carcaça bovina (classe R3).",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
