@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T17:54-03:00",
+  "atualizado_em": "2026-12-30T22:44-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -213,12 +213,12 @@
     {
       "id": "boi",
       "nome": "Boi gordo Cepea/Esalq",
-      "valor": 397.35,
+      "valor": 400.9,
       "unidade": "R$/@",
       "casas": 2,
-      "referencia": "29/12/2026",
-      "variacao_pct": 0.34,
-      "variacao_desc": "sobre 28/12/2026",
+      "referencia": "30/12/2026",
+      "variacao_pct": 0.89,
+      "variacao_desc": "sobre 29/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Boi Gordo Cepea/Esalq (estado de São Paulo), à vista, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/boi-gordo.aspx",
@@ -229,12 +229,12 @@
     {
       "id": "soja",
       "nome": "Soja Paranaguá Cepea/Esalq",
-      "valor": 157.9,
+      "valor": 160.68,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "29/12/2026",
-      "variacao_pct": -0.97,
-      "variacao_desc": "sobre 28/12/2026",
+      "referencia": "30/12/2026",
+      "variacao_pct": 1.76,
+      "variacao_desc": "sobre 29/12/2026",
       "grupo": "precos",
       "fonte": "Indicador da Soja Cepea/Esalq Paranaguá, widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/soja.aspx",
@@ -245,12 +245,12 @@
     {
       "id": "milho",
       "nome": "Milho Esalq/B3",
-      "valor": 65.85,
+      "valor": 65.88,
       "unidade": "R$/sc 60 kg",
       "casas": 2,
-      "referencia": "29/12/2026",
-      "variacao_pct": -0.05,
-      "variacao_desc": "sobre 28/12/2026",
+      "referencia": "30/12/2026",
+      "variacao_pct": 0.05,
+      "variacao_desc": "sobre 29/12/2026",
       "grupo": "precos",
       "fonte": "Indicador do Milho Esalq/B3 (Campinas), widget oficial do Cepea",
       "link": "https://www.cepea.org.br/br/indicador/milho.aspx",
@@ -695,39 +695,60 @@
       "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61234/fique-sabendo-o-peso-a-desmama-muda-conforme-a-regiao.htm"
     },
     {
-      "titulo": "Plantio de grãos de verão se aproxima da conclusão no Rio Grande do Sul",
-      "veiculo": "Canal Rural",
+      "titulo": "Três razões para participar do Encontro de Confinamento e Recriadores da Scot Consultoria em 2027",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/plantio-de-graos-de-verao-se-aproxima-da-conclusao-no-rio-grande-do-sul/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61232/tres-razoes-para-participar-do-encontro-de-confinamento-e-recriadores-da-scot-consultoria-em-2027.htm"
     },
     {
-      "titulo": "Modernização do Aeroporto Sant’Ana avança com inclusão de Ponta Grossa no AmpliAR",
-      "veiculo": "Canal Rural",
+      "titulo": "Preços do boi gordo firmes em São Paulo",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/modernizacao-do-aeroporto-santana-avanca-com-inclusao-de-ponta-grossa-no-ampliar/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61231/precos-do-boi-gordo-firmes-em-sao-paulo.htm"
     },
     {
-      "titulo": "Adeus ao recorde? Onda de calor e falta de chuva motivam cortes na produção de soja",
-      "veiculo": "Canal Rural",
+      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
+      "veiculo": "Scot Consultoria",
       "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/adeus-ao-recorde-onda-de-calor-e-falta-de-chuva-motivam-cortes-na-producao-de-soja/"
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
     },
     {
-      "titulo": "Inmet mantém alerta de onda de calor no Norte até segunda-feira",
+      "titulo": "Lula confirma Domingos Neto para a Agricultura e anuncia outros 40 ministros",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/inmet-mantem-alerta-de-onda-de-calor-no-norte-ate-segunda-feira/"
+      "link": "https://www.canalrural.com.br/politica/lula-confirma-domingos-neto-para-a-agricultura-e-anuncia-outros-40-ministros/"
     },
     {
-      "titulo": "ANP publica metas de redução de emissões para gás natural em 2026",
+      "titulo": "Arroba do boi gordo volta a registrar média de R$ 400; confira as cotações",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
       "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-gas-natural-em-2026/"
+      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-registrar-media-de-r-400-confira-as-cotacoes/"
+    },
+    {
+      "titulo": "Lula confirma Fernanda Machiaveli no Desenvolvimento Agrário",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/lula-confirma-fernanda-machiaveli-no-desenvolvimento-agrario/"
+    },
+    {
+      "titulo": "CMN adia para abril de 2027 verificação de desmatamento no crédito rural",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/cmn-adia-para-abril-de-2027-verificacao-de-desmatamento-no-credito-rural/"
+    },
+    {
+      "titulo": "Plantio de arroz é concluído no Rio Grande do Sul; acompanhe desenvolvimento das lavouras",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-arroz-e-concluido-no-rio-grande-do-sul-acompanhe-desenvolvimento-das-lavouras/"
     },
     {
       "titulo": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
@@ -795,6 +816,41 @@
       "validade": "2026-12-30"
     },
     {
+      "titulo": "Plantio de grãos de verão se aproxima da conclusão no Rio Grande do Sul",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/plantio-de-graos-de-verao-se-aproxima-da-conclusao-no-rio-grande-do-sul/"
+    },
+    {
+      "titulo": "Modernização do Aeroporto Sant’Ana avança com inclusão de Ponta Grossa no AmpliAR",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/modernizacao-do-aeroporto-santana-avanca-com-inclusao-de-ponta-grossa-no-ampliar/"
+    },
+    {
+      "titulo": "Adeus ao recorde? Onda de calor e falta de chuva motivam cortes na produção de soja",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/adeus-ao-recorde-onda-de-calor-e-falta-de-chuva-motivam-cortes-na-producao-de-soja/"
+    },
+    {
+      "titulo": "Inmet mantém alerta de onda de calor no Norte até segunda-feira",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/inmet-mantem-alerta-de-onda-de-calor-no-norte-ate-segunda-feira/"
+    },
+    {
+      "titulo": "ANP publica metas de redução de emissões para gás natural em 2026",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-gas-natural-em-2026/"
+    },
+    {
       "titulo": "Semana começa com cotações estáveis e poucos negócios no mercado do boi gordo em São Paulo",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-30",
@@ -814,62 +870,6 @@
       "data": "2026-12-30",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/economia/bndes-aprova-r-100-milhoes-para-a-binatural-no-renovabio/"
-    },
-    {
-      "titulo": "Há mais de 150 anos, família transforma o cultivo de uvas em tradição no RS",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/ha-mais-de-150-anos-familia-transforma-o-cultivo-de-uvas-em-tradicao-no-rs/"
-    },
-    {
-      "titulo": "Lei dos Safristas é promulgada e preserva Bolsa Família para trabalhador temporário",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/lei-dos-safristas-e-promulgada-e-preserva-bolsa-familia-para-trabalhador-temporario/"
-    },
-    {
-      "titulo": "Mapa nomeia 62 aprovados para cargos na defesa agropecuária",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/mapa-nomeia-62-aprovados-para-cargos-na-defesa-agropecuaria-2/"
-    },
-    {
-      "titulo": "Soja cai e trigo sobe: o que move os grãos no fim do ano",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja-cai-e-trigo-sobe--o-que-move-os-graos-no-fim-do-ano_522862.html"
-    },
-    {
-      "titulo": "Trigo escasso trava negócios no Sul e preocupa 2027",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/trigo-escasso-trava-negocios-no-sul-e-preocupa-2027_522861.html"
-    },
-    {
-      "titulo": "Milho vai de R$ 41 a R$ 70: veja o cenário nos estados",
-      "veiculo": "Agrolink",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-vai-de-r--41-a-r--70--veja-o-cenario-nos-estados_522860.html"
-    },
-    {
-      "titulo": "BNDES aprova R$ 198,4 milhões para projeto de cacau sustentável na Bahia",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-1984-milhoes-para-projeto-de-cacau-sustentavel-na-bahia/"
-    },
-    {
-      "titulo": "BNDES aprova R$ 40,42 milhões para novos implementos agrícolas",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/bndes-aprova-r-4042-milhoes-para-novos-implementos-agricolas/"
     },
     {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
@@ -907,25 +907,11 @@
       "link": "https://www.scotconsultoria.com.br/noticias/artigos/61233/preco-de-importacao-por-tonelada-de-fertilizantes-so-fica-abaixo-de-2022.htm"
     },
     {
-      "titulo": "Petróleo fecha em queda pela quinta sessão seguida",
+      "titulo": "Dólar fecha a R$ 5,73 e encerra 2026 com alta de 4,39%",
       "veiculo": "Canal Rural",
       "data": "2026-12-30",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-pela-quinta-sessao-seguida/"
-    },
-    {
-      "titulo": "El Niño em 2027: Embrapa orienta produtores a se prepararem para seca no Semiárido",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/agricultura/el-nino-em-2027-embrapa-orienta-produtores-a-se-prepararem-para-seca-no-semiarido/"
-    },
-    {
-      "titulo": "ANP publica metas de redução de emissões para produtores e importadores de gás natural",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-produtores-e-importadores-de-gas-natural/"
+      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-573-e-encerra-2026-com-alta-de-439/"
     },
     {
       "titulo": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
@@ -954,6 +940,27 @@
       "data": "2026-12-30",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/30/bombardeio-russo-220-mineiros-presos-ucrania-antes-da-tregua-de-ano-novo.ghtml"
+    },
+    {
+      "titulo": "Petróleo fecha em queda pela quinta sessão seguida",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-pela-quinta-sessao-seguida/"
+    },
+    {
+      "titulo": "El Niño em 2027: Embrapa orienta produtores a se prepararem para seca no Semiárido",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/el-nino-em-2027-embrapa-orienta-produtores-a-se-prepararem-para-seca-no-semiarido/"
+    },
+    {
+      "titulo": "ANP publica metas de redução de emissões para produtores e importadores de gás natural",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-30",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/politica/anp-publica-metas-de-reducao-de-emissoes-para-produtores-e-importadores-de-gas-natural/"
     },
     {
       "titulo": "Estoques de petróleo nos EUA sobem 5 milhões de barris, informa DoE",
@@ -1031,13 +1038,6 @@
       "data": "2026-12-29",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/29/russia-e-ucrania-devem-trocar-700-prisioneiros-de-guerra-em-meio-a-alerta-de-novo-ataque-russo.ghtml"
-    },
-    {
-      "titulo": "Ataques russos matam sete na Ucrânia às vésperas da trégua de Ano Novo",
-      "veiculo": "g1 Mundo",
-      "data": "2026-12-29",
-      "tema": "Internacional",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/29/ataques-russos-matam-sete-na-ucrania-as-vesperas-da-tregua-de-ano-novo.ghtml"
     }
   ],
   "cartoes": [
