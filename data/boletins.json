@@ -347,6 +347,27 @@
     },
     {
       "serie": "animal",
+      "numero": "6.0272",
+      "designacao": "Vol. 4, No. 11 (nov. 2026)",
+      "data": "2026-12-31",
+      "titulo": "Boletim de Mercado NEAGRO-DF: Bovinocultura de corte e de leite, novembro de 2026",
+      "cadeias": [
+        "Bovinocultura de corte",
+        "Bovinocultura de leite"
+      ],
+      "resumo": "Caderno de Bovinocultura de corte e de leite com o preço do leite ao produtor por praça, o boi gordo por estado, os índices de relação de troca com o milho e o farelo de soja, o trânsito de bovinos pela Guia de Trânsito Animal no Distrito Federal, as exportações brasileiras de carne bovina e o contexto de mercado de novembro.",
+      "destaques": [
+        "Leite ao produtor no DF a R$ 2,61 o litro em novembro (−1,1%); em Goiás, R$ 2,68 (−3,6%).",
+        "Boi gordo no máximo da série nos 12 estados acompanhados; em SP, R$ 387,79 a arroba (+3,1%).",
+        "Milho × boi em SP: 1 @ comprou cerca de 6,50 sacas de milho, IRT 19,9% abaixo da média, sinal favorável.",
+        "Exportações de carne bovina sobem 32,6%, para 259,2 mil t, com a China comprando 137,5 mil t."
+      ],
+      "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0272-boletim-bovinocultura-neagro-df-2026-12-31.pdf",
+      "origem": "manual",
+      "pdf_original": "https://drive.google.com/file/d/1HVONzlaVNMQzRyr4iA0mdVg58mz_9-p-/view"
+    },
+    {
+      "serie": "animal",
       "numero": "6.0271",
       "designacao": "Vol. 4, No. 11 (nov. 2026)",
       "data": "2026-12-23",
@@ -364,6 +385,27 @@
       "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0271-boletim-insumos-neagro-df-2026-12-23.pdf",
       "origem": "manual",
       "pdf_original": "https://drive.google.com/file/d/1GaGFTF6UMcdT6LtPfIZFvO2arvkx5HrA/view"
+    },
+    {
+      "serie": "animal",
+      "numero": "6.0262",
+      "designacao": "Vol. 4, No. 10 (out. 2026)",
+      "data": "2026-12-31",
+      "titulo": "Boletim de Mercado NEAGRO-DF: Bovinocultura de corte e de leite, outubro de 2026",
+      "cadeias": [
+        "Bovinocultura de corte",
+        "Bovinocultura de leite"
+      ],
+      "resumo": "Caderno de Bovinocultura de corte e de leite com o preço do leite ao produtor por praça, o boi gordo por estado, os índices de relação de troca com o milho e o farelo de soja, o trânsito de bovinos pela Guia de Trânsito Animal no Distrito Federal, as exportações brasileiras de carne bovina e o contexto de mercado de outubro.",
+      "destaques": [
+        "Leite ao produtor no DF a R$ 2,64 o litro em outubro, queda de 4,3% no mês; em Goiás, R$ 2,78 (−3,5%).",
+        "Boi gordo em recorde: a arroba subiu em 11 dos 12 estados e fechou no máximo da série em 10; em SP, R$ 376,27 (+5,7%).",
+        "Milho mais barato em boi: 1 @ em SP comprou 6,21 sacas de milho, IRT 17,0% abaixo da média, sinal favorável.",
+        "Exportações de carne bovina: 195,4 mil t em outubro; a China voltou à liderança, com 41,9 mil t."
+      ],
+      "pdf": "https://neagro-df.github.io/portal-neagro-df/boletins/2026/6-0262-boletim-bovinocultura-neagro-df-2026-12-31.pdf",
+      "origem": "manual",
+      "pdf_original": "https://drive.google.com/file/d/15pgXF5q_RKVOpuIGqTST0Xxxkw5Rq7CI/view"
     },
     {
       "serie": "animal",
