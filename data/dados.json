@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T14:53-03:00",
+  "atualizado_em": "2026-12-31T18:03-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -667,6 +667,20 @@
       "validade": "2027-01-01"
     },
     {
+      "titulo": "103 milhões: governo reforça ações de combate a incêndios florestais no Pará",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/103-milhoes-governo-reforca-acoes-de-combate-a-incendios-florestais-no-para/"
+    },
+    {
+      "titulo": "Abiec aponta prioridades para relação entre Mapa e setor produtivo na nova gestão",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/abiec-reforca-importancia-da-parceria-entre-mapa-e-agro-na-nova-gestao-para-fortalecer-o-setor/"
+    },
+    {
       "titulo": "Em meio a prejuízos no campo, chuvas no RS deixam mortos e 500 mil estabelecimentos sem energia",
       "veiculo": "Canal Rural",
       "data": "2026-12-31",
@@ -686,20 +700,6 @@
       "data": "2026-12-31",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/taca-cheia-adega-lotada-o-desafio-do-vinho-brasileiro/"
-    },
-    {
-      "titulo": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/brasil-abre-mercados-na-argelia-namibia-gabao-e-costa-rica/"
-    },
-    {
-      "titulo": "Receita Federal atualiza perguntas e respostas sobre a reforma tributária",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/receita-federal-atualiza-perguntas-e-respostas-sobre-a-reforma-tributaria/"
     },
     {
       "titulo": "Soja de 80 sacas pede 96 kg a mais de nitrogênio",
@@ -728,6 +728,20 @@
       "data": "2026-12-31",
       "tema": "Economia",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+    },
+    {
+      "titulo": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/brasil-abre-mercados-na-argelia-namibia-gabao-e-costa-rica/"
+    },
+    {
+      "titulo": "Receita Federal atualiza perguntas e respostas sobre a reforma tributária",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/receita-federal-atualiza-perguntas-e-respostas-sobre-a-reforma-tributaria/"
     },
     {
       "titulo": "Aumento na produção de ovos deve manter cotação baixa em 2027",
@@ -856,20 +870,6 @@
       "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-registrar-media-de-r-400-confira-as-cotacoes/"
     },
     {
-      "titulo": "Lula confirma Fernanda Machiaveli no Desenvolvimento Agrário",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/lula-confirma-fernanda-machiaveli-no-desenvolvimento-agrario/"
-    },
-    {
-      "titulo": "CMN adia para abril de 2027 verificação de desmatamento no crédito rural",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/cmn-adia-para-abril-de-2027-verificacao-de-desmatamento-no-credito-rural/"
-    },
-    {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-28",
@@ -898,11 +898,11 @@
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
     },
     {
-      "titulo": "Mapa lança Guia Tarifário 2027 para exportadores do agro",
+      "titulo": "Abag defende reciprocidade ampla diante de restrições europeias ao agro",
       "veiculo": "Canal Rural",
       "data": "2026-12-31",
       "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/mapa-lanca-guia-tarifario-2027-para-exportadores-do-agro/"
+      "link": "https://www.canalrural.com.br/economia/abag-defende-reciprocidade-ampla-diante-de-restricoes-europeias-ao-agro/"
     },
     {
       "titulo": "Soja sobe no último pregão do ano com China no radar",
@@ -952,6 +952,13 @@
       "data": "2026-12-31",
       "tema": "Internacional",
       "link": "https://g1.globo.com/mundo/noticia/2026/12/31/por-que-menino-de-11-anos-escolhido-como-lider-budista-na-mongolia-provoca-a-ira-da-china.ghtml"
+    },
+    {
+      "titulo": "Mapa lança Guia Tarifário 2027 para exportadores do agro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/economia/mapa-lanca-guia-tarifario-2027-para-exportadores-do-agro/"
     },
     {
       "titulo": "Preço de importação por tonelada de fertilizantes só fica abaixo de 2022",
@@ -1029,13 +1036,6 @@
       "data": "2026-12-30",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/diversos/estoques-de-petroleo-nos-eua-sobem-5-milhoes-de-barris-informa-doe/"
-    },
-    {
-      "titulo": "ABIEC apoia acionamento da Lei de Reciprocidade contra restrições da União Europeia",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/abiec-apoia-acionamento-da-lei-de-reciprocidade-contra-restricoes-da-uniao-europeia/"
     }
   ],
   "cartoes": [
