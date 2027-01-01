@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T18:03-03:00",
+  "atualizado_em": "2026-12-31T22:56-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -667,6 +667,20 @@
       "validade": "2027-01-01"
     },
     {
+      "titulo": "Economistas veem 2027 fraco e divergem sobre duração da desaceleração",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/economia/economistas-veem-2027-fraco-e-divergem-sobre-duracao-da-desaceleracao/"
+    },
+    {
+      "titulo": "Soja no DF apresenta boas condições, mas previsão de calor e tempo seco preocupa produtores",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/soja-no-df-apresenta-boas-condicoes-mas-previsao-de-calor-e-tempo-seco-preocupa-produtores/"
+    },
+    {
       "titulo": "103 milhões: governo reforça ações de combate a incêndios florestais no Pará",
       "veiculo": "Canal Rural",
       "data": "2026-12-31",
@@ -686,20 +700,6 @@
       "data": "2026-12-31",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/previsao-do-tempo/em-meio-a-prejuizos-no-campo-chuvas-no-rs-deixam-mortos-e-500-mil-estabelecimentos-sem-energia/"
-    },
-    {
-      "titulo": "Instabilidade deve manter chuva no Rio Grande do Sul na próxima semana",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/instabilidade-deve-manter-chuva-no-rio-grande-do-sul-na-proxima-semana/"
-    },
-    {
-      "titulo": "Taça cheia, adega lotada: o desafio do vinho brasileiro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/taca-cheia-adega-lotada-o-desafio-do-vinho-brasileiro/"
     },
     {
       "titulo": "Soja de 80 sacas pede 96 kg a mais de nitrogênio",
@@ -728,6 +728,20 @@
       "data": "2026-12-31",
       "tema": "Economia",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-da-gasolina-e-prorrogada-ate-31-de-janeiro-com-novo-valor"
+    },
+    {
+      "titulo": "Instabilidade deve manter chuva no Rio Grande do Sul na próxima semana",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/instabilidade-deve-manter-chuva-no-rio-grande-do-sul-na-proxima-semana/"
+    },
+    {
+      "titulo": "Taça cheia, adega lotada: o desafio do vinho brasileiro",
+      "veiculo": "Canal Rural",
+      "data": "2026-12-31",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/taca-cheia-adega-lotada-o-desafio-do-vinho-brasileiro/"
     },
     {
       "titulo": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
@@ -854,20 +868,6 @@
       "data": "2026-12-30",
       "tema": "Economia",
       "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-garante-bolsa-familia-trabalhador-rural-contratado-por-safra"
-    },
-    {
-      "titulo": "Lula confirma Domingos Neto para a Agricultura e anuncia outros 40 ministros",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/lula-confirma-domingos-neto-para-a-agricultura-e-anuncia-outros-40-ministros/"
-    },
-    {
-      "titulo": "Arroba do boi gordo volta a registrar média de R$ 400; confira as cotações",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-volta-a-registrar-media-de-r-400-confira-as-cotacoes/"
     },
     {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
