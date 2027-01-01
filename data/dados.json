@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T15:11-03:00",
+  "atualizado_em": "2027-01-01T18:28-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -675,39 +675,74 @@
       "validade": "2027-01-02"
     },
     {
+      "titulo": "Cotação do boi gordo sobe no mercado paulista",
+      "veiculo": "Scot Consultoria",
+      "data": "2027-01-01",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61235/cotacao-do-boi-gordo-sobe-no-mercado-paulista.htm"
+    },
+    {
+      "titulo": "Fique Sabendo - O peso à desmama muda conforme a região",
+      "veiculo": "Scot Consultoria",
+      "data": "2027-01-01",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61234/fique-sabendo-o-peso-a-desmama-muda-conforme-a-regiao.htm"
+    },
+    {
+      "titulo": "Três razões para participar do Encontro de Confinamento e Recriadores da Scot Consultoria em 2027",
+      "veiculo": "Scot Consultoria",
+      "data": "2027-01-01",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61232/tres-razoes-para-participar-do-encontro-de-confinamento-e-recriadores-da-scot-consultoria-em-2027.htm"
+    },
+    {
+      "titulo": "Preços do boi gordo firmes em São Paulo",
+      "veiculo": "Scot Consultoria",
+      "data": "2027-01-01",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/todas-noticias/61231/precos-do-boi-gordo-firmes-em-sao-paulo.htm"
+    },
+    {
+      "titulo": "Segurança jurídica fundiária e ambiental do produtor rural em transição de governos, o que mudou e o que esperar",
+      "veiculo": "Scot Consultoria",
+      "data": "2027-01-01",
+      "tema": "Pecuária",
+      "link": "https://www.scotconsultoria.com.br/noticias/artigos/61213/seguranca-juridica-fundiaria-e-ambiental-do-produtor-rural-em-transicao-de-governos-o-que-mudou-e-o-que-esperar.htm"
+    },
+    {
+      "titulo": "Salário-paternidade começa a ser pedido nesta sexta-feira",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/salario-paternidade-comeca-a-ser-pedido-nesta-sexta-feira/"
+    },
+    {
+      "titulo": "Agro começa 2027 sob pressão de dívidas e novas regras tributárias e trabalhistas, avalia CNA",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/agro-comeca-2027-sob-pressao-de-dividas-e-novas-regras-tributarias-e-trabalhistas-avalia-cna/"
+    },
+    {
+      "titulo": "Inmet coloca 21 estados sob alerta de tempestade neste sábado",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/inmet-coloca-21-estados-sob-alerta-de-tempestade-neste-sabado/"
+    },
+    {
+      "titulo": "Processo com leveduras nativas aprimora a qualidade dos vinhos syrah no Semiárido",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/processo-com-leveduras-nativas-aprimora-a-qualidade-dos-vinhos-syrah-no-semiarido/"
+    },
+    {
       "titulo": "Lula veta trecho da LDO de 2027 sobre emendas, estatais e bloqueio de despesas",
       "veiculo": "Canal Rural",
       "data": "2027-01-01",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/politica/lula-veta-trecho-da-ldo-de-2027-sobre-emendas-estatais-e-bloqueio-de-despesas/"
-    },
-    {
-      "titulo": "Vinho gaúcho se reinventa após enchentes históricas de 2024",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/vinho-gaucho-se-reinventa-apos-enchentes-historicas-de-2024/"
-    },
-    {
-      "titulo": "2027 começa com frente fria, temporais e ventos de até 70 km/h",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/2027-comeca-com-frente-fria-temporais-e-ventos-de-ate-70-km-h/"
-    },
-    {
-      "titulo": "Estudo projeta maior demanda de biocombustíveis para 2027",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/estudo-projeta-maior-demanda-de-biocombustiveis-para-2027/"
-    },
-    {
-      "titulo": "Climatempo prevê máximas de até 37 °C em quatro municípios de Goiás",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/go/climatempo-preve-maximas-de-ate-37-c-em-quatro-municipios-de-goias/"
     },
     {
       "titulo": "Consumo de ovos deve chegar a 312 por brasileiro em 2027",
@@ -745,6 +780,34 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56948",
       "validade": "2027-01-01"
+    },
+    {
+      "titulo": "Vinho gaúcho se reinventa após enchentes históricas de 2024",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/vinho-gaucho-se-reinventa-apos-enchentes-historicas-de-2024/"
+    },
+    {
+      "titulo": "2027 começa com frente fria, temporais e ventos de até 70 km/h",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/2027-comeca-com-frente-fria-temporais-e-ventos-de-ate-70-km-h/"
+    },
+    {
+      "titulo": "Estudo projeta maior demanda de biocombustíveis para 2027",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/diversos/estudo-projeta-maior-demanda-de-biocombustiveis-para-2027/"
+    },
+    {
+      "titulo": "Climatempo prevê máximas de até 37 °C em quatro municípios de Goiás",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/go/climatempo-preve-maximas-de-ate-37-c-em-quatro-municipios-de-goias/"
     },
     {
       "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
@@ -811,69 +874,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/em-meio-a-prejuizos-no-campo-chuvas-no-rs-deixam-mortos-e-500-mil-estabelecimentos-sem-energia/"
     },
     {
-      "titulo": "Milho 2027: diferença na bolsa abre chance de proteção",
-      "veiculo": "Agrolink",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/milho-2027--diferenca-na-bolsa-abre-chance-de-protecao_522878.html"
-    },
-    {
-      "titulo": "Soja: esperar preço maior pode colocar margem em risco",
-      "veiculo": "Agrolink",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.agrolink.com.br/noticias/soja--esperar-preco-maior-pode-colocar-margem-em-risco_522877.html"
-    },
-    {
-      "titulo": "Instabilidade deve manter chuva no Rio Grande do Sul na próxima semana",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/diversos/instabilidade-deve-manter-chuva-no-rio-grande-do-sul-na-proxima-semana/"
-    },
-    {
-      "titulo": "Taça cheia, adega lotada: o desafio do vinho brasileiro",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/taca-cheia-adega-lotada-o-desafio-do-vinho-brasileiro/"
-    },
-    {
-      "titulo": "Brasil abre mercados na Argélia, Namíbia, Gabão e Costa Rica",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/brasil-abre-mercados-na-argelia-namibia-gabao-e-costa-rica/"
-    },
-    {
-      "titulo": "Receita Federal atualiza perguntas e respostas sobre a reforma tributária",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/economia/receita-federal-atualiza-perguntas-e-respostas-sobre-a-reforma-tributaria/"
-    },
-    {
-      "titulo": "Aumento na produção de ovos deve manter cotação baixa em 2027",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/aumento-na-producao-de-ovos-deve-manter-cotacao-baixa-em-2027/"
-    },
-    {
-      "titulo": "Crescimento da avicultura brasileira deve desacelerar em 2027, projeta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/crescimento-da-avicultura-brasileira-deve-desaacelerar-em-2027-projeta-cepea/"
-    },
-    {
-      "titulo": "Preço da carne suína pode se recuperar em 2027, aponta Cepea",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/aves-e-suinos/preco-da-carne-suina-pode-se-recuperar-em-2027-aponta-cepea/"
-    },
-    {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
       "veiculo": "Scot Consultoria",
       "data": "2026-12-28",
@@ -902,18 +902,18 @@
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/consumo-de-carne-de-porco-deve-bater-recorde-este-ano-com-carne-bovina-mais-cara-mostra-relatorio-do-itau.ghtml"
     },
     {
+      "titulo": "Consumo de feijão deve ter ‘boom’ mundial em 2027, aponta especialista",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/agricultura/feijao/consumo-de-feijao-deve-ter-boom-mundial-em-2027-aponta-especialista/"
+    },
+    {
       "titulo": "El Niño ameaça safra de soja e pode impulsionar preços em 2027",
       "veiculo": "Canal Rural",
       "data": "2027-01-01",
       "tema": "Internacional",
       "link": "https://www.canalrural.com.br/agricultura/soja/el-nino-ameaca-safra-de-soja-e-pode-impulsionar-precos-em-2027/"
-    },
-    {
-      "titulo": "El Niño: calor e chuva irregular ameaçam produtividade das lavouras",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-calor-e-chuva-irregular-ameacam-produtividade-das-lavouras/"
     },
     {
       "titulo": "China volta a comprar soja dos EUA e se aproxima da meta de 25 milhões de toneladas",
@@ -928,6 +928,20 @@
       "data": "2027-01-01",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/custo-de-produzir-soja-no-brasil-e-14-8--menor-que-nos-eua--mas-produtividade-do-milho-americano-reduz-vantagem_522887.html"
+    },
+    {
+      "titulo": "EUA se preparam para novos ataques a Cuba, diz jornal",
+      "veiculo": "g1 Mundo",
+      "data": "2027-01-01",
+      "tema": "Internacional",
+      "link": "https://g1.globo.com/mundo/noticia/2027/01/01/eua-se-preparam-para-novos-ataques-a-cuba-diz-jornal.ghtml"
+    },
+    {
+      "titulo": "El Niño: calor e chuva irregular ameaçam produtividade das lavouras",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Internacional",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/el-nino-calor-e-chuva-irregular-ameacam-produtividade-das-lavouras/"
     },
     {
       "titulo": "Soja sobe no último pregão do ano com China no radar",
@@ -1026,20 +1040,6 @@
       "data": "2026-12-30",
       "tema": "Internacional",
       "link": "https://www.agrolink.com.br/noticias/algodao--exportacoes-recordes-impulsionam-precos_522853.html"
-    },
-    {
-      "titulo": "Dólar fecha a R$ 5,73 e encerra 2026 com alta de 4,39%",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/dolar-fecha-a-r-573-e-encerra-2026-com-alta-de-439/"
-    },
-    {
-      "titulo": "Petróleo fecha em queda pela quinta sessão seguida",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-30",
-      "tema": "Internacional",
-      "link": "https://www.canalrural.com.br/economia/petroleo-fecha-em-queda-pela-quinta-sessao-seguida/"
     }
   ],
   "cartoes": [
@@ -1483,9 +1483,16 @@
               "national currency/100kg",
               "21/12/2026",
               -53.5
+            ],
+            [
+              "Leite cru ao produtor",
+              47.46,
+              "100KG",
+              "01/11/2026",
+              -22.1
             ]
           ],
-          "nota": "Sem dados recentes para: Leite cru ao produtor.",
+          "nota": "",
           "fonte": "Comissão Europeia, Agri-food Data Portal",
           "link": "https://agridata.ec.europa.eu/extensions/DataPortal/home.html",
           "endpoint": "https://ec.europa.eu/agrifood/api/{beef,pigmeat,poultry,rawMilk}/prices",
