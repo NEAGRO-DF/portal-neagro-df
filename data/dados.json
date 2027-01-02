@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T18:28-03:00",
+  "atualizado_em": "2027-01-01T23:00-03:00",
   "indicadores": [
     {
       "id": "dolar",
@@ -667,6 +667,20 @@
       "validade": "2027-01-03"
     },
     {
+      "titulo": "Calor deve levar máximas a 35 °C em quatro municípios de Mato Grosso",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/mt/calor-deve-levar-maximas-a-35-c-em-quatro-municipios-de-mato-grosso/"
+    },
+    {
+      "titulo": "Calor deve levar máximas a 36°C em sete municípios de Rondônia",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-02",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/previsao-do-tempo/ro/calor-deve-levar-maximas-a-36c-em-sete-municipios-de-rondonia/"
+    },
+    {
       "titulo": "Baixa Umidade: aviso do INMET para Leste Goiano e Noroeste de Minas (perigo potencial)",
       "veiculo": "INMET",
       "data": "2027-01-02",
@@ -731,20 +745,6 @@
       "link": "https://www.canalrural.com.br/previsao-do-tempo/inmet-coloca-21-estados-sob-alerta-de-tempestade-neste-sabado/"
     },
     {
-      "titulo": "Processo com leveduras nativas aprimora a qualidade dos vinhos syrah no Semiárido",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/processo-com-leveduras-nativas-aprimora-a-qualidade-dos-vinhos-syrah-no-semiarido/"
-    },
-    {
-      "titulo": "Lula veta trecho da LDO de 2027 sobre emendas, estatais e bloqueio de despesas",
-      "veiculo": "Canal Rural",
-      "data": "2027-01-01",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/politica/lula-veta-trecho-da-ldo-de-2027-sobre-emendas-estatais-e-bloqueio-de-despesas/"
-    },
-    {
       "titulo": "Consumo de ovos deve chegar a 312 por brasileiro em 2027",
       "veiculo": "Agrolink",
       "data": "2027-01-01",
@@ -780,6 +780,20 @@
       "tema": "Clima",
       "link": "https://apiprevmet3.inmet.gov.br/avisos/rss/56948",
       "validade": "2027-01-01"
+    },
+    {
+      "titulo": "Processo com leveduras nativas aprimora a qualidade dos vinhos syrah no Semiárido",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/agricultura/processo-com-leveduras-nativas-aprimora-a-qualidade-dos-vinhos-syrah-no-semiarido/"
+    },
+    {
+      "titulo": "Lula veta trecho da LDO de 2027 sobre emendas, estatais e bloqueio de despesas",
+      "veiculo": "Canal Rural",
+      "data": "2027-01-01",
+      "tema": "Mercado",
+      "link": "https://www.canalrural.com.br/politica/lula-veta-trecho-da-ldo-de-2027-sobre-emendas-estatais-e-bloqueio-de-despesas/"
     },
     {
       "titulo": "Vinho gaúcho se reinventa após enchentes históricas de 2024",
@@ -858,20 +872,6 @@
       "data": "2026-12-31",
       "tema": "Mercado",
       "link": "https://www.canalrural.com.br/agricultura/103-milhoes-governo-reforca-acoes-de-combate-a-incendios-florestais-no-para/"
-    },
-    {
-      "titulo": "Abiec aponta prioridades para relação entre Mapa e setor produtivo na nova gestão",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/agricultura/abiec-reforca-importancia-da-parceria-entre-mapa-e-agro-na-nova-gestao-para-fortalecer-o-setor/"
-    },
-    {
-      "titulo": "Em meio a prejuízos no campo, chuvas no RS deixam mortos e 500 mil estabelecimentos sem energia",
-      "veiculo": "Canal Rural",
-      "data": "2026-12-31",
-      "tema": "Mercado",
-      "link": "https://www.canalrural.com.br/previsao-do-tempo/em-meio-a-prejuizos-no-campo-chuvas-no-rs-deixam-mortos-e-500-mil-estabelecimentos-sem-energia/"
     },
     {
       "titulo": "Fique Sabendo - Cotações de bovinos Nelore destinados à reposição no Tocantins",
